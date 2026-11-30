@@ -67,7 +67,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "Martin McDonagh (The Banshees of Inisherin) is a top-tier auteur. This Chilean-set thriller with a powerhouse ensemble cast is an essential cinematic event for any serious cinephile.",
+    "ai_reason": "A major cinematic event from auteur Martin McDonagh, whose sharp, cynical wit and high critical standing make this a priority for lovers of sophisticated crime-dramas.",
     "mathyas-pick": true
   },
   {
@@ -92,7 +92,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/5wCKBi6RbeMhr8jPjivaEaWb6c0.jpg",
     "genres": "Dramma",
     "director": "Luchino Visconti",
-    "ai_reason": "A monumental re-release of Luchino Visconti's masterpiece, featuring the legendary Anna Magnani. A mandatory cornerstone of Italian Neorealism and world cinema history.",
+    "ai_reason": "A quintessential masterpiece of Italian Neorealism directed by Luchino Visconti and starring the legendary Anna Magnani; an essential restoration for any serious cinephile.",
     "mathyas-pick": true
   },
   {
@@ -182,7 +182,31 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
     "genres": "Fantasy, Commedia",
     "director": "Ti West",
-    "ai_reason": "Directed by Ti West (X, Pearl), this is a subversive, auteur-driven reimagining of a classic. West's involvement elevates this to a major event for fans of modern indie genre-bending.",
+    "ai_reason": "Horror provocateur Ti West brings his subversive lens to a classic tale, turning a traditional story into a high-prestige, auteur-driven curiosity.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "CLAYFACE",
+    "cast": "Tom Rhys Harries, Ruby Sear, Naomi Ackie, Eddie Marsan",
+    "details": "Un body horror dalle formule abusate e da una trasformazione tragica che arriva troppo tardi. Horror, Avventura, Azione - 2026. Durata 108 Minuti.",
+    "cinemas": [
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "21:50"
+        ]
+      }
+    ],
+    "tmdb_id": 1400940,
+    "tmdb_title": "Clayface",
+    "original_title": "Clayface",
+    "overview": "La terrificante discesa di un uomo, da astro nascente di Hollywood a mostro assetato di vendetta, in una storia che esplora la perdita di identità e umanità, l’amore corrosivo e il lato oscuro dell’ambizione scientifica.",
+    "release_date": "2026-10-19",
+    "vote_average": 7.4,
+    "poster_url": "https://image.tmdb.org/t/p/w500/t6snh7pOxNjqs5rwP28TZmTQ0Ul.jpg",
+    "genres": "Horror, Thriller, Fantascienza",
+    "director": "James Watkins",
+    "ai_reason": "A gripping psychological thriller that explores the corrosive nature of ambition and the loss of autonomy, aligning with the modern 'elevated horror' movement.",
     "mathyas-pick": true
   },
   {
@@ -209,30 +233,6 @@
     "mathyas-pick": false
   },
   {
-    "title": "CLAYFACE",
-    "cast": "Tom Rhys Harries, Ruby Sear, Naomi Ackie, Eddie Marsan",
-    "details": "Un body horror dalle formule abusate e da una trasformazione tragica che arriva troppo tardi. Horror, Avventura, Azione - 2026. Durata 108 Minuti.",
-    "cinemas": [
-      {
-        "name": "Uci Cinemas Showville",
-        "times": [
-          "21:50"
-        ]
-      }
-    ],
-    "tmdb_id": 1400940,
-    "tmdb_title": "Clayface",
-    "original_title": "Clayface",
-    "overview": "La terrificante discesa di un uomo, da astro nascente di Hollywood a mostro assetato di vendetta, in una storia che esplora la perdita di identità e umanità, l’amore corrosivo e il lato oscuro dell’ambizione scientifica.",
-    "release_date": "2026-10-19",
-    "vote_average": 7.383,
-    "poster_url": "https://image.tmdb.org/t/p/w500/t6snh7pOxNjqs5rwP28TZmTQ0Ul.jpg",
-    "genres": "Horror, Thriller, Fantascienza",
-    "director": "James Watkins",
-    "ai_reason": "James Watkins delivers a psychological horror that transcends genre tropes. It fits the 'Elevated Horror' criteria by exploring the dark, surreal disintegration of identity and human ambition.",
-    "mathyas-pick": true
-  },
-  {
     "title": "FJORD",
     "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed, Lisa Loven Kongsli",
     "details": "Mungiu delinea in terra norvegese uno scontro ideologico. Sorprendente Sebastian Stan. Drammatico, Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia 2026. Durata 146 Minuti.",
@@ -253,7 +253,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/e6qR7qbqxe66vh2ONZ8d5pCphA6.jpg",
     "genres": "Dramma",
     "director": "Cristian Mungiu",
-    "ai_reason": "The return of Palme d'Or winner Cristian Mungiu. A rigorous, high-brow exploration of cultural clashes and moral ambiguity that defines contemporary European art-house cinema.",
+    "ai_reason": "Palme d'Or winner Cristian Mungiu delivers a rigorous, clinical dissection of cultural clash and faith, featuring 'The Worst Person in the World' star Renate Reinsve.",
     "mathyas-pick": true
   },
   {
@@ -283,7 +283,7 @@
     "original_title": "Focker In-Law",
     "overview": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
     "release_date": "2026-11-21",
-    "vote_average": 7.1,
+    "vote_average": 7.181,
     "poster_url": "https://image.tmdb.org/t/p/w500/ekWQkK9aI41TUBX4nrmKUyfW5ly.jpg",
     "genres": "Commedia, Romance",
     "director": "John Hamburg",
@@ -342,9 +342,9 @@
     "mathyas-pick": false
   },
   {
-    "title": "KEN IL GUERRIERO - LA LEGGENDA DI HOKUTO",
-    "cast": "Hiroshi Abe, Kou Shibasaki, Takashi Ukaji, Akio Ôtsuka",
-    "details": "Rinasce la saga di Ken il guerriero, poema epico degli anni Ottanta. Animazione, Giappone 2006. Durata 95 Minuti. Consigli per la visione: Film per tutti",
+    "title": "KEN IL GUERRIERO - IL FILM",
+    "cast": "Akira Kamiya, Yuriko Yamamoto, Kenji Utsumi, Chikao Ohtsuka",
+    "details": "Un film brutale ed originale che continua a colpire ancora oggi per la sua violenza e le scene splatter. Animazione, Azione, Drammatico - Giappone 1986. Durata 110 Minuti.",
     "cinemas": [
       {
         "name": "The Space Casamassima",
@@ -353,16 +353,16 @@
         ]
       }
     ],
-    "tmdb_id": 109080,
-    "tmdb_title": "Ken il guerriero - La leggenda di Hokuto",
-    "original_title": "真救世主伝説 北斗の拳 ラオウ伝 殉愛の章",
-    "overview": "In un mondo devastato e inaridito dalle guerre nucleari, le stelle hanno eletto l'unico salvatore. La leggenda di Kenshiro prende vita sul grande schermo. Primo capitolo della saga Ken il guerriero - La leggenda di Hokuto – si svolge sullo sfondo di una società sconvolta dagli attacchi nucleari e costretta a sopravvivere nella speranza dell’arrivo di un nuovo salvatore che possa riportare la pace e la prosperità. Kenshiro combatte per difendere chi si trova in difficoltà, grazie alle tecniche di combattimento imparte nella scuola di arti marziali \"Divina scuola di Hokuto\", di cui ne è l’erede.",
-    "release_date": "2006-03-11",
-    "vote_average": 6.7,
-    "poster_url": "https://image.tmdb.org/t/p/w500/8B5cDMQYLHeQmueBpGvvBbmQERF.jpg",
-    "genres": "Animazione, Azione, Avventura",
-    "director": "今村隆寛",
-    "ai_reason": "A major theatrical re-release of a Japanese animation classic. This is a fundamental piece of anime history that meets the criteria for prestige animation and cult status.",
+    "tmdb_id": 19877,
+    "tmdb_title": "Ken il guerriero - Il film",
+    "original_title": "北斗の拳",
+    "overview": "Dopo una guerra nucleare che ha trasformato la Terra in un immenso deserto senza vita, il mondo è piombato nel caos e nella violenza. I maestri di Hokuto e di Nanto, due potenti scuole di arti marziali, si fronteggiano fra loro. Kenshiro, legittimo successore della scuola di Hokuto, va in cerca dell'amata Julia che è stata rapita da Shin di Nanto; ma deve anche fronteggiare l'ambizione di Raoul, suo fratello adottivo, che intende dominare il mondo con la forza.",
+    "release_date": "1986-03-08",
+    "vote_average": 6.8,
+    "poster_url": "https://image.tmdb.org/t/p/w500/nQvEwHHEwaDbEy6G0Xkyki0G13O.jpg",
+    "genres": "Animazione, Azione, Fantascienza",
+    "director": "芦田豊雄",
+    "ai_reason": "A landmark of Japanese animation; this theatrical re-release is a crucial document of the medium's post-apocalyptic and stylistic evolution.",
     "mathyas-pick": true
   },
   {
@@ -387,7 +387,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
     "genres": "Dramma",
     "director": "Edoardo De Angelis",
-    "ai_reason": "Edoardo De Angelis is one of the most significant voices in contemporary Italian auteur cinema. This intimate, fierce family drama avoids standard comedy tropes for deep psychological exploration.",
+    "ai_reason": "Edoardo De Angelis represents the high-water mark of contemporary Italian auteur cinema, offering a visceral and stylistically distinct family drama.",
     "mathyas-pick": true
   },
   {
