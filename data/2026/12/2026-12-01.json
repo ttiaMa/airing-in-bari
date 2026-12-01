@@ -67,7 +67,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kfczsvfehVNDwzWiPuKAuQclzl7.jpg",
     "genres": "Animazione, Avventura, Fantasy",
     "director": "Travis Knight",
-    "ai_reason": "The latest achievement from Laika and Travis Knight, representing the zenith of contemporary stop-motion and prestige world-building.",
+    "ai_reason": "A pinnacle of prestige animation from LAIKA and Travis Knight, the studio redefining the medium’s artistic boundaries through painstaking stop-motion craftsmanship.",
     "mathyas-pick": true
   },
   {
@@ -91,7 +91,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "Martin McDonagh’s transition to the Chilean landscape promises his trademark blend of macabre humor and sophisticated character study.",
+    "ai_reason": "Acclaimed auteur Martin McDonagh returns with a high-caliber thriller featuring a stellar cast; a major cinematic event for any serious cinephile.",
     "mathyas-pick": true
   },
   {
@@ -115,7 +115,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/5wCKBi6RbeMhr8jPjivaEaWb6c0.jpg",
     "genres": "Dramma",
     "director": "Luchino Visconti",
-    "ai_reason": "Visconti’s neo-realist masterpiece is a crucial re-release for any devotee of cinema history, anchored by Anna Magnani's volcanic performance.",
+    "ai_reason": "An essential masterpiece of Italian Neorealism by Luchino Visconti, featuring a monumental performance by Anna Magnani; a cornerstone of cinema history.",
     "mathyas-pick": true
   },
   {
@@ -202,11 +202,11 @@
     "original_title": "Ebenezer",
     "overview": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
     "release_date": "2026-11-11",
-    "vote_average": 7.521,
+    "vote_average": 7.5,
     "poster_url": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
     "genres": "Fantasy, Commedia",
     "director": "Ti West",
-    "ai_reason": "A subversive reimagining by indie-horror auteur Ti West, elevating a traditional narrative into a surrealist, genre-blending event.",
+    "ai_reason": "Elevated genre director Ti West brings his distinct, auteurist vision to a classic tale, backed by an elite cast including Ian McKellen and Johnny Depp.",
     "mathyas-pick": true
   },
   {
@@ -287,11 +287,11 @@
     "original_title": "Fjord",
     "overview": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
     "release_date": "2026-06-13",
-    "vote_average": 7.23,
+    "vote_average": 7.245,
     "poster_url": "https://image.tmdb.org/t/p/w500/e6qR7qbqxe66vh2ONZ8d5pCphA6.jpg",
     "genres": "Dramma",
     "director": "Cristian Mungiu",
-    "ai_reason": "Cristian Mungiu, a titan of the Romanian New Wave, crafts a sterile and haunting moral inquiry that demands intellectual engagement.",
+    "ai_reason": "A rigorous, high-stakes moral and judicial drama from Palme d’Or winner Cristian Mungiu, one of the most significant voices in contemporary world cinema.",
     "mathyas-pick": true
   },
   {
@@ -315,7 +315,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/aV3dZ2xlUoGHT0N6a47ZZOACZmv.jpg",
     "genres": "Dramma",
     "director": "Rodrigo Sorogoyen",
-    "ai_reason": "A rigorous psychological investigation by Rodrigo Sorogoyen, examining the predatory nature of artistic genius with Javier Bardem at its center.",
+    "ai_reason": "Rodrigo Sorogoyen, one of Spain’s most vital and visceral modern auteurs, delivers a tense psychological exploration starring the legendary Javier Bardem.",
     "mathyas-pick": true
   },
   {
@@ -368,7 +368,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/nQvEwHHEwaDbEy6G0Xkyki0G13O.jpg",
     "genres": "Animazione, Azione, Fantascienza",
     "director": "芦田豊雄",
-    "ai_reason": "An indispensable theatrical restoration of the 1986 Japanese masterpiece, vital for its influence on post-apocalyptic visual language.",
+    "ai_reason": "A foundational pillar of adult Japanese animation; a vital theatrical re-release of a genre-defining cult classic.",
     "mathyas-pick": true
   },
   {
@@ -393,8 +393,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
     "genres": "Dramma",
     "director": "Edoardo De Angelis",
-    "ai_reason": "Edoardo De Angelis continues his streak of high-brow Italian cinema with this fierce, auteur-driven exploration of Neapolitan domesticity.",
-    "mathyas-pick": true
+    "mathyas-pick": false
   },
   {
     "title": "HEXE - IL REGNO DELLE STREGHE",
