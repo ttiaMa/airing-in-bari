@@ -1,0 +1,600 @@
+[
+  {
+    "title": "WILD HORSE NINE",
+    "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Bastián Bodenhöfer",
+    "details": "Esilarante e raggelante. Il film più politico di un cineasta che non smette di superarsi. Commedia, Drammatico - Regno Unito, USA 2026. Durata 118 Minuti.",
+    "cinemas": [
+      {
+        "name": "Abc",
+        "times": [
+          "20:30"
+        ]
+      }
+    ],
+    "tmdb_id": 891621,
+    "tmdb_title": "Wild Horse Nine",
+    "original_title": "Wild Horse Nine",
+    "overview": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
+    "release_date": "2026-10-30",
+    "vote_average": 7.898,
+    "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
+    "genres": "Commedia, Crime, Thriller",
+    "director": "Martin McDonagh",
+    "ai_reason": "A major cinematic event directed by Martin McDonagh, featuring his signature dark wit and an exceptional cast.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
+    "cast": "",
+    "details": "Un soliloquio intimista, spiazzante e vitale. Dove la musica diventa ricerca di senso e vocazione d'artista. Documentario, Italia 2026. Durata 84 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "16:00",
+          "21:00"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "20:00"
+        ]
+      }
+    ],
+    "tmdb_id": 1726926,
+    "tmdb_title": "Lorenzo - L’incredibile avventura di Jovanotti",
+    "original_title": "Lorenzo - L’incredibile avventura di Jovanotti",
+    "overview": "Il racconto di una vita straordinaria: le canzoni, il successo, i viaggi, la bici, dalla piccola radio locale alle folle oceaniche di pubblico. Il film attraversa ciò che conosciamo e arriva in un luogo più intimo, segreto, sorprendente. Dove l’artista che tutti conosciamo diventa la persona che pochissimi hanno davvero incontrato.",
+    "release_date": "2026-11-26",
+    "vote_average": 7.833,
+    "poster_url": "https://image.tmdb.org/t/p/w500/bDaSr4TwA8jvKRuWBgEDCK6lJL.jpg",
+    "genres": "Documentario, Musica",
+    "director": "Dario Zonta, Carlo Zoratti",
+    "mathyas-pick": false
+  },
+  {
+    "title": "MUSTANG",
+    "cast": "",
+    "details": "Un racconto commovente e senza filtri, in cui il ricordo non si ferma alla perdita, ma si lascia andare al flusso della vita. Documentario, Italia 2026. Durata 105 Minuti.",
+    "cinemas": [
+      {
+        "name": "Galleria",
+        "times": [
+          "18:15"
+        ]
+      }
+    ],
+    "tmdb_id": 336804,
+    "tmdb_title": "Mustang",
+    "original_title": "Mustang",
+    "overview": "Mustang è l'opera prima della regista Deniz Gamze Ergüven, scelta per rappresentare la Francia ai Premi Oscar 2015. Racconta la storia di cinque giovani sorelle che lottano per la loro libertà contro un potere maschile e patriarcale soffocante.",
+    "release_date": "2015-06-17",
+    "vote_average": 7.7,
+    "poster_url": "https://image.tmdb.org/t/p/w500/r999TpiqMJdTAJ2bphJt4i7ZhOv.jpg",
+    "genres": "Dramma",
+    "director": "Deniz Gamze Ergüven",
+    "ai_reason": "A critically adored indie masterpiece and Oscar-nominated triumph of modern world cinema.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
+    "cast": "Mckenna Grace, Jennifer Lawrence, Joseph Zada, Josh Hutcherson",
+    "details": "Il ritorno della saga ribalta le certezze dello spettatore e trova un'inquietante risonanza con l'attuale movimento studentesco. Azione, Avventura, Fantasy - USA 2026. Durata 158 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "17:20",
+          "20:50",
+          "21:10"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "16:00",
+          "18:15",
+          "20:15",
+          "21:15"
+        ]
+      }
+    ],
+    "tmdb_id": 1300968,
+    "tmdb_title": "Hunger Games - L'alba sulla mietitura",
+    "original_title": "The Hunger Games: Sunrise on the Reaping",
+    "overview": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
+    "release_date": "2026-11-18",
+    "vote_average": 7.654,
+    "poster_url": "https://image.tmdb.org/t/p/w500/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
+    "genres": "Fantascienza, Azione, Avventura",
+    "director": "Francis Lawrence",
+    "mathyas-pick": false
+  },
+  {
+    "title": "SE DOMANI NON TORNO",
+    "cast": "Tommaso Allione, Tecla Bossi, Sabrina Martina, Filippo Timi",
+    "details": "Una storia intima di perdita e disperazione che diventa riflessione sul patriarcato. Con l'interpretazione potentissima di Filippo Timi. Drammatico, Italia 2026. Durata 107 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "19:45"
+        ]
+      }
+    ],
+    "tmdb_id": 1583853,
+    "tmdb_title": "Se domani non torno",
+    "original_title": "Se domani non torno",
+    "overview": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
+    "release_date": "2026-11-05",
+    "vote_average": 7.576,
+    "poster_url": "https://image.tmdb.org/t/p/w500/yfnAxbirYCIm1qP9ZT9LjYIj6DQ.jpg",
+    "genres": "Dramma",
+    "director": "Paola Randi",
+    "mathyas-pick": false
+  },
+  {
+    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
+    "cast": "Johnny Depp, Ian McKellen, Sam Claflin, Arthur Conti",
+    "details": "Un one-man-show gotico e grottesco, in cui Johnny Depp è mattatore. Drammatico, Fantasy - USA 2026. Durata 116 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "16:55",
+          "18:40",
+          "21:15",
+          "22:25"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "17:15",
+          "21:50"
+        ]
+      }
+    ],
+    "tmdb_id": 1567605,
+    "tmdb_title": "Scrooge e gli spiriti del Natale",
+    "original_title": "Ebenezer",
+    "overview": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
+    "release_date": "2026-11-11",
+    "vote_average": 7.514,
+    "poster_url": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
+    "genres": "Fantasy, Commedia",
+    "director": "Ti West",
+    "ai_reason": "Horror auteur Ti West brings his singular, arthouse sensibilities to a surreal reimagining of a holiday classic.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "IL GATTO COL CAPPELLO",
+    "cast": "Stefano Fresi, Luigi Luciano, Bill Hader, Matt Berry",
+    "details": "Un divertimento trascinante che procede a rotta di collo ci racconta la dimensione allegramente anarchica dell'infanzia. Animazione, USA 2026. Durata 107 Minuti.",
+    "cinemas": [
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "16:15"
+        ]
+      }
+    ],
+    "tmdb_id": 1117898,
+    "tmdb_title": "Il gatto col cappello",
+    "original_title": "The Cat in the Hat",
+    "overview": "Scopri Il Gatto col Cappello come non l’hai mai visto prima! Dal meraviglioso e stravagante mondo di Dr. Seuss, Il Gatto col Cappello arriva per la prima volta sul grande schermo da protagonista di un film d’animazione: un’avventura epica, inedita e piena di brio, dove regnano magia, caos e tanta allegria. Facendo ciò che gli riesce meglio, il Gatto porta gioia ai bambini con il suo umorismo esilarante, unico e irriverente, trasportandoli in un viaggio fantastico verso un mondo mai visto prima.",
+    "release_date": "2026-10-31",
+    "vote_average": 7.368,
+    "poster_url": "https://image.tmdb.org/t/p/w500/reGVZn7oCOXM5oaOTjV4MZhFwqT.jpg",
+    "genres": "Animazione, Fantasy, Avventura, Famiglia, Commedia",
+    "director": "Erica Rivinoja, Alessandro Carloni",
+    "mathyas-pick": false
+  },
+  {
+    "title": "FJORD",
+    "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed, Lisa Loven Kongsli",
+    "details": "Mungiu delinea in terra norvegese uno scontro ideologico. Sorprendente Sebastian Stan. Drammatico, Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia 2026. Durata 146 Minuti.",
+    "cinemas": [
+      {
+        "name": "Galleria",
+        "times": [
+          "15:40"
+        ]
+      },
+      {
+        "name": "Il Piccolo",
+        "times": [
+          "18:00"
+        ]
+      }
+    ],
+    "tmdb_id": 1401459,
+    "tmdb_title": "Fjord",
+    "original_title": "Fjord",
+    "overview": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
+    "release_date": "2026-06-13",
+    "vote_average": 7.264,
+    "poster_url": "https://image.tmdb.org/t/p/w500/e6qR7qbqxe66vh2ONZ8d5pCphA6.jpg",
+    "genres": "Dramma",
+    "director": "Cristian Mungiu",
+    "ai_reason": "A high-stakes moral drama from Palme d'Or winner Cristian Mungiu, featuring indie icons Sebastian Stan and Renate Reinsve.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "TI PRESENTO I FOTTER",
+    "cast": "Robert De Niro, Ben Stiller, Ariana Grande, Owen Wilson",
+    "details": "Un film gentile, divertente e piacevole. Che ci fa stare in una zona di comfort, con situazioni già conosciute. Commedia, USA 2026. Durata 105 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "16:50",
+          "19:30",
+          "21:30"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "19:00",
+          "21:50"
+        ]
+      }
+    ],
+    "tmdb_id": 1400336,
+    "tmdb_title": "Ti presento i Fotter",
+    "original_title": "Focker In-Law",
+    "overview": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
+    "release_date": "2026-11-21",
+    "vote_average": 7.239,
+    "poster_url": "https://image.tmdb.org/t/p/w500/ekWQkK9aI41TUBX4nrmKUyfW5ly.jpg",
+    "genres": "Commedia, Romance",
+    "director": "John Hamburg",
+    "mathyas-pick": false
+  },
+  {
+    "title": "L'ESSERE AMATO",
+    "cast": "Javier Bardem, Vicky Luengo, Melina Matthews, Marina Foïs",
+    "details": "Sorogoyen spinge e si diverte ad esplorare la Settima Arte in tutte le sue potenzialità. Un film-mondo sui limiti dell'amore. Drammatico, Spagna 2026. Durata 135 Minuti.",
+    "cinemas": [
+      {
+        "name": "Il Piccolo",
+        "times": [
+          "20:30"
+        ]
+      }
+    ],
+    "tmdb_id": 1074074,
+    "tmdb_title": "L'essere amato",
+    "original_title": "El ser querido",
+    "overview": "L'acclamato regista Esteban Martínez è una vera e propria leggenda, noto tanto per i suoi capolavori quanto per il suo difficile passato segnato da violenza ed eccessi. Per il suo nuovo e ambizioso progetto, decide di offrire a sua figlia Emilia un ruolo, con il pretesto di rilanciare la sua carriera di attrice ormai in stallo.",
+    "release_date": "2026-05-16",
+    "vote_average": 7,
+    "poster_url": "https://image.tmdb.org/t/p/w500/aV3dZ2xlUoGHT0N6a47ZZOACZmv.jpg",
+    "genres": "Dramma",
+    "director": "Rodrigo Sorogoyen",
+    "ai_reason": "An elevated character study by acclaimed Spanish auteur Rodrigo Sorogoyen, starring Javier Bardem.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "DIO RIDE",
+    "cast": "Pierfrancesco Favino, Silvio Orlando, Alma Noce, Francesco Gheghi",
+    "details": "Il film più ambizioso e riuscito di Giovanni Veronesi. Commedia, Italia 2026. Durata 114 Minuti.",
+    "cinemas": [
+      {
+        "name": "Abc",
+        "times": [
+          "18:20"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "17:30"
+        ]
+      }
+    ],
+    "tmdb_id": 1506710,
+    "tmdb_title": "Dio ride",
+    "original_title": "Dio ride",
+    "overview": "Nel cuore del ‘600, Frate Leopoldo da Casamacchia racconta il Vangelo con una gioia e una libertà mai viste prima. Mentre la Chiesa parla in latino, lui parla alla gente di un Dio vicino, capace di portare sollievo, speranza e persino di ridere insieme agli uomini. La sua voce si diffonde di villaggio in villaggio, conquistando migliaia di persone e svuotando le chiese. L’eco del suo messaggio arriva fino a Roma, dove il Papa affida il caso al cardinale Maculani, il più autorevole inquisitore del tempo. Quello che nasce come un processo si trasforma in un confronto inatteso, capace di mettere in crisi convinzioni apparentemente incrollabili. Mentre il destino di Leopoldo sembra segnato, il dubbio comincia a cambiare anche chi lo giudica. Perché si può spegnere una voce, ma non ciò che quella voce ha lasciato negli altri.",
+    "release_date": "2026-10-29",
+    "vote_average": 6.9,
+    "poster_url": "https://image.tmdb.org/t/p/w500/p5cuENoUviYoK6IBHg2FS4oTRGD.jpg",
+    "genres": "Commedia, Dramma",
+    "director": "Giovanni Veronesi",
+    "mathyas-pick": false
+  },
+  {
+    "title": "IL FUOCO CHE TI PORTI DENTRO",
+    "cast": "Vanessa Scalera, Lino Musella, Elena Radonicich, Ivana Lotito",
+    "details": "La famiglia è un luogo di barbarie. De Angelis la racconta senza sconti, servendosi di un cast di grandi attori. Drammatico, Italia 2026. Durata 94 Minuti.",
+    "cinemas": [
+      {
+        "name": "Galleria",
+        "times": [
+          "16:05",
+          "18:25",
+          "21:00"
+        ]
+      }
+    ],
+    "tmdb_id": 1632188,
+    "tmdb_title": "Il fuoco che ti porti dentro",
+    "original_title": "Il fuoco che ti porti dentro",
+    "overview": "Antonio, fuggito molti anni fa da Napoli, ha costruito a Milano una famiglia e una carriera di successo, lontano da sua madre Angela, una donna esagerata nel bene e nel male, irresistibile, antica e ostile come poche, che lo ha raggiunto per Natale e sembra decisa a restare. La cena della Vigilia diventa così un campo di battaglia emotivo, comico e feroce al tempo stesso che fa riemergere un passato di sopraffazioni e incomprensioni. Con un tenace cappone che non vuole saperne di finire in pentola, una figlia che non si sa se mai arriverà e un illustre ospite inatteso, la serata si trasforma in una resa dei conti tra madre e figlio destinata a cambiare per sempre il senso del loro legame: un amore che brucia come un fuoco dentro e che mai si consuma, neppure andando via.",
+    "release_date": "2026-11-19",
+    "vote_average": 6.813,
+    "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
+    "genres": "Dramma",
+    "director": "Edoardo De Angelis",
+    "ai_reason": "A visceral domestic drama from Edoardo De Angelis, one of the most distinctive voices in contemporary Italian auteur cinema.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "KEN IL GUERRIERO - IL FILM",
+    "cast": "Akira Kamiya, Yuriko Yamamoto, Kenji Utsumi, Chikao Ohtsuka",
+    "details": "Un film brutale ed originale che continua a colpire ancora oggi per la sua violenza e le scene splatter. Animazione, Azione, Drammatico - Giappone 1986. Durata 110 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "18:00"
+        ]
+      }
+    ],
+    "tmdb_id": 19877,
+    "tmdb_title": "Ken il guerriero - Il film",
+    "original_title": "北斗の拳",
+    "overview": "Dopo una guerra nucleare che ha trasformato la Terra in un immenso deserto senza vita, il mondo è piombato nel caos e nella violenza. I maestri di Hokuto e di Nanto, due potenti scuole di arti marziali, si fronteggiano fra loro. Kenshiro, legittimo successore della scuola di Hokuto, va in cerca dell'amata Julia che è stata rapita da Shin di Nanto; ma deve anche fronteggiare l'ambizione di Raoul, suo fratello adottivo, che intende dominare il mondo con la forza.",
+    "release_date": "1986-03-08",
+    "vote_average": 6.8,
+    "poster_url": "https://image.tmdb.org/t/p/w500/nQvEwHHEwaDbEy6G0Xkyki0G13O.jpg",
+    "genres": "Animazione, Azione, Fantascienza",
+    "director": "芦田豊雄",
+    "ai_reason": "A significant theatrical re-release of a seminal Japanese animation classic for cult cinema enthusiasts.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "BUDDY",
+    "cast": "Delaney Quinn, Caleb Williams, Eric Bauza, Patton Oswalt",
+    "details": "Un horror originale ed avvincente. Con un unicorno possessivo, che non dimenticheremo facilmente. Horror, USA 2026. Durata 95 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "21:50"
+        ]
+      }
+    ],
+    "tmdb_id": 1514026,
+    "tmdb_title": "Buddy",
+    "original_title": "Buddy",
+    "overview": "Un gruppo di bambini affetti da amnesia rimane intrappolato in uno show televisivo per ragazzi degli anni '90. Lo spettacolo si trasforma rapidamente in un terrificante incubo, costringendo i partecipanti a trovare un modo per sfuggire alla folle trasmissione.",
+    "release_date": "2026-08-27",
+    "vote_average": 6.692,
+    "poster_url": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+    "genres": "Horror, Commedia, Fantasy",
+    "director": "Casper Kelly",
+    "ai_reason": "A surrealist, meta-horror nightmare from Casper Kelly, perfect for fans of elevated, boundary-pushing genre hits.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "LA BALLATA DEL RE DELLE API",
+    "cast": "Matthew McConaughey, Angelina LookingGlass, Jake Horowitz, Owen Teague",
+    "details": "Una meravigliosa sorpresa diretta con grazia rara e con una grandissima interpretazione di Matthew McConaughey. Drammatico, Thriller - USA, Regno Unito 2025. Durata 130 Minuti.",
+    "cinemas": [
+      {
+        "name": "Splendor",
+        "times": [
+          "16:15"
+        ]
+      }
+    ],
+    "tmdb_id": 1124142,
+    "tmdb_title": "La ballata del re delle api",
+    "original_title": "The Rivals of Amziah King",
+    "overview": "Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona. Quando la figlia adottiva, con cui non ha più rapporti da tempo, fa ritorno inaspettatamente, Amziah coglie al volo l'occasione per riallacciare i rapporti e creare un'attività di famiglia. Ma il mercato del miele è spietato e i rivali di Amziah minacciano di distruggere tutto ciò che ha costruito.",
+    "release_date": "2026-08-13",
+    "vote_average": 6.6,
+    "poster_url": "https://image.tmdb.org/t/p/w500/bsUZIWpF5ZvU9oZTBL9pHw1DTP9.jpg",
+    "genres": "Dramma, Crime",
+    "director": "Andrew Patterson",
+    "ai_reason": "The long-awaited sophomore feature from Andrew Patterson, the visionary director behind 'The Vast of Night'.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "IL RUMORE DELLE COSE NUOVE",
+    "cast": "Emanuela Fanelli, Edoardo Pesce, Claudia Pandolfi, Lino Musella",
+    "details": "Un congegno narrativo che sacrifica realismo e spontaneità al tentativo di stupire. Commedia, Italia 2026. Durata 113 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "18:15",
+          "21:05"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "21:30"
+        ]
+      }
+    ],
+    "tmdb_id": 1544126,
+    "tmdb_title": "Il rumore delle cose nuove",
+    "original_title": "Il rumore delle cose nuove",
+    "overview": "Andrea è un fotografo, Andreina un’infermiera, e se oggi Andrea è ancora vivo è perché Andreina gli ha donato un pezzo di sé. Umberto al lavoro allevia il dolore e a casa lo infligge ad Alba, che aveva sogni semplici e ora ha smesso di sognare. Ralph di mestiere riproduce suoni, Viola è un’attrice che ha scelto di recitare anche nella vita. E poi c’è Mirko, che ha dieci anni ma fa tanto rumore. Tre famiglie, che per anni si sono sfiorate nelle strade di Milano senza conoscersi, trascorrono le loro esistenze fra rancori, bugie e momenti di felicità finché un incontro imprevisto non stravolge tutto. Allora il caos prende il sopravvento sul fragile equilibrio che le regge e rischia di spazzarle via.",
+    "release_date": "2026-11-12",
+    "vote_average": 6.441,
+    "poster_url": "https://image.tmdb.org/t/p/w500/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
+    "genres": "Dramma",
+    "director": "Paolo Genovese",
+    "mathyas-pick": false
+  },
+  {
+    "title": "HEXE - IL REGNO DELLE STREGHE",
+    "cast": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari, Hailee Steinfeld",
+    "details": "Una storia di magia e di disobbedienza necessaria, sotto l'influenza di Wicked. Animazione, USA 2026. Durata 103 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "16:30",
+          "17:15",
+          "19:10",
+          "20:00"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "16:40",
+          "18:40",
+          "19:20"
+        ]
+      }
+    ],
+    "tmdb_id": 1538497,
+    "tmdb_title": "Hexe - Il regno delle streghe",
+    "original_title": "Hexed",
+    "overview": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
+    "release_date": "2026-11-25",
+    "vote_average": 6.4,
+    "poster_url": "https://image.tmdb.org/t/p/w500/5VAYHj5c4XB3D5o9EP4QUuJbaAi.jpg",
+    "genres": "Animazione, Avventura, Fantasy, Famiglia, Commedia",
+    "director": "Jason Hand, ฝน วีระสุนทร",
+    "mathyas-pick": false
+  },
+  {
+    "title": "È ANDATA COSÌ",
+    "cast": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini, Leonardo Lidi",
+    "details": "Una scatenata e surreale commedia sentimentale che raccoglie il meglio dell'eredità della commedia all'italiana. Commedia, Italia 2026. Durata 120 Minuti.",
+    "cinemas": [
+      {
+        "name": "Galleria",
+        "times": [
+          "21:10"
+        ]
+      }
+    ],
+    "tmdb_id": 1329664,
+    "tmdb_title": "È andata così",
+    "original_title": "È andata così",
+    "overview": "Cecilia (Valentina Lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. Per fronteggiare un’improvvisa situazione di crisi chiede aiuto agli uomini della sua vita: Christophe (Valerio Mastandrea), il suo primo grande amore e padre della sua figlia maggiore, regista teatrale che vive nel ricordo della sua sfolgorante carriera. Guido (Leonardo Lidi), padre del suo secondo figlio, ex manager promettente, che ha deciso di dare una svolta alla sua vita diventando un rider. E, infine, Tony (Michele Riondino), sedicente manager musicale, ma l’unico che l’ha sposata… per poi lasciarla per un’altra.",
+    "release_date": "2026-11-26",
+    "vote_average": 6,
+    "poster_url": "https://image.tmdb.org/t/p/w500/IpSuXa9O1yWq38g0bzhEmlXUX6.jpg",
+    "genres": "Commedia",
+    "director": "Gianni Zanasi",
+    "mathyas-pick": false
+  },
+  {
+    "title": "IL RISVEGLIO DI BOIÚNA",
+    "cast": "Logan Marshall-Green, Jessica Rothe, Kiana Madeira, Jackson Bews",
+    "details": "Horror ecologico-sociale, più ambizioso che riuscito. Horror, USA, Germania 2026. Durata 104 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "22:10"
+        ]
+      }
+    ],
+    "tmdb_id": 1244523,
+    "tmdb_title": "Il risveglio di Boiúna",
+    "original_title": "Beware Boiúna",
+    "overview": "Un gruppo di giovani medici impegnato a portare assistenza sanitaria nei villaggi più remoti dell’Amazzonia è costretto a fuggire nella giungla dopo un violento scontro con alcuni uomini coinvolti nella costruzione di una strada. Ma nelle profondità della foresta li attende una minaccia ancora più terrificante: Boiúna, un gigantesco serpente leggendario che sembra essere molto più di una semplice creatura del folklore. Braccati in un ambiente estremo e implacabile, i protagonisti dovranno lottare per sopravvivere contro un predatore che domina la giungla da milioni di anni.",
+    "release_date": "2026-10-01",
+    "vote_average": 5.9,
+    "poster_url": "https://image.tmdb.org/t/p/w500/mBvXcLHu1v7U8JiooBizBNbQPRy.jpg",
+    "genres": "Avventura, Horror, Thriller",
+    "director": "Mike P. Nelson",
+    "mathyas-pick": false
+  },
+  {
+    "title": "STORIE PARALLELE",
+    "cast": "Isabelle Huppert, Virginie Efira, Vincent Cassel, Pierre Niney",
+    "details": "Una lezione su ciò che sta alla base del fare cinema: la sceneggiatura. Drammatico, Thriller - Francia, Italia, Belgio 2026. Durata 139 Minuti.",
+    "cinemas": [
+      {
+        "name": "Splendor",
+        "times": [
+          "18:30",
+          "21:00"
+        ]
+      }
+    ],
+    "tmdb_id": 1157869,
+    "tmdb_title": "Storie parallele",
+    "original_title": "Histoires parallèles",
+    "overview": "Sylvie, una scrittrice in cerca d’ispirazione per il suo nuovo romanzo, inizia a osservare di nascosto i vicini, immaginando le loro vite. Quando assume il giovane Adam per aiutarla nella quotidianità, la sua presenza sconvolge ogni equilibrio, fino a rendere sempre più sottile il confine tra realtà e finzione.",
+    "release_date": "2026-05-14",
+    "vote_average": 5.8,
+    "poster_url": "https://image.tmdb.org/t/p/w500/sKa694GSjSMACf4VkW5364qUQPv.jpg",
+    "genres": "Dramma, Thriller, Mistero",
+    "director": "Asghar Farhadi",
+    "ai_reason": "Double Oscar-winner Asghar Farhadi directs the legendary Isabelle Huppert in a sophisticated psychological mystery.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "UN WEEKEND ARTIFICIALE",
+    "cast": "Leonardo Pieraccioni, Giulia Vecchio, Luigi Luciano, Massimo Ceccherini",
+    "details": "Pieraccioni dirige una commedia fiera d'una radicale toscanità. Con uno sguardo dotato di una certa grazia. Commedia, Italia 2026. Durata 91 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "16:15"
+        ]
+      }
+    ],
+    "tmdb_id": 1723882,
+    "tmdb_title": "Un weekend artificiale",
+    "original_title": "Un weekend artificiale",
+    "overview": "Leonardo, parrucchiere fiorentino, viene invitato insieme ad altri sei sconosciuti in una villa da sogno per partecipare a un esperimento senza precedenti: dovranno scoprire chi tra di loro è un umanoide creato con l’intelligenza artificiale. Un incasinatissimo weekend di sospetti, emozioni e colpi di scena… prima che siano i sentimenti e la vita vera a mandare tutti in tilt.",
+    "release_date": "2026-11-12",
+    "vote_average": 5.722,
+    "poster_url": "https://image.tmdb.org/t/p/w500/x8fbJstLDEYYlJSCDj3v0MD9Lqd.jpg",
+    "genres": "Commedia, Fantascienza",
+    "director": "Leonardo Pieraccioni",
+    "mathyas-pick": false
+  },
+  {
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "cast": "Valentino Picone, Salvo Ficarra, Anna Foglietta, Vittoria Puccini",
+    "details": "Tutto ciò che ci aspettiamo da Ficarra&Picone. Qualche battuta gustosa, battibecchi divertenti, un po' di tenerezza e una spruzzata di pathos. Commedia, Italia 2026. Durata 92 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "16:25",
+          "18:50",
+          "20:45",
+          "22:35"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "16:40",
+          "19:10",
+          "19:40",
+          "21:40"
+        ]
+      }
+    ],
+    "tmdb_id": 1708090,
+    "tmdb_title": "La notte delle fragole",
+    "original_title": "La notte delle fragole",
+    "overview": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
+    "release_date": "2026-11-26",
+    "vote_average": 5.688,
+    "poster_url": "https://image.tmdb.org/t/p/w500/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
+    "genres": "Commedia",
+    "director": "Alessandro Genovesi",
+    "mathyas-pick": false
+  }
+]
