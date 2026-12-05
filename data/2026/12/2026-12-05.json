@@ -80,7 +80,8 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
     "genres": "Commedia, Dramma",
     "director": "Jordan Firstman",
-    "mathyas-pick": false
+    "ai_reason": "An indie selection showcasing the directorial debut of Jordan Firstman, a provocative and distinct new voice in modern cinema.",
+    "mathyas-pick": true
   },
   {
     "title": "WILD HORSE NINE",
@@ -103,7 +104,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "Auteur Martin McDonagh delivers his signature blend of razor-sharp wit and dark psychological complexity.",
+    "ai_reason": "Auteur Martin McDonagh brings his distinct blend of dark existentialism and sharp wit to a 1970s CIA thriller featuring an impeccable ensemble cast.",
     "mathyas-pick": true
   },
   {
@@ -139,7 +140,8 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
     "genres": "Animazione, Commedia, Fantasy, Avventura, Famiglia",
     "director": "Andrew Adamson, Vicky Jenson",
-    "mathyas-pick": false
+    "ai_reason": "A seminal re-release of a modern classic that fundamentally altered the landscape of animation history, winning the first-ever Oscar in its category.",
+    "mathyas-pick": true
   },
   {
     "title": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
@@ -201,7 +203,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
     "genres": "Fantasy, Commedia",
     "director": "Ti West",
-    "ai_reason": "Indie horror darling Ti West applies his elevated genre sensibility to a subversive, auteur-led holiday retelling.",
+    "ai_reason": "Emerging genre auteur Ti West reimagines a holiday staple through his unique, elevated lens, backed by a cast of veteran prestige actors.",
     "mathyas-pick": true
   },
   {
@@ -225,7 +227,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/e6qR7qbqxe66vh2ONZ8d5pCphA6.jpg",
     "genres": "Dramma",
     "director": "Cristian Mungiu",
-    "ai_reason": "A rigorous moral drama from Cristian Mungiu, a titan of the New Romanian Cinema and Palme d'Or winner.",
+    "ai_reason": "Cristian Mungiu, a master of the Romanian New Wave and Palme d'Or winner, offers a rigorous and chilly investigation into cultural friction and moral dogma.",
     "mathyas-pick": true
   },
   {
@@ -283,6 +285,37 @@
     "mathyas-pick": false
   },
   {
+    "title": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
+    "cast": "Pedro Pascal, Olivia Wilde, Eva Victor, Will Arnett",
+    "details": "Un vorticoso dramma in cui la musica fa da contrappunto agli eventi (anche tragici) di Pedro Pascal. Drammatico, USA 2026. Durata 124 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "19:35",
+          "18:00"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "14:00"
+        ]
+      }
+    ],
+    "tmdb_id": 1452168,
+    "tmdb_title": "Behemoth! - Una vita. Da ricomporre.",
+    "original_title": "Behemoth!",
+    "overview": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
+    "release_date": "2026-12-02",
+    "vote_average": 6.9,
+    "poster_url": "https://image.tmdb.org/t/p/w500/kexE91G0PoN3EnAfnHFTasiHnqR.jpg",
+    "genres": "Musica, Dramma",
+    "director": "Tony Gilroy",
+    "ai_reason": "A prestige production from Tony Gilroy, a filmmaker known for intelligent, high-stakes drama, exploring the intersections of music and identity.",
+    "mathyas-pick": true
+  },
+  {
     "title": "DIO RIDE",
     "cast": "Pierfrancesco Favino, Silvio Orlando, Alma Noce, Francesco Gheghi",
     "details": "Il film più ambizioso e riuscito di Giovanni Veronesi. Commedia, Italia 2026. Durata 114 Minuti.",
@@ -328,38 +361,8 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
     "genres": "Dramma",
     "director": "Edoardo De Angelis",
-    "ai_reason": "A major work of contemporary Italian cinema by Edoardo De Angelis, exploring deep-seated family dynamics with prestige.",
+    "ai_reason": "Edoardo De Angelis continues his ascent as a major Italian auteur with this visceral and visually arresting Neapolitan chamber drama.",
     "mathyas-pick": true
-  },
-  {
-    "title": "BEHEMOTH! UNA VITA. DA RICOMPORRE.",
-    "cast": "Pedro Pascal, Olivia Wilde, Eva Victor, Will Arnett",
-    "details": "Un vorticoso dramma in cui la musica fa da contrappunto agli eventi (anche tragici) di Pedro Pascal. Drammatico, USA 2026. Durata 124 Minuti.",
-    "cinemas": [
-      {
-        "name": "The Space Casamassima",
-        "times": [
-          "19:35",
-          "18:00"
-        ]
-      },
-      {
-        "name": "Uci Cinemas Showville",
-        "times": [
-          "14:00"
-        ]
-      }
-    ],
-    "tmdb_id": 1452168,
-    "tmdb_title": "Behemoth! - Una vita. Da ricomporre.",
-    "original_title": "Behemoth!",
-    "overview": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
-    "release_date": "2026-12-02",
-    "vote_average": 6.75,
-    "poster_url": "https://image.tmdb.org/t/p/w500/kexE91G0PoN3EnAfnHFTasiHnqR.jpg",
-    "genres": "Musica, Dramma",
-    "director": "Tony Gilroy",
-    "mathyas-pick": false
   },
   {
     "title": "BUDDY",
@@ -383,7 +386,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
     "genres": "Horror, Commedia, Fantasy",
     "director": "Casper Kelly",
-    "ai_reason": "A surrealist, psychological nightmare from emerging auteur Casper Kelly, perfect for fans of arthouse genre bending.",
+    "ai_reason": "From the visionary behind surrealist cult hits, this meta-horror nightmare subverts 90s nostalgia with the exact brand of weirdness cinephiles crave.",
     "mathyas-pick": true
   },
   {
@@ -471,7 +474,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "An essential work by legendary Italian auteur Nanni Moretti, exploring the delicate architecture of human relationships.",
+    "ai_reason": "Nanni Moretti, a titan of Italian auteurism, returns with a poignant adaptation that delves into the complexities of human connection and the circularity of time.",
     "mathyas-pick": true
   },
   {
@@ -520,7 +523,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/sKa694GSjSMACf4VkW5364qUQPv.jpg",
     "genres": "Dramma, Thriller, Mistero",
     "director": "Asghar Farhadi",
-    "ai_reason": "Two-time Oscar winner Asghar Farhadi directs the incomparable Isabelle Huppert in a sophisticated meta-narrative.",
+    "ai_reason": "A high-brow meta-narrative from two-time Oscar winner Asghar Farhadi, featuring a prestigious European cast led by the legendary Isabelle Huppert.",
     "mathyas-pick": true
   },
   {
@@ -580,7 +583,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/51ZAUOiqz5HCMT1vkhiBocrrWLg.jpg",
     "genres": "Dramma",
     "director": "Кантемир Балагов",
-    "ai_reason": "Cannes favorite Kantemir Balagov continues his exploration of visceral, auteur-driven cinema with this international production.",
+    "ai_reason": "Kantemir Balagov is one of the most vital voices in contemporary world cinema; his exploration of bodies and relationships is essential viewing for any serious cinephile.",
     "mathyas-pick": true
   },
   {
