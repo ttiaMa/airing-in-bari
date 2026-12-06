@@ -32,7 +32,7 @@
     "original_title": "Spider-Man: Brand New Day",
     "overview": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato interamente alla protezione della sua città. Uno Spider-Man a tempo pieno. Ma con l'intensificarsi delle richieste, la pressione innesca una sorprendente evoluzione fisica che minaccia la sua stessa esistenza, mentre, una strana nuova serie di crimini, dà origine a una delle minacce più potenti che abbia mai affrontato.",
     "release_date": "2026-07-29",
-    "vote_average": 8.44,
+    "vote_average": 8.4,
     "poster_url": "https://image.tmdb.org/t/p/w500/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
     "genres": "Fantascienza, Azione, Avventura",
     "director": "Destin Daniel Cretton",
@@ -104,36 +104,11 @@
     "original_title": "Club Kid",
     "overview": "Diretto da Jordan Firstman",
     "release_date": "2026-11-04",
-    "vote_average": 8.044,
+    "vote_average": 8.057,
     "poster_url": "https://image.tmdb.org/t/p/w500/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
     "genres": "Commedia, Dramma",
     "director": "Jordan Firstman",
-    "ai_reason": "A sharp, satirical dive into contemporary identity and indie aesthetics from emerging creative voice Jordan Firstman.",
-    "mathyas-pick": true
-  },
-  {
-    "title": "WILD HORSE NINE",
-    "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Bastián Bodenhöfer",
-    "details": "Esilarante e raggelante. Il film più politico di un cineasta che non smette di superarsi. Commedia, Drammatico - Regno Unito, USA 2026. Durata 118 Minuti.",
-    "cinemas": [
-      {
-        "name": "Abc",
-        "times": [
-          "20:30"
-        ]
-      }
-    ],
-    "tmdb_id": 891621,
-    "tmdb_title": "Wild Horse Nine",
-    "original_title": "Wild Horse Nine",
-    "overview": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
-    "release_date": "2026-10-30",
-    "vote_average": 7.916,
-    "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
-    "genres": "Commedia, Crime, Thriller",
-    "director": "Martin McDonagh",
-    "ai_reason": "Martin McDonagh’s razor-sharp wit and a stellar ensemble cast (Rockwell, Malkovich, Buscemi) elevate this into a major cinematic event.",
-    "mathyas-pick": true
+    "mathyas-pick": false
   },
   {
     "title": "SHREK",
@@ -171,7 +146,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
     "genres": "Animazione, Commedia, Fantasy, Avventura, Famiglia",
     "director": "Andrew Adamson, Vicky Jenson",
-    "ai_reason": "An essential re-release of a modern animation classic that subverted the medium and remains a cornerstone of 21st-century cinema history.",
+    "ai_reason": "A historical re-release of a pivotal work in animation history that famously subverted the medium's traditional tropes.",
     "mathyas-pick": true
   },
   {
@@ -198,33 +173,10 @@
     "original_title": "The Hunger Games: Sunrise on the Reaping",
     "overview": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
     "release_date": "2026-11-18",
-    "vote_average": 7.646,
+    "vote_average": 7.7,
     "poster_url": "https://image.tmdb.org/t/p/w500/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
     "genres": "Fantascienza, Azione, Avventura",
     "director": "Francis Lawrence",
-    "mathyas-pick": false
-  },
-  {
-    "title": "SE DOMANI NON TORNO",
-    "cast": "Tommaso Allione, Tecla Bossi, Sabrina Martina, Filippo Timi",
-    "details": "Una storia intima di perdita e disperazione che diventa riflessione sul patriarcato. Con l'interpretazione potentissima di Filippo Timi. Drammatico, Italia 2026. Durata 107 Minuti.",
-    "cinemas": [
-      {
-        "name": "The Space Casamassima",
-        "times": [
-          "00:30"
-        ]
-      }
-    ],
-    "tmdb_id": 1583853,
-    "tmdb_title": "Se domani non torno",
-    "original_title": "Se domani non torno",
-    "overview": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
-    "release_date": "2026-11-05",
-    "vote_average": 7.543,
-    "poster_url": "https://image.tmdb.org/t/p/w500/yfnAxbirYCIm1qP9ZT9LjYIj6DQ.jpg",
-    "genres": "Dramma",
-    "director": "Paola Randi",
     "mathyas-pick": false
   },
   {
@@ -236,8 +188,7 @@
         "name": "The Space Casamassima",
         "times": [
           "20:00",
-          "21:50",
-          "00:00"
+          "21:50"
         ]
       },
       {
@@ -257,7 +208,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
     "genres": "Fantasy, Commedia",
     "director": "Ti West",
-    "ai_reason": "Ti West, a key figure in the modern indie horror renaissance, pivots his unique auteurist gaze toward a classic literary myth with a high-caliber cast.",
+    "ai_reason": "Indie horror maestro Ti West (X, Pearl) brings his subversive auteurist sensibilities to a classic tale with a high-prestige cast.",
     "mathyas-pick": true
   },
   {
@@ -281,7 +232,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/e6qR7qbqxe66vh2ONZ8d5pCphA6.jpg",
     "genres": "Dramma",
     "director": "Cristian Mungiu",
-    "ai_reason": "Cristian Mungiu, the vanguard of the Romanian New Wave and a Palme d'Or winner, returns with a clinical and devastating dissection of cultural morality.",
+    "ai_reason": "A mandatory selection for any serious cinephile; Cristian Mungiu is a titan of the Romanian New Wave and a Palme d'Or winner.",
     "mathyas-pick": true
   },
   {
@@ -308,7 +259,7 @@
     "original_title": "Focker In-Law",
     "overview": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
     "release_date": "2026-11-21",
-    "vote_average": 7.119,
+    "vote_average": 7.1,
     "poster_url": "https://image.tmdb.org/t/p/w500/ekWQkK9aI41TUBX4nrmKUyfW5ly.jpg",
     "genres": "Commedia, Romance",
     "director": "John Hamburg",
@@ -341,8 +292,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kexE91G0PoN3EnAfnHFTasiHnqR.jpg",
     "genres": "Musica, Dramma",
     "director": "Tony Gilroy",
-    "ai_reason": "Tony Gilroy’s prestige filmmaking and narrative precision make this musical drama a significant work of modern cinema.",
-    "mathyas-pick": true
+    "mathyas-pick": false
   },
   {
     "title": "IL FUOCO CHE TI PORTI DENTRO",
@@ -367,31 +317,8 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
     "genres": "Dramma",
     "director": "Edoardo De Angelis",
-    "ai_reason": "Edoardo De Angelis, a major voice in contemporary Italian cinema, offers a raw and aesthetically-driven exploration of family and legacy.",
+    "ai_reason": "Edoardo De Angelis is a vital voice in modern Italian auteur cinema, known for his gritty, aesthetically profound storytelling.",
     "mathyas-pick": true
-  },
-  {
-    "title": "DIO RIDE",
-    "cast": "Pierfrancesco Favino, Silvio Orlando, Alma Noce, Francesco Gheghi",
-    "details": "Il film più ambizioso e riuscito di Giovanni Veronesi. Commedia, Italia 2026. Durata 114 Minuti.",
-    "cinemas": [
-      {
-        "name": "Abc",
-        "times": [
-          "18:20"
-        ]
-      }
-    ],
-    "tmdb_id": 1506710,
-    "tmdb_title": "Dio ride",
-    "original_title": "Dio ride",
-    "overview": "Nel cuore del ‘600, Frate Leopoldo da Casamacchia racconta il Vangelo con una gioia e una libertà mai viste prima. Mentre la Chiesa parla in latino, lui parla alla gente di un Dio vicino, capace di portare sollievo, speranza e persino di ridere insieme agli uomini. La sua voce si diffonde di villaggio in villaggio, conquistando migliaia di persone e svuotando le chiese. L’eco del suo messaggio arriva fino a Roma, dove il Papa affida il caso al cardinale Maculani, il più autorevole inquisitore del tempo. Quello che nasce come un processo si trasforma in un confronto inatteso, capace di mettere in crisi convinzioni apparentemente incrollabili. Mentre il destino di Leopoldo sembra segnato, il dubbio comincia a cambiare anche chi lo giudica. Perché si può spegnere una voce, ma non ciò che quella voce ha lasciato negli altri.",
-    "release_date": "2026-10-29",
-    "vote_average": 6.896,
-    "poster_url": "https://image.tmdb.org/t/p/w500/p5cuENoUviYoK6IBHg2FS4oTRGD.jpg",
-    "genres": "Commedia, Dramma",
-    "director": "Giovanni Veronesi",
-    "mathyas-pick": false
   },
   {
     "title": "IL GRUFFALÒ & GRUFFALÒ E LA SUA PICCOLINA",
@@ -413,7 +340,7 @@
     "vote_average": 6.829,
     "poster_url": "https://image.tmdb.org/t/p/w500/vKKyCt3race698SsT5vJ4ZCNKKN.jpg",
     "genres": "Avventura, Animazione, Famiglia, Fantasy, televisione film",
-    "director": "Johannes Weiland, Uwe Heidschötter",
+    "director": "Uwe Heidschötter, Johannes Weiland",
     "mathyas-pick": false
   },
   {
@@ -425,8 +352,7 @@
         "name": "The Space Casamassima",
         "times": [
           "15:15",
-          "22:00",
-          "00:25"
+          "22:00"
         ]
       }
     ],
@@ -459,11 +385,11 @@
     "original_title": "Buddy",
     "overview": "Un gruppo di bambini affetti da amnesia rimane intrappolato in uno show televisivo per ragazzi degli anni '90. Lo spettacolo si trasforma rapidamente in un terrificante incubo, costringendo i partecipanti a trovare un modo per sfuggire alla folle trasmissione.",
     "release_date": "2026-08-27",
-    "vote_average": 6.674,
+    "vote_average": 6.672,
     "poster_url": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
     "genres": "Horror, Commedia, Fantasy",
     "director": "Casper Kelly",
-    "ai_reason": "A surrealist, mind-bending piece of genre experimentation from Casper Kelly, the visionary mind behind the viral 'Too Many Cooks'.",
+    "ai_reason": "Casper Kelly, the architect of surrealist viral horror, offers a meta-textual and nightmarish exploration of psychological trauma and nostalgia.",
     "mathyas-pick": true
   },
   {
@@ -554,7 +480,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A crucial new work from Nanni Moretti, a titan of Italian auteur cinema, exploring the intricate knots of human relationships.",
+    "ai_reason": "Nanni Moretti is the cornerstone of intellectual Italian cinema; his presence alone elevates this narrative to a must-watch auteur piece.",
     "mathyas-pick": true
   },
   {
@@ -575,7 +501,7 @@
     "original_title": "November 1963",
     "overview": "Il film narra le 48 ore successive all'assassinio del presidente John F. Kennedy, l'ipotetico coinvolgimento di Sam Giancana e della \"Chicago Outfit\", e una presunta promessa non mantenuta dopo che la mafia aveva contribuito all'elezione di Kennedy.",
     "release_date": "2026-11-20",
-    "vote_average": 5.833,
+    "vote_average": 5.8,
     "poster_url": "https://image.tmdb.org/t/p/w500/2ijWA6uoodXUme0SdpVVU0xJoUz.jpg",
     "genres": "Crime, Thriller, Dramma",
     "director": "Roland Joffé",
@@ -602,7 +528,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/sKa694GSjSMACf4VkW5364qUQPv.jpg",
     "genres": "Dramma, Thriller, Mistero",
     "director": "Asghar Farhadi",
-    "ai_reason": "A masterclass in psychological tension and domestic mystery from two-time Oscar winner Asghar Farhadi, featuring the legendary Isabelle Huppert.",
+    "ai_reason": "A high-brow collision of two-time Oscar winner Asghar Farhadi and the legendary Isabelle Huppert, the undisputed queen of art-house cinema.",
     "mathyas-pick": true
   },
   {
@@ -617,8 +543,7 @@
           "14:50",
           "18:00",
           "20:30",
-          "22:50",
-          "00:45"
+          "22:50"
         ]
       },
       {
@@ -667,7 +592,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/51ZAUOiqz5HCMT1vkhiBocrrWLg.jpg",
     "genres": "Dramma",
     "director": "Кантемир Балагов",
-    "ai_reason": "Kantemir Balagov’s visceral auteurism and distinct visual style meet the magnetic presence of Barry Keoghan in this high-prestige drama.",
+    "ai_reason": "Kantemir Balagov is a visionary emerging auteur; this collaboration with the singular Barry Keoghan marks a significant art-house milestone.",
     "mathyas-pick": true
   },
   {
