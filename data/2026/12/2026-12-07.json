@@ -79,7 +79,32 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
     "genres": "Commedia, Dramma",
     "director": "Jordan Firstman",
-    "mathyas-pick": false
+    "ai_reason": "A sharp, subversive glimpse into the modern indie zeitgeist by rising creative voice Jordan Firstman.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "WILD HORSE NINE",
+    "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Bastián Bodenhöfer",
+    "details": "Esilarante e raggelante. Il film più politico di un cineasta che non smette di superarsi. Commedia, Drammatico - Regno Unito, USA 2026. Durata 118 Minuti.",
+    "cinemas": [
+      {
+        "name": "Abc",
+        "times": [
+          "20:30"
+        ]
+      }
+    ],
+    "tmdb_id": 891621,
+    "tmdb_title": "Wild Horse Nine",
+    "original_title": "Wild Horse Nine",
+    "overview": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
+    "release_date": "2026-10-30",
+    "vote_average": 7.912,
+    "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
+    "genres": "Commedia, Crime, Thriller",
+    "director": "Martin McDonagh",
+    "ai_reason": "A sharp, expertly crafted exercise in tension and dark wit from modern master Martin McDonagh.",
+    "mathyas-pick": true
   },
   {
     "title": "ROCKY",
@@ -108,7 +133,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/drkb38iICkgy712cMWJAH4IFqSQ.jpg",
     "genres": "Dramma",
     "director": "John G. Avildsen",
-    "ai_reason": "A cornerstone of film history and a quintessential re-release for any serious collector of cinematic icons.",
+    "ai_reason": "A quintessential cornerstone of cinema history returning to the big screen, essential for any serious cinephile.",
     "mathyas-pick": true
   },
   {
@@ -142,7 +167,8 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
     "genres": "Animazione, Commedia, Fantasy, Avventura, Famiglia",
     "director": "Andrew Adamson, Vicky Jenson",
-    "mathyas-pick": false
+    "ai_reason": "A foundational pillar of modern animation that reshaped the medium's landscape, presented as a prestige re-release.",
+    "mathyas-pick": true
   },
   {
     "title": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
@@ -167,7 +193,7 @@
     "original_title": "The Hunger Games: Sunrise on the Reaping",
     "overview": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
     "release_date": "2026-11-18",
-    "vote_average": 7.64,
+    "vote_average": 7.633,
     "poster_url": "https://image.tmdb.org/t/p/w500/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
     "genres": "Fantascienza, Azione, Avventura",
     "director": "Francis Lawrence",
@@ -200,11 +226,11 @@
     "original_title": "Ebenezer",
     "overview": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
     "release_date": "2026-11-11",
-    "vote_average": 7.466,
+    "vote_average": 7.461,
     "poster_url": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
     "genres": "Fantasy, Commedia",
     "director": "Ti West",
-    "ai_reason": "Indie auteur Ti West, a leading figure in the 'elevated' genre movement, brings his distinctive stylistic gaze to a gothic literary classic.",
+    "ai_reason": "Emerging horror auteur Ti West applies his singular, elevated aesthetic to a holiday classic.",
     "mathyas-pick": true
   },
   {
@@ -234,7 +260,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kexE91G0PoN3EnAfnHFTasiHnqR.jpg",
     "genres": "Musica, Dramma",
     "director": "Tony Gilroy",
-    "ai_reason": "A prestige drama from Tony Gilroy that promises a rigorous and psychologically rich exploration of the artistic temperament.",
+    "ai_reason": "A meditative character study on the burdens of high-artistry, directed by the acclaimed Tony Gilroy.",
     "mathyas-pick": true
   },
   {
@@ -261,34 +287,10 @@
     "original_title": "Focker In-Law",
     "overview": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
     "release_date": "2026-11-21",
-    "vote_average": 7.026,
+    "vote_average": 7.017,
     "poster_url": "https://image.tmdb.org/t/p/w500/ekWQkK9aI41TUBX4nrmKUyfW5ly.jpg",
     "genres": "Commedia, Romance",
     "director": "John Hamburg",
-    "mathyas-pick": false
-  },
-  {
-    "title": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA",
-    "cast": "David Harbour, Kristen Bell, Jared Harris, Joe Pantoliano",
-    "details": "Torna il Santa Claus iperviolento. Ma tutto sa di già visto e risaputo. Azione, Commedia - USA 2026. Durata 110 Minuti.",
-    "cinemas": [
-      {
-        "name": "The Space Casamassima",
-        "times": [
-          "16:20",
-          "22:20"
-        ]
-      }
-    ],
-    "tmdb_id": 1078446,
-    "tmdb_title": "Un'altra notte violenta e silenziosa",
-    "original_title": "Violent Night 2",
-    "overview": "Il non proprio bonario San Nicola torna in azione per fermare uno spietato boss della criminalità che sta seminando il terrore tra i negozianti del centro commerciale Silver Bell Mall. Ma quando Babbo Natale perde di vista il vero spirito del Natale, si ritrova nel cuore di una vivace comunità che anima il centro commerciale e che ha disperatamente bisogno del suo aiuto. Privato dei suoi poteri magici, dovrà trovare un nuovo modo per affrontare i criminali che minacciano il mall, mentre il tempo stringe. Per riuscirci dovrà ritrovare la fiducia nella bontà delle persone e chiedere l'aiuto dell'unica alleata che nessun malvivente vorrebbe mai affrontare: Mamma Natale,",
-    "release_date": "2026-12-02",
-    "vote_average": 6.904,
-    "poster_url": "https://image.tmdb.org/t/p/w500/szO5Ym3jZtmdhW7pQEWDiEXuAyi.jpg",
-    "genres": "Azione, Commedia",
-    "director": "Tommy Wirkola",
     "mathyas-pick": false
   },
   {
@@ -314,8 +316,78 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
     "genres": "Dramma",
     "director": "Edoardo De Angelis",
-    "ai_reason": "Edoardo De Angelis, a key voice in contemporary Italian arthouse, delivers a visceral and emotionally complex domestic character study.",
+    "ai_reason": "Edoardo De Angelis delivers a visceral, auteur-driven dissection of domestic friction and Southern Italian roots.",
     "mathyas-pick": true
+  },
+  {
+    "title": "DETECTIVE CONAN - L'ANGELO RIBELLE DELL'AUTOSTRADA",
+    "cast": "Nobutoshi Canna, Mei Hata, Megumi Hayashibara, Rikiya Koyama",
+    "details": "Animazione, Giappone 2026.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "18:30"
+        ]
+      }
+    ],
+    "tmdb_id": 1545621,
+    "tmdb_title": "Detective Conan: L'angelo ribelle dell'autostrada",
+    "original_title": "名探偵コナン ハイウェイの堕天使",
+    "overview": "Quando si verifica una serie di incidenti stradali mortali, le indagini di Conan Edogawa suggeriscono che non si tratti di semplici fatalità, bensì di un piano orchestrato. Man mano che svela una cospirazione che coinvolge identità celate e tecnologie avanzate, il caso si trasforma in una frenetica corsa contro il tempo: Conan deve fermare una mente criminale calcolatrice prima che altre vite vadano perdute.",
+    "release_date": "2026-04-10",
+    "vote_average": 6.897,
+    "poster_url": "https://image.tmdb.org/t/p/w500/qMzhkivbO2zgUohZCBDND7vrCHP.jpg",
+    "genres": "Azione, Animazione, Mistero, Crime",
+    "director": "蓮井隆弘",
+    "mathyas-pick": false
+  },
+  {
+    "title": "DIO RIDE",
+    "cast": "Pierfrancesco Favino, Silvio Orlando, Alma Noce, Francesco Gheghi",
+    "details": "Il film più ambizioso e riuscito di Giovanni Veronesi. Commedia, Italia 2026. Durata 114 Minuti.",
+    "cinemas": [
+      {
+        "name": "Abc",
+        "times": [
+          "18:20"
+        ]
+      }
+    ],
+    "tmdb_id": 1506710,
+    "tmdb_title": "Dio ride",
+    "original_title": "Dio ride",
+    "overview": "Nel cuore del ‘600, Frate Leopoldo da Casamacchia racconta il Vangelo con una gioia e una libertà mai viste prima. Mentre la Chiesa parla in latino, lui parla alla gente di un Dio vicino, capace di portare sollievo, speranza e persino di ridere insieme agli uomini. La sua voce si diffonde di villaggio in villaggio, conquistando migliaia di persone e svuotando le chiese. L’eco del suo messaggio arriva fino a Roma, dove il Papa affida il caso al cardinale Maculani, il più autorevole inquisitore del tempo. Quello che nasce come un processo si trasforma in un confronto inatteso, capace di mettere in crisi convinzioni apparentemente incrollabili. Mentre il destino di Leopoldo sembra segnato, il dubbio comincia a cambiare anche chi lo giudica. Perché si può spegnere una voce, ma non ciò che quella voce ha lasciato negli altri.",
+    "release_date": "2026-10-29",
+    "vote_average": 6.896,
+    "poster_url": "https://image.tmdb.org/t/p/w500/p5cuENoUviYoK6IBHg2FS4oTRGD.jpg",
+    "genres": "Commedia, Dramma",
+    "director": "Giovanni Veronesi",
+    "mathyas-pick": false
+  },
+  {
+    "title": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA",
+    "cast": "David Harbour, Kristen Bell, Jared Harris, Joe Pantoliano",
+    "details": "Torna il Santa Claus iperviolento. Ma tutto sa di già visto e risaputo. Azione, Commedia - USA 2026. Durata 110 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "16:20",
+          "22:20"
+        ]
+      }
+    ],
+    "tmdb_id": 1078446,
+    "tmdb_title": "Un'altra notte violenta e silenziosa",
+    "original_title": "Violent Night 2",
+    "overview": "Il non proprio bonario San Nicola torna in azione per fermare uno spietato boss della criminalità che sta seminando il terrore tra i negozianti del centro commerciale Silver Bell Mall. Ma quando Babbo Natale perde di vista il vero spirito del Natale, si ritrova nel cuore di una vivace comunità che anima il centro commerciale e che ha disperatamente bisogno del suo aiuto. Privato dei suoi poteri magici, dovrà trovare un nuovo modo per affrontare i criminali che minacciano il mall, mentre il tempo stringe. Per riuscirci dovrà ritrovare la fiducia nella bontà delle persone e chiedere l'aiuto dell'unica alleata che nessun malvivente vorrebbe mai affrontare: Mamma Natale,",
+    "release_date": "2026-12-02",
+    "vote_average": 6.771,
+    "poster_url": "https://image.tmdb.org/t/p/w500/szO5Ym3jZtmdhW7pQEWDiEXuAyi.jpg",
+    "genres": "Azione, Commedia",
+    "director": "Tommy Wirkola",
+    "mathyas-pick": false
   },
   {
     "title": "BUDDY",
@@ -339,7 +411,8 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
     "genres": "Horror, Commedia, Fantasy",
     "director": "Casper Kelly",
-    "mathyas-pick": false
+    "ai_reason": "A surrealist, psychological descent into nostalgia that exemplifies the creative risks of modern indie genre-bending.",
+    "mathyas-pick": true
   },
   {
     "title": "HEXE - IL REGNO DELLE STREGHE",
@@ -392,7 +465,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/sKa694GSjSMACf4VkW5364qUQPv.jpg",
     "genres": "Dramma, Thriller, Mistero",
     "director": "Asghar Farhadi",
-    "ai_reason": "A high-brow meeting of masters: two-time Oscar winner Asghar Farhadi directs the incomparable Isabelle Huppert in a sophisticated meta-narrative.",
+    "ai_reason": "A sophisticated meta-theatrical mystery exploring the boundaries of fiction from two-time Academy Award winner Asghar Farhadi.",
     "mathyas-pick": true
   },
   {
@@ -426,7 +499,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A major entry in Italian auteur cinema; Nanni Moretti explores the weight of destiny and desire with his signature intellectual depth.",
+    "ai_reason": "A literary-inspired exploration of human connections and emotional intersections from Italian auteur Nanni Moretti.",
     "mathyas-pick": true
   },
   {
