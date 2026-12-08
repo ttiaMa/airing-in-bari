@@ -62,6 +62,29 @@
     "mathyas-pick": false
   },
   {
+    "title": "I SWEAR - È PIÙ FORTE DI ME",
+    "cast": "Robert Aramayo, Maxine Peake, Shirley Henderson, Peter Mullan",
+    "details": "Una commovente storia di rivalsa, con tocchi di umorismo british. Splendida interpretazione di Robert Aramayo. Drammatico, Gran Bretagna 2025. Durata 120 Minuti.",
+    "cinemas": [
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "19:30"
+        ]
+      }
+    ],
+    "tmdb_id": 1317149,
+    "tmdb_title": "I Swear - È più forte di me",
+    "original_title": "I Swear",
+    "overview": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
+    "release_date": "2025-09-22",
+    "vote_average": 8.289,
+    "poster_url": "https://image.tmdb.org/t/p/w500/aEIT9GFMGYytuUFCiVSv21OhkWk.jpg",
+    "genres": "Dramma, Storia",
+    "director": "Kirk Jones",
+    "mathyas-pick": false
+  },
+  {
     "title": "CLUB KID",
     "cast": "Colleen Camp, Jordan Firstman, Cara Delevingne, Diego Calva",
     "details": "Un esordio sorprendente. Notevole colonna sonora e un cast che spicca. Drammatico, USA 2026. Durata 121 Minuti.",
@@ -83,7 +106,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
     "genres": "Commedia, Dramma",
     "director": "Jordan Firstman",
-    "ai_reason": "Jordan Firstman represents the new wave of indie auteurs with this raw, edonistic exploration of modern New York.",
+    "ai_reason": "An authentic and raw exploration of identity that exemplifies the best of modern indie-drama aesthetics.",
     "mathyas-pick": true
   },
   {
@@ -103,11 +126,11 @@
     "original_title": "Wild Horse Nine",
     "overview": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
     "release_date": "2026-10-30",
-    "vote_average": 7.914,
+    "vote_average": 7.913,
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "Auteur Martin McDonagh brings his high-caliber writing and dark wit to this prestigious crime-thriller event.",
+    "ai_reason": "Martin McDonagh is a premier contemporary auteur; his collaboration with this powerhouse cast constitutes a major cinematic event.",
     "mathyas-pick": true
   },
   {
@@ -134,11 +157,11 @@
     "original_title": "Rocky",
     "overview": "Rocky Balboa vivacchia a Filadelfia, riscuotendo i crediti di un usuraio italo-americano e vincendo qualche piccolo incontro come pugile dilettante. Con l'aiuto di un saggio allenatore, Rocky accetta per amore di Adriana e, per una borsa di 150mila dollari, la sfida del campione dei pesi massimi Apollo Creed, proponendosi di arrivare alla 15a ripresa.",
     "release_date": "1976-12-03",
-    "vote_average": 7.8,
+    "vote_average": 7.806,
     "poster_url": "https://image.tmdb.org/t/p/w500/drkb38iICkgy712cMWJAH4IFqSQ.jpg",
     "genres": "Dramma",
     "director": "John G. Avildsen",
-    "ai_reason": "An essential re-release of a cinema history classic that defined the underdog narrative in the 20th century.",
+    "ai_reason": "A cornerstone of cinema history; this classic re-release remains an essential viewing experience on the big screen.",
     "mathyas-pick": true
   },
   {
@@ -175,7 +198,8 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
     "genres": "Animazione, Commedia, Fantasy, Avventura, Famiglia",
     "director": "Andrew Adamson, Vicky Jenson",
-    "mathyas-pick": false
+    "ai_reason": "A landmark in prestige animation that redefined the genre; this theatrical re-release is a significant cultural event.",
+    "mathyas-pick": true
   },
   {
     "title": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
@@ -214,8 +238,7 @@
       {
         "name": "The Space Casamassima",
         "times": [
-          "14:55",
-          "00:00"
+          "14:55"
         ]
       }
     ],
@@ -260,7 +283,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
     "genres": "Fantasy, Commedia",
     "director": "Ti West",
-    "ai_reason": "Emerging horror auteur Ti West applies his unique, elevated genre lens to a classic tale, subverting expectations with style.",
+    "ai_reason": "Directed by Ti West, a leading auteur of the modern indie horror revival, ensuring a stylish and subversive genre piece.",
     "mathyas-pick": true
   },
   {
@@ -284,7 +307,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/e6qR7qbqxe66vh2ONZ8d5pCphA6.jpg",
     "genres": "Dramma",
     "director": "Cristian Mungiu",
-    "ai_reason": "Directed by Palme d'Or winner Cristian Mungiu, this is a masterclass in European auteur cinema and moral complexity.",
+    "ai_reason": "Cristian Mungiu is a titan of the Romanian New Wave and a Palme d'Or winner; this religious-themed drama is essential arthouse cinema.",
     "mathyas-pick": true
   },
   {
@@ -310,11 +333,11 @@
     "original_title": "Behemoth!",
     "overview": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
     "release_date": "2026-12-02",
-    "vote_average": 7.22,
+    "vote_average": 7.278,
     "poster_url": "https://image.tmdb.org/t/p/w500/kexE91G0PoN3EnAfnHFTasiHnqR.jpg",
     "genres": "Musica, Dramma",
     "director": "Tony Gilroy",
-    "ai_reason": "Tony Gilroy's reputation for high-prestige storytelling makes this music-driven drama a major cinematic event.",
+    "ai_reason": "Tony Gilroy brings the same prestige and intellectual rigor found in his previous masterworks to this music-centered drama.",
     "mathyas-pick": true
   },
   {
@@ -393,7 +416,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
     "genres": "Dramma",
     "director": "Edoardo De Angelis",
-    "ai_reason": "Edoardo De Angelis is a distinct voice in contemporary Italian cinema, delivering a fierce and atmospheric auteur drama.",
+    "ai_reason": "Edoardo De Angelis is a major voice in contemporary Italian cinema, known for his visceral and highly stylistic storytelling.",
     "mathyas-pick": true
   },
   {
@@ -413,7 +436,7 @@
     "original_title": "The Gruffalo's Child",
     "overview": "Alcuni anni sono passati e il Gruffalò vive in una grotta ai margini della foresta con la sua piccolina. La figlia del Gruffalò sta crescendo e vuole conoscere ed esplorare il mondo, ma il padre, preoccupato per la sua sicurezza, la mette in guardia sui pericoli della foresta e soprattutto sulla presenza del \"Grande Topo Cattivo\". Incurante degli avvertimenti paterni, una notte la piccola si avventura nei boschi. Incontra un serpente malvago, un gufo pignolo e una volpe codarda e un piccolo topo che non somiglia per niente al \"Grande Topo Cattivo\" dei racconti di papà Gruffalò. Anche in questo caso il topo deve dar fondo a tutta la sua ingegnosità per convincere, spaventare ed infine allontanare la figlia del Gruffalò che, correndo, rientra al sicuro e al calduccio tra le braccia del suo grosso papà.",
     "release_date": "2011-12-25",
-    "vote_average": 6.836,
+    "vote_average": 6.837,
     "poster_url": "https://image.tmdb.org/t/p/w500/vKKyCt3race698SsT5vJ4ZCNKKN.jpg",
     "genres": "Avventura, Animazione, Famiglia, Fantasy, televisione film",
     "director": "Uwe Heidschötter, Johannes Weiland",
@@ -489,7 +512,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
     "genres": "Horror, Commedia, Fantasy",
     "director": "Casper Kelly",
-    "ai_reason": "A surrealist, elevated genre nightmare from visionary Casper Kelly that explores loss of autonomy through a nostalgic lens.",
+    "ai_reason": "Casper Kelly’s work is synonymous with the surrealist and viral 'elevated' genre hits that define the modern indie landscape.",
     "mathyas-pick": true
   },
   {
@@ -513,7 +536,8 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
     "genres": "Dramma",
     "director": "Paolo Genovese",
-    "mathyas-pick": false
+    "ai_reason": "Paolo Genovese is a central figure in modern Italian narrative cinema, exploring complex human dynamics with precision.",
+    "mathyas-pick": true
   },
   {
     "title": "HEXE - IL REGNO DELLE STREGHE",
@@ -558,8 +582,7 @@
         "times": [
           "15:40",
           "18:15",
-          "20:50",
-          "00:20"
+          "20:50"
         ]
       },
       {
@@ -581,7 +604,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "Nanni Moretti is a titan of Italian auteur cinema; this adaptation is a sophisticated exploration of fate and human bonds.",
+    "ai_reason": "Nanni Moretti is the definitive voice of modern Italian auteurism; his involvement elevates this project to a mandatory screening.",
     "mathyas-pick": true
   },
   {
@@ -605,7 +628,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/sKa694GSjSMACf4VkW5364qUQPv.jpg",
     "genres": "Dramma, Thriller, Mistero",
     "director": "Asghar Farhadi",
-    "ai_reason": "Two-time Oscar winner Asghar Farhadi delivers a sophisticated psychological mystery that challenges the boundaries of reality.",
+    "ai_reason": "Asghar Farhadi is a double Oscar winner and master of the psychological drama; an indispensable entry for any serious cinephile.",
     "mathyas-pick": true
   },
   {
@@ -643,8 +666,7 @@
           "12:35",
           "14:20",
           "16:35",
-          "20:05",
-          "00:20"
+          "20:05"
         ]
       },
       {
@@ -691,7 +713,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/51ZAUOiqz5HCMT1vkhiBocrrWLg.jpg",
     "genres": "Dramma",
     "director": "Кантемир Балагов",
-    "ai_reason": "A profound work from Kantemir Balagov, one of the most exciting and prestigious voices in modern arthouse cinema.",
+    "ai_reason": "Kantemir Balagov is one of the most exciting young auteurs in global cinema; this is a high-priority indie selection.",
     "mathyas-pick": true
   }
 ]
