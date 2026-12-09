@@ -99,7 +99,8 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
     "genres": "Commedia, Dramma",
     "director": "Jordan Firstman",
-    "mathyas-pick": false
+    "ai_reason": "A provocative and stylized dive into modern subcultures from a notable emerging indie voice.",
+    "mathyas-pick": true
   },
   {
     "title": "WILD HORSE NINE",
@@ -122,7 +123,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "A sharp, dark crime-thriller from the distinctive voice of Martin McDonagh, one of contemporary cinema's most acclaimed auteurs.",
+    "ai_reason": "Martin McDonagh brings his acclaimed brand of dark wit and sharp dialogue to this high-stakes thriller.",
     "mathyas-pick": true
   },
   {
@@ -146,7 +147,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/ybf6CGWZk98OmF2McRBd8R7CVi.jpg",
     "genres": "Animazione, Famiglia, Fantasy",
     "director": "Hayao Miyazaki",
-    "ai_reason": "A seminal masterpiece of prestige animation from Studio Ghibli and the legendary Hayao Miyazaki.",
+    "ai_reason": "Studio Ghibli's hallmark of prestige animation; a timeless coming-of-age masterpiece from Hayao Miyazaki.",
     "mathyas-pick": true
   },
   {
@@ -176,7 +177,37 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/drkb38iICkgy712cMWJAH4IFqSQ.jpg",
     "genres": "Dramma",
     "director": "John G. Avildsen",
-    "ai_reason": "An essential pillar of cinema history and a classic re-release that remains culturally indispensable.",
+    "ai_reason": "An essential piece of cinema history; a foundational classic of the sports-drama genre returning to theaters.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "DUNE",
+    "cast": "Timothée Chalamet, Rebecca Ferguson, Oscar Isaac, Josh Brolin",
+    "details": "Un remake vincente che ridà nuova vita al plot originale fondendo riflessione e spettacolarità. Avventura, Drammatico, Fantascienza - USA 2021. Durata 155 Minuti. Consigli per la visione: Ragazzi +13",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "21:30"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "21:15"
+        ]
+      }
+    ],
+    "tmdb_id": 438631,
+    "tmdb_title": "Dune",
+    "original_title": "Dune",
+    "overview": "Paul Atreides, un brillante e dotato giovane nato per un grande destino oltre la sua comprensione, deve viaggiare sul pianeta più pericoloso dell'universo per garantire il futuro della sua famiglia e del suo popolo. Mentre forze malevole esplodono in conflitti per la riserva esclusiva del pianeta della risorsa più preziosa esistente, \"la spezia\", una merce capace di sbloccare il massimo potenziale dell'umanità, soltanto chi riesce a superare la propria paura sopravvivrà.",
+    "release_date": "2021-09-15",
+    "vote_average": 7.789,
+    "poster_url": "https://image.tmdb.org/t/p/w500/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
+    "genres": "Fantascienza, Avventura",
+    "director": "Denis Villeneuve",
+    "ai_reason": "A definitive cinematic event; Villeneuve's vision is a sensory triumph that demands the big screen experience.",
     "mathyas-pick": true
   },
   {
@@ -257,11 +288,35 @@
     "original_title": "Ebenezer",
     "overview": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
     "release_date": "2026-11-11",
-    "vote_average": 7.464,
+    "vote_average": 7.48,
     "poster_url": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
     "genres": "Fantasy, Commedia",
     "director": "Ti West",
-    "ai_reason": "A fascinating genre pivot for indie horror visionary Ti West, bringing his unique auteur lens to a classic tale.",
+    "ai_reason": "Elevated genre revisionism by emerging auteur Ti West, bringing a singular lens to a literary classic.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "FJORD",
+    "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed, Lisa Loven Kongsli",
+    "details": "Mungiu delinea in terra norvegese uno scontro ideologico. Sorprendente Sebastian Stan. Drammatico, Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia 2026. Durata 146 Minuti.",
+    "cinemas": [
+      {
+        "name": "Il Piccolo",
+        "times": [
+          "18:00"
+        ]
+      }
+    ],
+    "tmdb_id": 1401459,
+    "tmdb_title": "Fjord",
+    "original_title": "Fjord",
+    "overview": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
+    "release_date": "2026-06-13",
+    "vote_average": 7.317,
+    "poster_url": "https://image.tmdb.org/t/p/w500/e6qR7qbqxe66vh2ONZ8d5pCphA6.jpg",
+    "genres": "Dramma",
+    "director": "Cristian Mungiu",
+    "ai_reason": "Palme d'Or winner Cristian Mungiu delivers a rigorous, high-brow study of moral complexity and cultural clash.",
     "mathyas-pick": true
   },
   {
@@ -287,35 +342,11 @@
     "original_title": "Behemoth!",
     "overview": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
     "release_date": "2026-12-02",
-    "vote_average": 7.4,
+    "vote_average": 7.304,
     "poster_url": "https://image.tmdb.org/t/p/w500/kexE91G0PoN3EnAfnHFTasiHnqR.jpg",
     "genres": "Musica, Dramma",
     "director": "Tony Gilroy",
-    "ai_reason": "A sophisticated, high-prestige drama from Tony Gilroy, a creator known for elevated, character-driven storytelling.",
-    "mathyas-pick": true
-  },
-  {
-    "title": "FJORD",
-    "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed, Lisa Loven Kongsli",
-    "details": "Mungiu delinea in terra norvegese uno scontro ideologico. Sorprendente Sebastian Stan. Drammatico, Norvegia, Romania, Svezia, Finlandia, Danimarca, Francia 2026. Durata 146 Minuti.",
-    "cinemas": [
-      {
-        "name": "Il Piccolo",
-        "times": [
-          "18:00"
-        ]
-      }
-    ],
-    "tmdb_id": 1401459,
-    "tmdb_title": "Fjord",
-    "original_title": "Fjord",
-    "overview": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
-    "release_date": "2026-06-13",
-    "vote_average": 7.3,
-    "poster_url": "https://image.tmdb.org/t/p/w500/e6qR7qbqxe66vh2ONZ8d5pCphA6.jpg",
-    "genres": "Dramma",
-    "director": "Cristian Mungiu",
-    "ai_reason": "Challenging European arthouse cinema from Romanian New Wave master and Palme d'Or winner Cristian Mungiu.",
+    "ai_reason": "Prestige character study from Tony Gilroy, exploring the haunting intersection of high art and identity.",
     "mathyas-pick": true
   },
   {
@@ -371,34 +402,9 @@
     "mathyas-pick": false
   },
   {
-    "title": "IL FUOCO CHE TI PORTI DENTRO",
-    "cast": "Vanessa Scalera, Lino Musella, Elena Radonicich, Ivana Lotito",
-    "details": "La famiglia è un luogo di barbarie. De Angelis la racconta senza sconti, servendosi di un cast di grandi attori. Drammatico, Italia 2026. Durata 94 Minuti.",
-    "cinemas": [
-      {
-        "name": "Galleria",
-        "times": [
-          "18:25",
-          "20:50"
-        ]
-      }
-    ],
-    "tmdb_id": 1632188,
-    "tmdb_title": "Il fuoco che ti porti dentro",
-    "original_title": "Il fuoco che ti porti dentro",
-    "overview": "Antonio, fuggito molti anni fa da Napoli, ha costruito a Milano una famiglia e una carriera di successo, lontano da sua madre Angela, una donna esagerata nel bene e nel male, irresistibile, antica e ostile come poche, che lo ha raggiunto per Natale e sembra decisa a restare. La cena della Vigilia diventa così un campo di battaglia emotivo, comico e feroce al tempo stesso che fa riemergere un passato di sopraffazioni e incomprensioni. Con un tenace cappone che non vuole saperne di finire in pentola, una figlia che non si sa se mai arriverà e un illustre ospite inatteso, la serata si trasforma in una resa dei conti tra madre e figlio destinata a cambiare per sempre il senso del loro legame: un amore che brucia come un fuoco dentro e che mai si consuma, neppure andando via.",
-    "release_date": "2026-11-19",
-    "vote_average": 6.9,
-    "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
-    "genres": "Dramma",
-    "director": "Edoardo De Angelis",
-    "ai_reason": "A significant work of contemporary Italian cinema by auteur Edoardo De Angelis, exploring deep family dynamics.",
-    "mathyas-pick": true
-  },
-  {
     "title": "DETECTIVE CONAN - L'ANGELO RIBELLE DELL'AUTOSTRADA",
     "cast": "Nobutoshi Canna, Mei Hata, Megumi Hayashibara, Rikiya Koyama",
-    "details": "Animazione, Giappone 2026.",
+    "details": "Un lungo episodio della serie anime, con spettacolari inseguimenti in moto che ravvivano un intreccio involuto. Animazione, Giappone 2026. Durata 109 Minuti.",
     "cinemas": [
       {
         "name": "The Space Casamassima",
@@ -443,6 +449,31 @@
     "mathyas-pick": false
   },
   {
+    "title": "IL FUOCO CHE TI PORTI DENTRO",
+    "cast": "Vanessa Scalera, Lino Musella, Elena Radonicich, Ivana Lotito",
+    "details": "La famiglia è un luogo di barbarie. De Angelis la racconta senza sconti, servendosi di un cast di grandi attori. Drammatico, Italia 2026. Durata 94 Minuti.",
+    "cinemas": [
+      {
+        "name": "Galleria",
+        "times": [
+          "18:25",
+          "20:50"
+        ]
+      }
+    ],
+    "tmdb_id": 1632188,
+    "tmdb_title": "Il fuoco che ti porti dentro",
+    "original_title": "Il fuoco che ti porti dentro",
+    "overview": "Antonio, fuggito molti anni fa da Napoli, ha costruito a Milano una famiglia e una carriera di successo, lontano da sua madre Angela, una donna esagerata nel bene e nel male, irresistibile, antica e ostile come poche, che lo ha raggiunto per Natale e sembra decisa a restare. La cena della Vigilia diventa così un campo di battaglia emotivo, comico e feroce al tempo stesso che fa riemergere un passato di sopraffazioni e incomprensioni. Con un tenace cappone che non vuole saperne di finire in pentola, una figlia che non si sa se mai arriverà e un illustre ospite inatteso, la serata si trasforma in una resa dei conti tra madre e figlio destinata a cambiare per sempre il senso del loro legame: un amore che brucia come un fuoco dentro e che mai si consuma, neppure andando via.",
+    "release_date": "2026-11-19",
+    "vote_average": 6.792,
+    "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
+    "genres": "Dramma",
+    "director": "Edoardo De Angelis",
+    "ai_reason": "Edoardo De Angelis crafts an intense, auteur-driven Italian family drama with deep emotional resonance.",
+    "mathyas-pick": true
+  },
+  {
     "title": "BUDDY",
     "cast": "Delaney Quinn, Caleb Williams, Eric Bauza, Patton Oswalt",
     "details": "Un horror originale ed avvincente. Con un unicorno possessivo, che non dimenticheremo facilmente. Horror, USA 2026. Durata 95 Minuti.",
@@ -460,11 +491,11 @@
     "original_title": "Buddy",
     "overview": "Un gruppo di bambini affetti da amnesia rimane intrappolato in uno show televisivo per ragazzi degli anni '90. Lo spettacolo si trasforma rapidamente in un terrificante incubo, costringendo i partecipanti a trovare un modo per sfuggire alla folle trasmissione.",
     "release_date": "2026-08-27",
-    "vote_average": 6.662,
+    "vote_average": 6.677,
     "poster_url": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
     "genres": "Horror, Commedia, Fantasy",
     "director": "Casper Kelly",
-    "ai_reason": "A surrealist, psychological horror nightmare from Casper Kelly, creator of the cult-classic viral hit 'Too Many Cooks'.",
+    "ai_reason": "A surrealist, psychological descent into nostalgia from the visionary mind behind 'Too Many Cooks'.",
     "mathyas-pick": true
   },
   {
@@ -550,7 +581,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A major entry for Italian cinema directed by the Palme d'Or winner Nanni Moretti, featuring a prestigious international cast.",
+    "ai_reason": "A major work from Nanni Moretti, a cornerstone of Italian auteur cinema, exploring the weight of time and ties.",
     "mathyas-pick": true
   },
   {
@@ -602,11 +633,11 @@
     "original_title": "Histoires parallèles",
     "overview": "Sylvie, una scrittrice in cerca d’ispirazione per il suo nuovo romanzo, inizia a osservare di nascosto i vicini, immaginando le loro vite. Quando assume il giovane Adam per aiutarla nella quotidianità, la sua presenza sconvolge ogni equilibrio, fino a rendere sempre più sottile il confine tra realtà e finzione.",
     "release_date": "2026-05-14",
-    "vote_average": 5.8,
+    "vote_average": 5.808,
     "poster_url": "https://image.tmdb.org/t/p/w500/sKa694GSjSMACf4VkW5364qUQPv.jpg",
     "genres": "Dramma, Thriller, Mistero",
     "director": "Asghar Farhadi",
-    "ai_reason": "The intersection of two titans: Academy Award-winning director Asghar Farhadi and the incomparable Isabelle Huppert.",
+    "ai_reason": "Asghar Farhadi continues his reign as a master of psychological suspense and intricate social realism.",
     "mathyas-pick": true
   },
   {
@@ -630,7 +661,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/51ZAUOiqz5HCMT1vkhiBocrrWLg.jpg",
     "genres": "Dramma",
     "director": "Кантемир Балагов",
-    "ai_reason": "A highly anticipated work from Russian auteur Kantemir Balagov, known for his visceral and emotionally charged filmmaking.",
+    "ai_reason": "A visceral and challenging work from Kantemir Balagov, one of the most exciting young voices in world cinema.",
     "mathyas-pick": true
   }
 ]
