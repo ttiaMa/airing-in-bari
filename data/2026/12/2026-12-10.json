@@ -43,8 +43,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/7DHrQ1Ad8ozibrc8kdboruclHey.jpg",
     "genres": "Avventura, Animazione, Famiglia, Fantasy",
     "director": "장성호",
-    "ai_reason": "An artistically ambitious and highly-rated animation that adapts Dickens through a sophisticated and evocative lens.",
-    "mathyas-pick": true
+    "mathyas-pick": false
   },
   {
     "title": "I SWEAR - È PIÙ FORTE DI ME",
@@ -98,7 +97,31 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
     "genres": "Animazione, Dramma, Famiglia",
     "director": "Louis Clichy",
-    "ai_reason": "A prestigious French animation that offers a sophisticated, artistically high-value coming-of-age story.",
+    "ai_reason": "A sophisticated piece of European animation that subverts traditional tropes, offering the kind of artistic maturity rarely seen in the medium.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "DUNE - PARTE 2",
+    "cast": "Timothée Chalamet, Zendaya, Rebecca Ferguson, Josh Brolin",
+    "details": "Una messa in scena di rara potenza. Il meglio che il grande cinema hollywoodiano oggi possa produrre. Azione, Avventura, Drammatico - USA, Canada 2024. Durata 166 Minuti. Consigli per la visione: Ragazzi +13",
+    "cinemas": [
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "21:00"
+        ]
+      }
+    ],
+    "tmdb_id": 693134,
+    "tmdb_title": "Dune - Parte due",
+    "original_title": "Dune: Part Two",
+    "overview": "Paul Atreides si unisce a Chani e ai Fremen mentre è sul sentiero di guerra per vendicarsi dei cospiratori che hanno annientato la sua famiglia. Di fronte a una scelta tra l'amore della sua vita e il destino dell'universo conosciuto, Paul si sforza di prevenire un terribile futuro che solo lui può prevedere.",
+    "release_date": "2024-02-27",
+    "vote_average": 8.1,
+    "poster_url": "https://image.tmdb.org/t/p/w500/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
+    "genres": "Fantascienza, Avventura",
+    "director": "Denis Villeneuve",
+    "ai_reason": "Denis Villeneuve continues his monumental sci-fi saga, proving that the blockbuster can still be a medium for high-concept artistic expression and staggering visual ambition.",
     "mathyas-pick": true
   },
   {
@@ -118,11 +141,11 @@
     "original_title": "Wild Horse Nine",
     "overview": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
     "release_date": "2026-10-30",
-    "vote_average": 7.9,
+    "vote_average": 7.901,
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "Martin McDonagh brings his high-brow, sharp-witted indie sensibilities to this Chilean-set thriller.",
+    "ai_reason": "Martin McDonagh, the master of the darkly comedic and existential screenplay, brings his sharp wit to a unique Chilean setting with a formidable cast.",
     "mathyas-pick": true
   },
   {
@@ -153,7 +176,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/drkb38iICkgy712cMWJAH4IFqSQ.jpg",
     "genres": "Dramma",
     "director": "John G. Avildsen",
-    "ai_reason": "An essential re-release of a cinema history classic that defined the underdog archetype.",
+    "ai_reason": "A definitive classic of world cinema; this theatrical re-release offers a chance to experience the gritty, humanist origins of the Balboa myth on the big screen.",
     "mathyas-pick": true
   },
   {
@@ -179,11 +202,12 @@
     "original_title": "Shrek",
     "overview": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello devono inoltre darsi da fare per liberare una principessa sottoposta a un sortilegio e tenuta prigioniera in un castello sorvegliato da un drago.",
     "release_date": "2001-05-18",
-    "vote_average": 7.8,
+    "vote_average": 7.781,
     "poster_url": "https://image.tmdb.org/t/p/w500/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
     "genres": "Animazione, Commedia, Fantasy, Avventura, Famiglia",
     "director": "Andrew Adamson, Vicky Jenson",
-    "mathyas-pick": false
+    "ai_reason": "A pivotal cult classic of the early 2000s; its postmodern deconstruction of the fairy tale remains a significant landmark in the history of animation.",
+    "mathyas-pick": true
   },
   {
     "title": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
@@ -209,7 +233,7 @@
     "original_title": "The Hunger Games: Sunrise on the Reaping",
     "overview": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
     "release_date": "2026-11-18",
-    "vote_average": 7.6,
+    "vote_average": 7.638,
     "poster_url": "https://image.tmdb.org/t/p/w500/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
     "genres": "Fantascienza, Azione, Avventura",
     "director": "Francis Lawrence",
@@ -293,7 +317,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
     "genres": "Fantasy, Commedia",
     "director": "Ti West",
-    "ai_reason": "Emerging auteur Ti West applies his subversive lens to a fantasy classic, promising an elevated take on the narrative.",
+    "ai_reason": "Indie horror darling Ti West applies his stylistic rigor and genre-bending sensibilities to a holiday classic, featuring a high-profile turn from Johnny Depp.",
     "mathyas-pick": true
   },
   {
@@ -323,27 +347,30 @@
     "mathyas-pick": false
   },
   {
-    "title": "DIO RIDE",
-    "cast": "Pierfrancesco Favino, Silvio Orlando, Alma Noce, Francesco Gheghi",
-    "details": "Il film più ambizioso e riuscito di Giovanni Veronesi. Commedia, Italia 2026. Durata 114 Minuti.",
+    "title": "EXIT 8",
+    "cast": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma, Kotone Hanase",
+    "details": "Un videogioco di culto diviene un eccellente horror, che aiuta a riflettere sui mali della contemporaneità. Thriller, Giappone 2025. Durata 95 Minuti.",
     "cinemas": [
       {
-        "name": "Abc",
+        "name": "The Space Casamassima",
         "times": [
-          "18:20"
+          "16:35",
+          "19:20",
+          "22:20"
         ]
       }
     ],
-    "tmdb_id": 1506710,
-    "tmdb_title": "Dio ride",
-    "original_title": "Dio ride",
-    "overview": "Nel cuore del ‘600, Frate Leopoldo da Casamacchia racconta il Vangelo con una gioia e una libertà mai viste prima. Mentre la Chiesa parla in latino, lui parla alla gente di un Dio vicino, capace di portare sollievo, speranza e persino di ridere insieme agli uomini. La sua voce si diffonde di villaggio in villaggio, conquistando migliaia di persone e svuotando le chiese. L’eco del suo messaggio arriva fino a Roma, dove il Papa affida il caso al cardinale Maculani, il più autorevole inquisitore del tempo. Quello che nasce come un processo si trasforma in un confronto inatteso, capace di mettere in crisi convinzioni apparentemente incrollabili. Mentre il destino di Leopoldo sembra segnato, il dubbio comincia a cambiare anche chi lo giudica. Perché si può spegnere una voce, ma non ciò che quella voce ha lasciato negli altri.",
-    "release_date": "2026-10-29",
-    "vote_average": 6.98,
-    "poster_url": "https://image.tmdb.org/t/p/w500/p5cuENoUviYoK6IBHg2FS4oTRGD.jpg",
-    "genres": "Commedia, Dramma",
-    "director": "Giovanni Veronesi",
-    "mathyas-pick": false
+    "tmdb_id": 1408208,
+    "tmdb_title": "Exit 8",
+    "original_title": "８番出口",
+    "overview": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
+    "release_date": "2025-08-03",
+    "vote_average": 6.987,
+    "poster_url": "https://image.tmdb.org/t/p/w500/7IkfaPA5v3PmACvfebQkpubHOy1.jpg",
+    "genres": "Horror, Mistero",
+    "director": "川村元気",
+    "ai_reason": "A masterful exercise in liminal-space horror from Japanese visionary Genki Kawamura, capturing the modern psychological dread of the infinite and the mundane.",
+    "mathyas-pick": true
   },
   {
     "title": "DETECTIVE CONAN - L'ANGELO RIBELLE DELL'AUTOSTRADA",
@@ -390,7 +417,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
     "genres": "Dramma",
     "director": "Edoardo De Angelis",
-    "ai_reason": "Edoardo De Angelis continues his streak as a major Italian auteur with this visceral, psychological family drama.",
+    "ai_reason": "Edoardo De Angelis provides a visceral and atmospheric look at the complexities of the Neapolitan soul, cementing his status as a major contemporary Italian auteur.",
     "mathyas-pick": true
   },
   {
@@ -414,8 +441,31 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
     "genres": "Horror, Commedia, Fantasy",
     "director": "Casper Kelly",
-    "ai_reason": "A surrealist, psychological horror nightmare that fits the modern indie trend of high-concept, unsettling genre hits.",
+    "ai_reason": "From the surrealist mind of Casper Kelly, this is a nightmarish, Lynchian deconstruction of nostalgia that perfectly fits the elevated genre niche.",
     "mathyas-pick": true
+  },
+  {
+    "title": "IL RUMORE DELLE COSE NUOVE",
+    "cast": "Emanuela Fanelli, Edoardo Pesce, Claudia Pandolfi, Lino Musella",
+    "details": "Un congegno narrativo che sacrifica realismo e spontaneità al tentativo di stupire. Commedia, Italia 2026. Durata 113 Minuti.",
+    "cinemas": [
+      {
+        "name": "Abc",
+        "times": [
+          "18:20"
+        ]
+      }
+    ],
+    "tmdb_id": 1544126,
+    "tmdb_title": "Il rumore delle cose nuove",
+    "original_title": "Il rumore delle cose nuove",
+    "overview": "Andrea è un fotografo, Andreina un’infermiera, e se oggi Andrea è ancora vivo è perché Andreina gli ha donato un pezzo di sé. Umberto al lavoro allevia il dolore e a casa lo infligge ad Alba, che aveva sogni semplici e ora ha smesso di sognare. Ralph di mestiere riproduce suoni, Viola è un’attrice che ha scelto di recitare anche nella vita. E poi c’è Mirko, che ha dieci anni ma fa tanto rumore. Tre famiglie, che per anni si sono sfiorate nelle strade di Milano senza conoscersi, trascorrono le loro esistenze fra rancori, bugie e momenti di felicità finché un incontro imprevisto non stravolge tutto. Allora il caos prende il sopravvento sul fragile equilibrio che le regge e rischia di spazzarle via.",
+    "release_date": "2026-11-12",
+    "vote_average": 6.639,
+    "poster_url": "https://image.tmdb.org/t/p/w500/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
+    "genres": "Dramma",
+    "director": "Paolo Genovese",
+    "mathyas-pick": false
   },
   {
     "title": "SUCCEDERÀ QUESTA NOTTE",
@@ -446,7 +496,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A vital work from Nanni Moretti, one of Italian cinema's most celebrated and intellectually rigorous auteurs.",
+    "ai_reason": "Nanni Moretti remains a towering figure of Italian auteur cinema, here exploring the complexities of timing and human connection with his signature intellectual grace.",
     "mathyas-pick": true
   },
   {
@@ -515,11 +565,17 @@
         ]
       },
       {
+        "name": "The Space Casamassima",
+        "times": [
+          "19:00",
+          "19:40",
+          "21:20"
+        ]
+      },
+      {
         "name": "Uci Cinemas Showville",
         "times": [
-          "18:30",
-          "19:30",
-          "21:20"
+          "18:20"
         ]
       }
     ],
@@ -528,7 +584,7 @@
     "original_title": "La notte delle fragole",
     "overview": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
     "release_date": "2026-11-26",
-    "vote_average": 5.821,
+    "vote_average": 5.828,
     "poster_url": "https://image.tmdb.org/t/p/w500/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
     "genres": "Commedia",
     "director": "Alessandro Genovesi",
@@ -562,7 +618,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Avventura",
     "director": "Denis Villeneuve",
-    "ai_reason": "A major cinematic event from Denis Villeneuve, a master of world-building and contemporary sci-fi.",
+    "ai_reason": "Villeneuve's brutalist vision of Arrakis returns to cinemas; an essential event for any cinephile who values world-building and philosophical depth in sci-fi.",
     "mathyas-pick": true
   }
 ]
