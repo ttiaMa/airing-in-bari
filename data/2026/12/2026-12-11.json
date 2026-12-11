@@ -98,8 +98,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
     "genres": "Animazione, Dramma, Famiglia",
     "director": "Louis Clichy",
-    "ai_reason": "A poignant piece of prestige European animation that offers a deeply artistic and sensitive portrayal of adolescence and discovery.",
-    "mathyas-pick": true
+    "mathyas-pick": false
   },
   {
     "title": "WILD HORSE NINE",
@@ -118,12 +117,11 @@
     "original_title": "Wild Horse Nine",
     "overview": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
     "release_date": "2026-10-30",
-    "vote_average": 7.889,
+    "vote_average": 7.9,
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "Auteur Martin McDonagh brings his signature dark wit and sharp narrative structure to this high-stakes Chilean thriller.",
-    "mathyas-pick": true
+    "mathyas-pick": false
   },
   {
     "title": "ROCKY",
@@ -153,8 +151,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/drkb38iICkgy712cMWJAH4IFqSQ.jpg",
     "genres": "Dramma",
     "director": "John G. Avildsen",
-    "ai_reason": "A foundational pillar of 1970s New Hollywood; an essential theatrical re-release of a true cinema history classic.",
-    "mathyas-pick": true
+    "mathyas-pick": false
   },
   {
     "title": "SHREK",
@@ -209,7 +206,7 @@
     "original_title": "The Hunger Games: Sunrise on the Reaping",
     "overview": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
     "release_date": "2026-11-18",
-    "vote_average": 7.623,
+    "vote_average": 7.6,
     "poster_url": "https://image.tmdb.org/t/p/w500/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
     "genres": "Fantascienza, Azione, Avventura",
     "director": "Francis Lawrence",
@@ -261,7 +258,7 @@
     "vote_average": 7.511,
     "poster_url": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
     "genres": "Storia, Dramma",
-    "director": "Lauriane Escaffre, Yvo Muller",
+    "director": "Yvo Muller, Lauriane Escaffre",
     "mathyas-pick": false
   },
   {
@@ -288,12 +285,11 @@
     "original_title": "Ebenezer",
     "overview": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
     "release_date": "2026-11-11",
-    "vote_average": 7.485,
+    "vote_average": 7.5,
     "poster_url": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
     "genres": "Fantasy, Commedia",
     "director": "Ti West",
-    "ai_reason": "Genre auteur Ti West brings an elevated, atmospheric perspective to this literary staple, transforming it into a high-brow cinematic event.",
-    "mathyas-pick": true
+    "mathyas-pick": false
   },
   {
     "title": "TI PRESENTO I FOTTER",
@@ -344,12 +340,11 @@
     "original_title": "８番出口",
     "overview": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
     "release_date": "2025-08-03",
-    "vote_average": 6.986,
+    "vote_average": 6.985,
     "poster_url": "https://image.tmdb.org/t/p/w500/7IkfaPA5v3PmACvfebQkpubHOy1.jpg",
     "genres": "Horror, Mistero",
     "director": "川村元気",
-    "ai_reason": "An avant-garde psychological thriller that utilizes surrealism and liminal spaces to redefine modern indie genre tropes.",
-    "mathyas-pick": true
+    "mathyas-pick": false
   },
   {
     "title": "IT ENDS",
@@ -420,8 +415,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
     "genres": "Dramma",
     "director": "Edoardo De Angelis",
-    "ai_reason": "A fierce, auteur-driven exploration of domestic tension by Edoardo De Angelis, a visionary voice in contemporary Italian arthouse.",
-    "mathyas-pick": true
+    "mathyas-pick": false
   },
   {
     "title": "IL RUMORE DELLE COSE NUOVE",
@@ -506,8 +500,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A complex, multi-layered narrative from Nanni Moretti, one of the most significant and celebrated auteurs of Italian cinema.",
-    "mathyas-pick": true
+    "mathyas-pick": false
   },
   {
     "title": "NOVEMBRE 1963 - L'ASSASSINIO DI J. F. KENNEDY",
@@ -599,7 +592,6 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Avventura",
     "director": "Denis Villeneuve",
-    "ai_reason": "Denis Villeneuve's masterful command of scale and atmosphere makes this a quintessential cinematic event from a major modern auteur.",
-    "mathyas-pick": true
+    "mathyas-pick": false
   }
 ]
