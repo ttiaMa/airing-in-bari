@@ -99,7 +99,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
     "genres": "Animazione, Dramma, Famiglia",
     "director": "Louis Clichy",
-    "ai_reason": "An artistic French animated feature that eschews commercial tropes for a poignant, prestige coming-of-age narrative.",
+    "ai_reason": "A work of prestige European animation that eschews commercial tropes for a poignant, artistically driven coming-of-age narrative.",
     "mathyas-pick": true
   },
   {
@@ -131,7 +131,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
     "genres": "Fantascienza, Avventura",
     "director": "Denis Villeneuve",
-    "ai_reason": "A major cinematic event from Denis Villeneuve, representing the pinnacle of modern sci-fi with immense artistic and technical merit.",
+    "ai_reason": "Denis Villeneuve cements his status as a contemporary master with this monumental sci-fi epic, a true cinematic event of unparalleled scale.",
     "mathyas-pick": true
   },
   {
@@ -151,11 +151,11 @@
     "original_title": "Wild Horse Nine",
     "overview": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
     "release_date": "2026-10-30",
-    "vote_average": 7.892,
+    "vote_average": 7.9,
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "Auteur Martin McDonagh brings his razor-sharp dialogue and dark wit to this anticipated indie crime thriller.",
+    "ai_reason": "The latest offering from auteur Martin McDonagh, featuring his signature razor-sharp wit and a stellar ensemble of cinephile favorites.",
     "mathyas-pick": true
   },
   {
@@ -187,7 +187,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/drkb38iICkgy712cMWJAH4IFqSQ.jpg",
     "genres": "Dramma",
     "director": "John G. Avildsen",
-    "ai_reason": "A quintessential re-release of a cinema history classic that defined the American underdog archetype.",
+    "ai_reason": "A seminal masterpiece of New Hollywood cinema and a quintessential re-release for any serious student of film history.",
     "mathyas-pick": true
   },
   {
@@ -218,8 +218,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
     "genres": "Animazione, Commedia, Fantasy, Avventura, Famiglia",
     "director": "Andrew Adamson, Vicky Jenson",
-    "ai_reason": "A modern classic re-release; the film that fundamentally deconstructed fairy tale tropes and won the first Oscar for Best Animated Feature.",
-    "mathyas-pick": true
+    "mathyas-pick": false
   },
   {
     "title": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
@@ -234,10 +233,16 @@
         ]
       },
       {
+        "name": "The Space Casamassima",
+        "times": [
+          "19:00",
+          "20:00"
+        ]
+      },
+      {
         "name": "Uci Cinemas Showville",
         "times": [
-          "18:40",
-          "20:00"
+          "18:20"
         ]
       }
     ],
@@ -329,11 +334,11 @@
     "original_title": "Ebenezer",
     "overview": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
     "release_date": "2026-11-11",
-    "vote_average": 7.477,
+    "vote_average": 7.484,
     "poster_url": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
     "genres": "Fantasy, Commedia",
     "director": "Ti West",
-    "ai_reason": "Modern horror auteur Ti West applies his stylistic sensibilities to a classic tale, making it an essential viewing for genre enthusiasts.",
+    "ai_reason": "Elevated genre director Ti West brings his distinct arthouse horror sensibilities to a stylistic reimagining of a literary classic.",
     "mathyas-pick": true
   },
   {
@@ -386,11 +391,11 @@
     "original_title": "８番出口",
     "overview": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
     "release_date": "2025-08-03",
-    "vote_average": 6.986,
+    "vote_average": 6.985,
     "poster_url": "https://image.tmdb.org/t/p/w500/7IkfaPA5v3PmACvfebQkpubHOy1.jpg",
     "genres": "Horror, Mistero",
     "director": "川村元気",
-    "ai_reason": "A high-concept, surrealist Japanese horror produced by visionary Genki Kawamura, capturing the viral 'liminal space' aesthetic.",
+    "ai_reason": "A surrealist, psychological mystery that captures the viral, 'liminal space' horror aesthetic currently captivating the genre's avant-garde.",
     "mathyas-pick": true
   },
   {
@@ -402,6 +407,12 @@
         "name": "Uci Cinemas Showville",
         "times": [
           "23:50"
+        ]
+      },
+      {
+        "name": "Galleria",
+        "times": [
+          "10:40"
         ]
       }
     ],
@@ -439,7 +450,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
     "genres": "Dramma",
     "director": "Edoardo De Angelis",
-    "ai_reason": "Edoardo De Angelis is a significant voice in contemporary Italian auteur cinema, exploring domestic tension with visceral intensity.",
+    "ai_reason": "A visceral exploration of domestic friction from Edoardo De Angelis, one of the most compelling voices in contemporary Italian auteur cinema.",
     "mathyas-pick": true
   },
   {
@@ -486,7 +497,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
     "genres": "Horror, Commedia, Fantasy",
     "director": "Casper Kelly",
-    "ai_reason": "From viral auteur Casper Kelly, this surreal horror nightmare explores media-induced trauma through a sharp, psychological lens.",
+    "ai_reason": "An unsettling piece of meta-horror and surrealism from an emerging voice in experimental genre filmmaking.",
     "mathyas-pick": true
   },
   {
@@ -577,7 +588,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "Nanni Moretti is a definitive Italian auteur; this adaptation of Eshkol Nevo’s prose is a must for the intellectual cinephile.",
+    "ai_reason": "A significant work from major Italian auteur Nanni Moretti, starring Louis Garrel in a complex, multi-layered literary adaptation.",
     "mathyas-pick": true
   },
   {
@@ -617,19 +628,13 @@
         ]
       },
       {
-        "name": "The Space Casamassima",
+        "name": "Uci Cinemas Showville",
         "times": [
-          "19:00",
+          "15:00",
           "16:20",
           "18:25",
           "19:30",
           "21:20"
-        ]
-      },
-      {
-        "name": "Uci Cinemas Showville",
-        "times": [
-          "18:20"
         ]
       }
     ],
