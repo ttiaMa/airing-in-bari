@@ -47,11 +47,11 @@
     "original_title": "You Can See Everything",
     "overview": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condannata per frode si trasforma in un sorprendente viaggio di tre anni negli abissi di una realtà sempre più inquietante e difficile da decifrare.",
     "release_date": "2026-10-16",
-    "vote_average": 8.304,
+    "vote_average": 8.306,
     "poster_url": "https://image.tmdb.org/t/p/w500/lX8xPx054bii3UFju5W8SExD7ie.jpg",
     "genres": "Documentario",
     "director": "Nathan Fielder, Lance Oppenheim",
-    "ai_reason": "A sophisticated, surrealist exploration of truth and deception from the minds of Nathan Fielder and Lance Oppenheim.",
+    "ai_reason": "A surreal and unsettling documentary exercise co-directed by Nathan Fielder, pushing the boundaries of reality and the documentary form in a quintessentially modern indie style.",
     "mathyas-pick": true
   },
   {
@@ -153,7 +153,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
     "genres": "Animazione, Dramma, Famiglia",
     "director": "Louis Clichy",
-    "ai_reason": "An exquisite example of prestige animation, favoring intimate character study and artistic expression over commercial tropes.",
+    "ai_reason": "A piece of prestige European animation that transcends commercial standards, offering a poignant and artistically rigorous look at adolescence.",
     "mathyas-pick": true
   },
   {
@@ -180,11 +180,11 @@
     "original_title": "Dune: Part Two",
     "overview": "Paul Atreides si unisce a Chani e ai Fremen mentre è sul sentiero di guerra per vendicarsi dei cospiratori che hanno annientato la sua famiglia. Di fronte a una scelta tra l'amore della sua vita e il destino dell'universo conosciuto, Paul si sforza di prevenire un terribile futuro che solo lui può prevedere.",
     "release_date": "2024-02-27",
-    "vote_average": 8.145,
+    "vote_average": 8.1,
     "poster_url": "https://image.tmdb.org/t/p/w500/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
     "genres": "Fantascienza, Avventura",
     "director": "Denis Villeneuve",
-    "ai_reason": "A monumental cinematic event from Denis Villeneuve, defining the pinnacle of contemporary high-concept science fiction.",
+    "ai_reason": "A major cinematic event from Denis Villeneuve, representing the pinnacle of contemporary high-concept science fiction with immense critical acclaim.",
     "mathyas-pick": true
   },
   {
@@ -208,7 +208,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "Martin McDonagh brings his razor-sharp wit and auteurist vision to this highly anticipated crime-thriller.",
+    "ai_reason": "Directed by Martin McDonagh, this film promises the sharp, auteur-driven dialogue and psychological complexity expected from the director of 'The Banshees of Inisherin'.",
     "mathyas-pick": true
   },
   {
@@ -239,7 +239,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/drkb38iICkgy712cMWJAH4IFqSQ.jpg",
     "genres": "Dramma",
     "director": "John G. Avildsen",
-    "ai_reason": "An essential theatrical re-release of a foundational masterpiece of New Hollywood cinema.",
+    "ai_reason": "An undisputed cornerstone of cinema history; this re-release of the John G. Avildsen classic remains a fundamental text of the American New Wave.",
     "mathyas-pick": true
   },
   {
@@ -343,7 +343,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
     "genres": "Fantasy, Commedia",
     "director": "Ti West",
-    "ai_reason": "Emerging auteur Ti West applies his distinct indie-horror sensibility to a dark, reimagined holiday fantasy.",
+    "ai_reason": "Modern genre master Ti West brings his unique psychological and atmospheric eye to this reimagining, making it a high-interest project for fans of elevated horror/fantasy.",
     "mathyas-pick": true
   },
   {
@@ -379,8 +379,7 @@
       {
         "name": "The Space Casamassima",
         "times": [
-          "14:35",
-          "00:25"
+          "14:35"
         ]
       }
     ],
@@ -389,7 +388,7 @@
     "original_title": "Se domani non torno",
     "overview": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
     "release_date": "2026-11-05",
-    "vote_average": 7.491,
+    "vote_average": 7.5,
     "poster_url": "https://image.tmdb.org/t/p/w500/yfnAxbirYCIm1qP9ZT9LjYIj6DQ.jpg",
     "genres": "Dramma",
     "director": "Paola Randi",
@@ -421,7 +420,7 @@
     "original_title": "Focker In-Law",
     "overview": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
     "release_date": "2026-11-21",
-    "vote_average": 7.014,
+    "vote_average": 7,
     "poster_url": "https://image.tmdb.org/t/p/w500/ekWQkK9aI41TUBX4nrmKUyfW5ly.jpg",
     "genres": "Commedia, Romance",
     "director": "John Hamburg",
@@ -446,11 +445,11 @@
     "original_title": "８番出口",
     "overview": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
     "release_date": "2025-08-03",
-    "vote_average": 6.99,
+    "vote_average": 6.987,
     "poster_url": "https://image.tmdb.org/t/p/w500/7IkfaPA5v3PmACvfebQkpubHOy1.jpg",
     "genres": "Horror, Mistero",
     "director": "川村元気",
-    "ai_reason": "A minimalist, psychological horror masterclass that captures the modern fascination with liminal spaces and digital surrealism.",
+    "ai_reason": "A surrealist genre experiment from emerging Japanese auteur Genki Kawamura, adapting viral psychological horror concepts into an elevated cinematic experience.",
     "mathyas-pick": true
   },
   {
@@ -499,7 +498,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
     "genres": "Dramma",
     "director": "Edoardo De Angelis",
-    "ai_reason": "Edoardo De Angelis delivers a visceral and emotionally charged drama, confirming his status as a leading voice in Italian cinema.",
+    "ai_reason": "A visceral and emotionally charged family drama from Edoardo De Angelis, a major voice in the contemporary landscape of high-brow Italian auteur cinema.",
     "mathyas-pick": true
   },
   {
@@ -533,8 +532,7 @@
       {
         "name": "The Space Casamassima",
         "times": [
-          "22:35",
-          "00:30"
+          "22:35"
         ]
       }
     ],
@@ -543,7 +541,7 @@
     "original_title": "Violent Night 2",
     "overview": "Il non proprio bonario San Nicola torna in azione per fermare uno spietato boss della criminalità che sta seminando il terrore tra i negozianti del centro commerciale Silver Bell Mall. Ma quando Babbo Natale perde di vista il vero spirito del Natale, si ritrova nel cuore di una vivace comunità che anima il centro commerciale e che ha disperatamente bisogno del suo aiuto. Privato dei suoi poteri magici, dovrà trovare un nuovo modo per affrontare i criminali che minacciano il mall, mentre il tempo stringe. Per riuscirci dovrà ritrovare la fiducia nella bontà delle persone e chiedere l'aiuto dell'unica alleata che nessun malvivente vorrebbe mai affrontare: Mamma Natale,",
     "release_date": "2026-12-02",
-    "vote_average": 6.8,
+    "vote_average": 6.806,
     "poster_url": "https://image.tmdb.org/t/p/w500/szO5Ym3jZtmdhW7pQEWDiEXuAyi.jpg",
     "genres": "Azione, Commedia",
     "director": "Tommy Wirkola",
@@ -558,8 +556,7 @@
         "name": "The Space Casamassima",
         "times": [
           "11:15",
-          "13:40",
-          "00:45"
+          "13:40"
         ]
       }
     ],
@@ -572,7 +569,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
     "genres": "Horror, Commedia, Fantasy",
     "director": "Casper Kelly",
-    "ai_reason": "A subversive, high-concept horror that utilizes surrealist aesthetics to deconstruct childhood nostalgia.",
+    "ai_reason": "Directed by Casper Kelly, this film fits the 'viral/surreal' indie horror niche, offering a meta-narrative nightmare that subverts traditional television tropes.",
     "mathyas-pick": true
   },
   {
@@ -663,7 +660,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A mandatory inclusion for any cinephile, representing the latest work from Italian auteur Nanni Moretti.",
+    "ai_reason": "The latest work from Nanni Moretti, one of Italy's most significant and influential cinematic auteurs, exploring his signature themes of timing and human connection.",
     "mathyas-pick": true
   },
   {
@@ -703,8 +700,7 @@
           "18:00",
           "19:15",
           "20:25",
-          "22:50",
-          "00:15"
+          "22:50"
         ]
       },
       {
