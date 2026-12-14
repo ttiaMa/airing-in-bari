@@ -50,7 +50,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/lX8xPx054bii3UFju5W8SExD7ie.jpg",
     "genres": "Documentario",
     "director": "Nathan Fielder, Lance Oppenheim",
-    "ai_reason": "Directed by Nathan Fielder and Lance Oppenheim, this documentary represents the cutting edge of elevated, boundary-pushing indie filmmaking.",
+    "ai_reason": "A boundary-pushing documentary deconstruction by cult auteur Nathan Fielder, blurring the lines between reality and artifice.",
     "mathyas-pick": true
   },
   {
@@ -93,7 +93,7 @@
     "original_title": "I Swear",
     "overview": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
     "release_date": "2025-09-22",
-    "vote_average": 8.269,
+    "vote_average": 8.274,
     "poster_url": "https://image.tmdb.org/t/p/w500/aEIT9GFMGYytuUFCiVSv21OhkWk.jpg",
     "genres": "Dramma, Storia",
     "director": "Kirk Jones",
@@ -127,7 +127,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
     "genres": "Fantascienza, Avventura",
     "director": "Denis Villeneuve",
-    "ai_reason": "Denis Villeneuve's visionary sequel is a definitive cinematic event, blending technical mastery with high-brow sci-fi storytelling.",
+    "ai_reason": "A colossal cinematic achievement and a masterclass in sci-fi world-building by visionary director Denis Villeneuve.",
     "mathyas-pick": true
   },
   {
@@ -151,7 +151,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
     "genres": "Animazione, Dramma, Famiglia",
     "director": "Louis Clichy",
-    "ai_reason": "A work of high artistic merit in the realm of prestige animation, offering a sophisticated and visually arresting narrative.",
+    "ai_reason": "A sophisticated example of prestige European animation, blending high-art aesthetics with a poignant coming-of-age narrative.",
     "mathyas-pick": true
   },
   {
@@ -175,7 +175,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "Martin McDonagh is a premier auteur of dark wit; this project promises the sharp, cynical brilliance of his previous acclaimed works.",
+    "ai_reason": "A sharp, cynical masterwork from Martin McDonagh, one of the most distinctive voices in modern black comedy and drama.",
     "mathyas-pick": true
   },
   {
@@ -206,7 +206,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/drkb38iICkgy712cMWJAH4IFqSQ.jpg",
     "genres": "Dramma",
     "director": "John G. Avildsen",
-    "ai_reason": "A cornerstone of cinema history; this classic re-release is essential viewing for any serious film enthusiast.",
+    "ai_reason": "An essential pillar of cinema history; this classic re-release remains the definitive underdog narrative.",
     "mathyas-pick": true
   },
   {
@@ -230,7 +230,8 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
     "genres": "Animazione, Commedia, Fantasy, Avventura, Famiglia",
     "director": "Andrew Adamson, Vicky Jenson",
-    "mathyas-pick": false
+    "ai_reason": "A pivotal milestone in animation history; this theatrical re-release celebrates the film that subverted the fairy-tale genre.",
+    "mathyas-pick": true
   },
   {
     "title": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
@@ -270,6 +271,31 @@
     "mathyas-pick": false
   },
   {
+    "title": "IL CASO MARIE-CLAIRE",
+    "cast": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois, Saul Benchetrit",
+    "details": "Un courtroom drama dalla scrittura un po' troppo rigida. Ma utile per ricordarsi di un episodio fondamentale per la storia dei diritti femminili. Drammatico, Francia 2026. Durata 102 Minuti.",
+    "cinemas": [
+      {
+        "name": "Splendor",
+        "times": [
+          "17:00",
+          "19:00",
+          "21:00"
+        ]
+      }
+    ],
+    "tmdb_id": 1003494,
+    "tmdb_title": "Il caso Marie-Claire",
+    "original_title": "L’Affaire Marie-Claire",
+    "overview": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
+    "release_date": "2026-11-04",
+    "vote_average": 7.5,
+    "poster_url": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
+    "genres": "Storia, Dramma",
+    "director": "Lauriane Escaffre, Yvo Muller",
+    "mathyas-pick": false
+  },
+  {
     "title": "SCROOGE E GLI SPIRITI DEL NATALE",
     "cast": "Johnny Depp, Ian McKellen, Sam Claflin, Arthur Conti",
     "details": "Un one-man-show gotico e grottesco, in cui Johnny Depp è mattatore. Drammatico, Fantasy - USA 2026. Durata 116 Minuti.",
@@ -295,37 +321,12 @@
     "original_title": "Ebenezer",
     "overview": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
     "release_date": "2026-11-11",
-    "vote_average": 7.5,
+    "vote_average": 7.497,
     "poster_url": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
     "genres": "Fantasy, Commedia",
     "director": "Ti West",
-    "ai_reason": "Horror auteur Ti West (X, Pearl) tackling a classic tale suggests a subversive, elevated, and highly stylized genre experiment.",
+    "ai_reason": "Indie horror darling Ti West brings his unique psychological edge to a reimagined literary classic.",
     "mathyas-pick": true
-  },
-  {
-    "title": "IL CASO MARIE-CLAIRE",
-    "cast": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois, Saul Benchetrit",
-    "details": "Un courtroom drama dalla scrittura un po' troppo rigida. Ma utile per ricordarsi di un episodio fondamentale per la storia dei diritti femminili. Drammatico, Francia 2026. Durata 102 Minuti.",
-    "cinemas": [
-      {
-        "name": "Splendor",
-        "times": [
-          "17:00",
-          "19:00",
-          "21:00"
-        ]
-      }
-    ],
-    "tmdb_id": 1003494,
-    "tmdb_title": "Il caso Marie-Claire",
-    "original_title": "L’Affaire Marie-Claire",
-    "overview": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
-    "release_date": "2026-11-04",
-    "vote_average": 7.5,
-    "poster_url": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
-    "genres": "Storia, Dramma",
-    "director": "Lauriane Escaffre, Yvo Muller",
-    "mathyas-pick": false
   },
   {
     "title": "SE DOMANI NON TORNO",
@@ -397,7 +398,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/7IkfaPA5v3PmACvfebQkpubHOy1.jpg",
     "genres": "Horror, Mistero",
     "director": "川村元気",
-    "ai_reason": "An intriguing example of modern surrealist horror, utilizing minimalist environments to evoke deep-seated psychological dread.",
+    "ai_reason": "A surrealist descent into liminal-space horror, capturing the viral psychological zeitgeist with high-concept precision.",
     "mathyas-pick": true
   },
   {
@@ -445,7 +446,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
     "genres": "Dramma",
     "director": "Edoardo De Angelis",
-    "ai_reason": "Edoardo De Angelis is a significant voice in modern Italian cinema, known for his visceral and aesthetically distinct storytelling.",
+    "ai_reason": "A visceral and emotionally charged drama from Edoardo De Angelis, a key auteur of contemporary Italian prestige cinema.",
     "mathyas-pick": true
   },
   {
@@ -553,7 +554,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A new feature from Nanni Moretti, a foundational figure of contemporary Italian auteur cinema, exploring his signature thematic complexities.",
+    "ai_reason": "The return of Nanni Moretti, a foundational figure of high-brow Italian auteurism, exploring intricate human connections.",
     "mathyas-pick": true
   },
   {
