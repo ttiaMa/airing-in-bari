@@ -50,7 +50,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/lX8xPx054bii3UFju5W8SExD7ie.jpg",
     "genres": "Documentario",
     "director": "Nathan Fielder, Lance Oppenheim",
-    "ai_reason": "Nathan Fielder and Lance Oppenheim represent the cutting edge of contemporary meta-storytelling, blending reality and surrealism in this highly anticipated indie documentary.",
+    "ai_reason": "A meta-documentary journey from the minds of Nathan Fielder and Lance Oppenheim, perfect for fans of surreal, boundary-pushing non-fiction.",
     "mathyas-pick": true
   },
   {
@@ -127,7 +127,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
     "genres": "Animazione, Dramma, Famiglia",
     "director": "Louis Clichy",
-    "ai_reason": "A piece of prestige European animation that prioritizes artistic expression and mature themes over commercial appeal.",
+    "ai_reason": "A beautifully crafted piece of prestige animation that tackles adolescence and physical limitation with profound sensitivity.",
     "mathyas-pick": true
   },
   {
@@ -151,7 +151,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "A major cinematic event directed by Martin McDonagh, whose distinct dark humor and sharp writing represent the pinnacle of modern auteur-driven crime thrillers.",
+    "ai_reason": "Auteur Martin McDonagh returns with his signature blend of dark wit and existential crime, featuring a powerhouse ensemble.",
     "mathyas-pick": true
   },
   {
@@ -182,7 +182,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/drkb38iICkgy712cMWJAH4IFqSQ.jpg",
     "genres": "Dramma",
     "director": "John G. Avildsen",
-    "ai_reason": "An essential re-release of a seminal masterpiece of cinema history. A must-watch for any serious student of the medium.",
+    "ai_reason": "A necessary theatrical re-release of an undisputed cornerstone of American cinema history.",
     "mathyas-pick": true
   },
   {
@@ -213,7 +213,8 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
     "genres": "Animazione, Commedia, Fantasy, Avventura, Famiglia",
     "director": "Andrew Adamson, Vicky Jenson",
-    "mathyas-pick": false
+    "ai_reason": "A seminal work of modern animation returning to theaters as a contemporary classic.",
+    "mathyas-pick": true
   },
   {
     "title": "HUNGER GAMES - L'ALBA SULLA MIETITURA",
@@ -244,7 +245,7 @@
     "original_title": "The Hunger Games: Sunrise on the Reaping",
     "overview": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
     "release_date": "2026-11-18",
-    "vote_average": 7.6,
+    "vote_average": 7.607,
     "poster_url": "https://image.tmdb.org/t/p/w500/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
     "genres": "Fantascienza, Azione, Avventura",
     "director": "Francis Lawrence",
@@ -303,7 +304,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
     "genres": "Fantasy, Commedia",
     "director": "Ti West",
-    "ai_reason": "Modern horror maestro Ti West pivots to a gothic fantasy, bringing his acclaimed aesthetic and psychological depth to a classic literary framework.",
+    "ai_reason": "Horror visionary Ti West reimagines a classic tale through his distinctive, atmospheric lens, bridging genre and art.",
     "mathyas-pick": true
   },
   {
@@ -351,7 +352,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/7IkfaPA5v3PmACvfebQkpubHOy1.jpg",
     "genres": "Horror, Mistero",
     "director": "川村元気",
-    "ai_reason": "An intriguing example of elevated Japanese horror that utilizes minimalist surrealism to explore psychological dread, echoing the 'liminal space' viral genre.",
+    "ai_reason": "A minimal and surreal psychological thriller that taps into the viral, 'liminal space' horror aesthetic with artistic precision.",
     "mathyas-pick": true
   },
   {
@@ -407,7 +408,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
     "genres": "Dramma",
     "director": "Edoardo De Angelis",
-    "ai_reason": "Edoardo De Angelis is a vital voice in contemporary Italian cinema; this visceral family drama avoids generic tropes in favor of raw, atmospheric storytelling.",
+    "ai_reason": "Edoardo De Angelis continues his streak as a major Italian auteur with this visceral, emotionally charged family portrait.",
     "mathyas-pick": true
   },
   {
@@ -494,7 +495,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A new work from Nanni Moretti, one of Italy's most significant living auteurs, examining complex emotional topographies through his unique lens.",
+    "ai_reason": "Nanni Moretti, a titan of Italian cinema, explores the complexities of human connections in this high-prestige drama.",
     "mathyas-pick": true
   },
   {
@@ -577,5 +578,37 @@
     "genres": "Commedia",
     "director": "Alessandro Genovesi",
     "mathyas-pick": false
+  },
+  {
+    "title": "DUNE - PARTE TRE",
+    "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh",
+    "details": "Un kolossal dove tutto è formalismo e grandiosità. Uno spettacolo ammaliante. Azione, Drammatico, Fantascienza - USA 2026. Durata 150 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "20:30",
+          "22:10"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "20:30",
+          "21:00"
+        ]
+      }
+    ],
+    "tmdb_id": 1170608,
+    "tmdb_title": "Dune - Parte tre",
+    "original_title": "Dune: Part Three",
+    "overview": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+    "release_date": "2026-12-15",
+    "vote_average": 5.7,
+    "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
+    "genres": "Fantascienza, Avventura",
+    "director": "Denis Villeneuve",
+    "ai_reason": "The concluding chapter of Denis Villeneuve's monumental sci-fi saga is the definition of a high-brow cinematic event.",
+    "mathyas-pick": true
   }
 ]
