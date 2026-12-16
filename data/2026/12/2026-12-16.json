@@ -5,13 +5,6 @@
     "details": "Una commovente storia di rivalsa, con tocchi di umorismo british. Splendida interpretazione di Robert Aramayo. Drammatico, Gran Bretagna 2025. Durata 120 Minuti.",
     "cinemas": [
       {
-        "name": "Il Piccolo",
-        "times": [
-          "18:00",
-          "20:30"
-        ]
-      },
-      {
         "name": "Uci Cinemas Showville",
         "times": [
           "15:00"
@@ -50,7 +43,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "Acclaimed auteur Martin McDonagh delivers a sharp, character-driven thriller that exemplifies prestige indie storytelling and dark wit.",
+    "ai_reason": "Auteur Martin McDonagh brings his sharp wit and high-caliber ensemble to a sophisticated Chilean-set thriller.",
     "mathyas-pick": true
   },
   {
@@ -79,9 +72,34 @@
     "mathyas-pick": false
   },
   {
+    "title": "UN TALENTO PER IL CRIMINE",
+    "cast": "Helen Mirren, Olivia Cooke, Alden Ehrenreich, Juliet Stevenson",
+    "details": "Anton Corbijn dà una cornice cinematografica a un corpo a corpo avvincente e teso tra Helen Mirren e Alden Ehrenreich. Drammatico, Australia 2026. Durata 106 Minuti.",
+    "cinemas": [
+      {
+        "name": "Il Piccolo",
+        "times": [
+          "18:30",
+          "20:45"
+        ]
+      }
+    ],
+    "tmdb_id": 1084409,
+    "tmdb_title": "Un talento per il crimine",
+    "original_title": "A Talent for Murder",
+    "overview": "Un ambizioso giovane agente letterario di New York viene inviato in Svizzera per convincere la famosa scrittrice Patricia Highsmith a scrivere un ultimo capitolo dell'antologia di Ripley",
+    "release_date": "2026-10-23",
+    "vote_average": 7.2,
+    "poster_url": "https://image.tmdb.org/t/p/w500/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
+    "genres": "Thriller, Dramma, Crime",
+    "director": "Anton Corbijn",
+    "ai_reason": "Anton Corbijn's exploration of literary legend Patricia Highsmith offers a prestigious, high-brow look at the creative psyche.",
+    "mathyas-pick": true
+  },
+  {
     "title": "AVENGERS - DOOMSDAY",
     "cast": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby",
-    "details": "Il ritorno dei supereroi vendicatori della Marvel. Azione, Fantascienza - USA 2026. Durata 150 Minuti.",
+    "details": "Dietro l'ambizione spettacolare si nasconde un film che fatica a ritrovare la grandezza del passato. Azione, Fantascienza - USA 2026. Durata 150 Minuti.",
     "cinemas": [
       {
         "name": "The Space Casamassima",
@@ -104,25 +122,25 @@
           "22:10",
           "22:40",
           "23:35",
-          "00:05",
-          "00:10",
-          "00:15",
-          "00:25",
           "18:20"
         ]
       },
       {
         "name": "Uci Cinemas Showville",
         "times": [
+          "09:40",
           "10:40",
           "12:20",
+          "13:30",
           "14:30",
           "15:30",
           "16:10",
+          "17:20",
           "18:00",
           "18:20",
           "19:00",
           "20:00",
+          "21:20",
           "21:50",
           "22:20",
           "22:50",
@@ -159,35 +177,12 @@
     "original_title": "８番出口",
     "overview": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
     "release_date": "2025-08-03",
-    "vote_average": 6.981,
+    "vote_average": 6.982,
     "poster_url": "https://image.tmdb.org/t/p/w500/7IkfaPA5v3PmACvfebQkpubHOy1.jpg",
     "genres": "Horror, Mistero",
     "director": "川村元気",
-    "ai_reason": "A chillingly minimalist exercise in psychological surrealism and liminal spaces, perfectly capturing the current zeitgeist of elevated horror.",
+    "ai_reason": "A surrealist psychological mystery from visionary Japanese creator Genki Kawamura, blending arthouse aesthetics with viral genre tension.",
     "mathyas-pick": true
-  },
-  {
-    "title": "IL RUMORE DELLE COSE NUOVE",
-    "cast": "Emanuela Fanelli, Edoardo Pesce, Claudia Pandolfi, Lino Musella",
-    "details": "Un congegno narrativo che sacrifica realismo e spontaneità al tentativo di stupire. Commedia, Italia 2026. Durata 113 Minuti.",
-    "cinemas": [
-      {
-        "name": "Abc",
-        "times": [
-          "18:20"
-        ]
-      }
-    ],
-    "tmdb_id": 1544126,
-    "tmdb_title": "Il rumore delle cose nuove",
-    "original_title": "Il rumore delle cose nuove",
-    "overview": "Andrea è un fotografo, Andreina un’infermiera, e se oggi Andrea è ancora vivo è perché Andreina gli ha donato un pezzo di sé. Umberto al lavoro allevia il dolore e a casa lo infligge ad Alba, che aveva sogni semplici e ora ha smesso di sognare. Ralph di mestiere riproduce suoni, Viola è un’attrice che ha scelto di recitare anche nella vita. E poi c’è Mirko, che ha dieci anni ma fa tanto rumore. Tre famiglie, che per anni si sono sfiorate nelle strade di Milano senza conoscersi, trascorrono le loro esistenze fra rancori, bugie e momenti di felicità finché un incontro imprevisto non stravolge tutto. Allora il caos prende il sopravvento sul fragile equilibrio che le regge e rischia di spazzarle via.",
-    "release_date": "2026-11-12",
-    "vote_average": 6.639,
-    "poster_url": "https://image.tmdb.org/t/p/w500/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
-    "genres": "Dramma",
-    "director": "Paolo Genovese",
-    "mathyas-pick": false
   },
   {
     "title": "DUNE - PARTE TRE",
@@ -222,12 +217,35 @@
     "original_title": "Dune: Part Three",
     "overview": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
     "release_date": "2026-12-15",
-    "vote_average": 6.576,
+    "vote_average": 6.784,
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Avventura",
     "director": "Denis Villeneuve",
-    "ai_reason": "A crowning cinematic event by Denis Villeneuve, masterfully blending grand-scale science fiction with profound philosophical inquiry.",
+    "ai_reason": "The conclusion of Denis Villeneuve's monumental sci-fi odyssey is a mandatory cinematic event for any serious cinephile.",
     "mathyas-pick": true
+  },
+  {
+    "title": "IL RUMORE DELLE COSE NUOVE",
+    "cast": "Emanuela Fanelli, Edoardo Pesce, Claudia Pandolfi, Lino Musella",
+    "details": "Un congegno narrativo che sacrifica realismo e spontaneità al tentativo di stupire. Commedia, Italia 2026. Durata 113 Minuti.",
+    "cinemas": [
+      {
+        "name": "Abc",
+        "times": [
+          "18:20"
+        ]
+      }
+    ],
+    "tmdb_id": 1544126,
+    "tmdb_title": "Il rumore delle cose nuove",
+    "original_title": "Il rumore delle cose nuove",
+    "overview": "Andrea è un fotografo, Andreina un’infermiera, e se oggi Andrea è ancora vivo è perché Andreina gli ha donato un pezzo di sé. Umberto al lavoro allevia il dolore e a casa lo infligge ad Alba, che aveva sogni semplici e ora ha smesso di sognare. Ralph di mestiere riproduce suoni, Viola è un’attrice che ha scelto di recitare anche nella vita. E poi c’è Mirko, che ha dieci anni ma fa tanto rumore. Tre famiglie, che per anni si sono sfiorate nelle strade di Milano senza conoscersi, trascorrono le loro esistenze fra rancori, bugie e momenti di felicità finché un incontro imprevisto non stravolge tutto. Allora il caos prende il sopravvento sul fragile equilibrio che le regge e rischia di spazzarle via.",
+    "release_date": "2026-11-12",
+    "vote_average": 6.639,
+    "poster_url": "https://image.tmdb.org/t/p/w500/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
+    "genres": "Dramma",
+    "director": "Paolo Genovese",
+    "mathyas-pick": false
   },
   {
     "title": "HEXE - IL REGNO DELLE STREGHE",
@@ -288,7 +306,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A poignant exploration of fate and memory by Nanni Moretti, reaffirming his status as a premier voice in Italian auteur cinema.",
+    "ai_reason": "A major work from Nanni Moretti, a pillar of Italian auteur cinema, exploring the complexity of human connections.",
     "mathyas-pick": true
   },
   {
