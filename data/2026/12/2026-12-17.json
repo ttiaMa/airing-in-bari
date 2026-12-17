@@ -31,7 +31,7 @@
       {
         "name": "Abc",
         "times": [
-          "20:30"
+          "18:20"
         ]
       }
     ],
@@ -44,7 +44,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "Martin McDonagh’s sharp, acerbic wit paired with a powerhouse ensemble cast—pure auteur-driven excellence.",
+    "ai_reason": "The return of Martin McDonagh, a quintessential auteur whose sharp, dark wit and prestige casting make this a mandatory viewing for cinephiles.",
     "mathyas-pick": true
   },
   {
@@ -67,7 +67,7 @@
     "vote_average": 7.5,
     "poster_url": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
     "genres": "Storia, Dramma",
-    "director": "Lauriane Escaffre, Yvo Muller",
+    "director": "Yvo Muller, Lauriane Escaffre",
     "mathyas-pick": false
   },
   {
@@ -88,11 +88,11 @@
     "original_title": "A Talent for Murder",
     "overview": "Un ambizioso giovane agente letterario di New York viene inviato in Svizzera per convincere la famosa scrittrice Patricia Highsmith a scrivere un ultimo capitolo dell'antologia di Ripley",
     "release_date": "2026-10-23",
-    "vote_average": 7.174,
+    "vote_average": 7.2,
     "poster_url": "https://image.tmdb.org/t/p/w500/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
     "genres": "Thriller, Dramma, Crime",
     "director": "Anton Corbijn",
-    "ai_reason": "Anton Corbijn's clinical, elevated direction delves into the psychological complexities of literary icon Patricia Highsmith.",
+    "ai_reason": "Anton Corbijn’s minimalist aesthetic meets the literary legacy of Patricia Highsmith; a high-prestige psychological character study.",
     "mathyas-pick": true
   },
   {
@@ -132,7 +132,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Avventura",
     "director": "Denis Villeneuve",
-    "ai_reason": "The culmination of Denis Villeneuve's monumental sci-fi vision; a definitive cinematic event for the modern era.",
+    "ai_reason": "A major cinematic event from Denis Villeneuve, a director who has redefined the scale and artistic ambition of modern science fiction.",
     "mathyas-pick": true
   },
   {
@@ -169,7 +169,31 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "genres": "Dramma",
     "director": "Ferzan Özpetek",
-    "ai_reason": "Ferzan Özpetek continues his exploration of intimacy and memory, confirming his status as a titan of contemporary Italian auteur cinema.",
+    "ai_reason": "A new offering from Ferzan Özpetek, a pillar of Italian auteur filmmaking known for his sophisticated exploration of complex emotional landscapes.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "IL FUOCO CHE TI PORTI DENTRO",
+    "cast": "Vanessa Scalera, Lino Musella, Elena Radonicich, Ivana Lotito",
+    "details": "La famiglia è un luogo di barbarie. De Angelis la racconta senza sconti, servendosi di un cast di grandi attori. Drammatico, Italia 2026. Durata 94 Minuti.",
+    "cinemas": [
+      {
+        "name": "Abc",
+        "times": [
+          "20:30"
+        ]
+      }
+    ],
+    "tmdb_id": 1632188,
+    "tmdb_title": "Il fuoco che ti porti dentro",
+    "original_title": "Il fuoco che ti porti dentro",
+    "overview": "Antonio, fuggito molti anni fa da Napoli, ha costruito a Milano una famiglia e una carriera di successo, lontano da sua madre Angela, una donna esagerata nel bene e nel male, irresistibile, antica e ostile come poche, che lo ha raggiunto per Natale e sembra decisa a restare. La cena della Vigilia diventa così un campo di battaglia emotivo, comico e feroce al tempo stesso che fa riemergere un passato di sopraffazioni e incomprensioni. Con un tenace cappone che non vuole saperne di finire in pentola, una figlia che non si sa se mai arriverà e un illustre ospite inatteso, la serata si trasforma in una resa dei conti tra madre e figlio destinata a cambiare per sempre il senso del loro legame: un amore che brucia come un fuoco dentro e che mai si consuma, neppure andando via.",
+    "release_date": "2026-11-19",
+    "vote_average": 6.8,
+    "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
+    "genres": "Dramma",
+    "director": "Edoardo De Angelis",
+    "ai_reason": "Edoardo De Angelis is a major voice in contemporary Italian auteur cinema, offering a fierce, visceral drama far removed from standard commercial fare.",
     "mathyas-pick": true
   },
   {
@@ -225,33 +249,10 @@
     "original_title": "Avengers: Doomsday",
     "overview": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
     "release_date": "2026-12-16",
-    "vote_average": 6.9,
+    "vote_average": 6.8,
     "poster_url": "https://image.tmdb.org/t/p/w500/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
     "genres": "Fantascienza, Azione, Avventura",
     "director": "Joe Russo, Anthony Russo",
-    "mathyas-pick": false
-  },
-  {
-    "title": "IL RUMORE DELLE COSE NUOVE",
-    "cast": "Emanuela Fanelli, Edoardo Pesce, Claudia Pandolfi, Lino Musella",
-    "details": "Un congegno narrativo che sacrifica realismo e spontaneità al tentativo di stupire. Commedia, Italia 2026. Durata 113 Minuti.",
-    "cinemas": [
-      {
-        "name": "Abc",
-        "times": [
-          "18:20"
-        ]
-      }
-    ],
-    "tmdb_id": 1544126,
-    "tmdb_title": "Il rumore delle cose nuove",
-    "original_title": "Il rumore delle cose nuove",
-    "overview": "Andrea è un fotografo, Andreina un’infermiera, e se oggi Andrea è ancora vivo è perché Andreina gli ha donato un pezzo di sé. Umberto al lavoro allevia il dolore e a casa lo infligge ad Alba, che aveva sogni semplici e ora ha smesso di sognare. Ralph di mestiere riproduce suoni, Viola è un’attrice che ha scelto di recitare anche nella vita. E poi c’è Mirko, che ha dieci anni ma fa tanto rumore. Tre famiglie, che per anni si sono sfiorate nelle strade di Milano senza conoscersi, trascorrono le loro esistenze fra rancori, bugie e momenti di felicità finché un incontro imprevisto non stravolge tutto. Allora il caos prende il sopravvento sul fragile equilibrio che le regge e rischia di spazzarle via.",
-    "release_date": "2026-11-12",
-    "vote_average": 6.639,
-    "poster_url": "https://image.tmdb.org/t/p/w500/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
-    "genres": "Dramma",
-    "director": "Paolo Genovese",
     "mathyas-pick": false
   },
   {
@@ -308,7 +309,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A major work from Nanni Moretti, adapting Eshkol Nevo to explore the intersections of fate and desire with his signature Italian sensitivity.",
+    "ai_reason": "A significant work from Palme d'Or winner Nanni Moretti, one of Italian cinema's most intellectual and internationally respected voices.",
     "mathyas-pick": true
   },
   {
