@@ -1,0 +1,338 @@
+[
+  {
+    "title": "I SWEAR - È PIÙ FORTE DI ME",
+    "cast": "Robert Aramayo, Maxine Peake, Shirley Henderson, Peter Mullan",
+    "details": "Una commovente storia di rivalsa, con tocchi di umorismo british. Splendida interpretazione di Robert Aramayo. Drammatico, Gran Bretagna 2025. Durata 120 Minuti.",
+    "cinemas": [
+      {
+        "name": "Splendor",
+        "times": [
+          "16:45",
+          "19:00"
+        ]
+      }
+    ],
+    "tmdb_id": 1317149,
+    "tmdb_title": "I Swear - È più forte di me",
+    "original_title": "I Swear",
+    "overview": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
+    "release_date": "2025-09-22",
+    "vote_average": 8.269,
+    "poster_url": "https://image.tmdb.org/t/p/w500/aEIT9GFMGYytuUFCiVSv21OhkWk.jpg",
+    "genres": "Dramma, Storia",
+    "director": "Kirk Jones",
+    "mathyas-pick": false
+  },
+  {
+    "title": "WILD HORSE NINE",
+    "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Bastián Bodenhöfer",
+    "details": "Esilarante e raggelante. Il film più politico di un cineasta che non smette di superarsi. Commedia, Drammatico - Regno Unito, USA 2026. Durata 118 Minuti.",
+    "cinemas": [
+      {
+        "name": "Abc",
+        "times": [
+          "20:30"
+        ]
+      }
+    ],
+    "tmdb_id": 891621,
+    "tmdb_title": "Wild Horse Nine",
+    "original_title": "Wild Horse Nine",
+    "overview": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
+    "release_date": "2026-10-30",
+    "vote_average": 7.92,
+    "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
+    "genres": "Commedia, Crime, Thriller",
+    "director": "Martin McDonagh",
+    "ai_reason": "Martin McDonagh’s sharp, acerbic wit paired with a powerhouse ensemble cast—pure auteur-driven excellence.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "IL CASO MARIE-CLAIRE",
+    "cast": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois, Saul Benchetrit",
+    "details": "Un courtroom drama dalla scrittura un po' troppo rigida. Ma utile per ricordarsi di un episodio fondamentale per la storia dei diritti femminili. Drammatico, Francia 2026. Durata 102 Minuti.",
+    "cinemas": [
+      {
+        "name": "Splendor",
+        "times": [
+          "21:00"
+        ]
+      }
+    ],
+    "tmdb_id": 1003494,
+    "tmdb_title": "Il caso Marie-Claire",
+    "original_title": "L’Affaire Marie-Claire",
+    "overview": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
+    "release_date": "2026-11-04",
+    "vote_average": 7.5,
+    "poster_url": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
+    "genres": "Storia, Dramma",
+    "director": "Lauriane Escaffre, Yvo Muller",
+    "mathyas-pick": false
+  },
+  {
+    "title": "UN TALENTO PER IL CRIMINE",
+    "cast": "Helen Mirren, Olivia Cooke, Alden Ehrenreich, Juliet Stevenson",
+    "details": "Anton Corbijn dà una cornice cinematografica a un corpo a corpo avvincente e teso tra Helen Mirren e Alden Ehrenreich. Drammatico, Australia 2026. Durata 106 Minuti.",
+    "cinemas": [
+      {
+        "name": "Il Piccolo",
+        "times": [
+          "18:30",
+          "20:45"
+        ]
+      }
+    ],
+    "tmdb_id": 1084409,
+    "tmdb_title": "Un talento per il crimine",
+    "original_title": "A Talent for Murder",
+    "overview": "Un ambizioso giovane agente letterario di New York viene inviato in Svizzera per convincere la famosa scrittrice Patricia Highsmith a scrivere un ultimo capitolo dell'antologia di Ripley",
+    "release_date": "2026-10-23",
+    "vote_average": 7.174,
+    "poster_url": "https://image.tmdb.org/t/p/w500/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
+    "genres": "Thriller, Dramma, Crime",
+    "director": "Anton Corbijn",
+    "ai_reason": "Anton Corbijn's clinical, elevated direction delves into the psychological complexities of literary icon Patricia Highsmith.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "DUNE - PARTE TRE",
+    "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh",
+    "details": "Un kolossal dove tutto è formalismo e grandiosità. Uno spettacolo ammaliante. Azione, Drammatico, Fantascienza - USA 2026. Durata 150 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "15:00",
+          "17:10",
+          "18:30",
+          "20:45",
+          "21:50"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "10:20",
+          "12:45",
+          "15:45",
+          "17:40",
+          "19:00",
+          "21:00",
+          "09:30"
+        ]
+      }
+    ],
+    "tmdb_id": 1170608,
+    "tmdb_title": "Dune - Parte tre",
+    "original_title": "Dune: Part Three",
+    "overview": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+    "release_date": "2026-12-15",
+    "vote_average": 7.052,
+    "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
+    "genres": "Fantascienza, Avventura",
+    "director": "Denis Villeneuve",
+    "ai_reason": "The culmination of Denis Villeneuve's monumental sci-fi vision; a definitive cinematic event for the modern era.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "NELLA GIOIA E NEL DOLORE",
+    "cast": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel Ángel Silvestre",
+    "details": "Ozpetek entra a gamba tesa nel melodramma, con opulenza formale e toni sopra le righe. Ma si perde nella seconda parte del film. Drammatico, Italia 2026. Durata 90 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "14:10",
+          "18:25",
+          "20:30",
+          "21:00",
+          "21:05"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "10:00",
+          "14:45",
+          "18:10",
+          "21:30"
+        ]
+      }
+    ],
+    "tmdb_id": 1632174,
+    "tmdb_title": "Nella gioia e nel dolore",
+    "original_title": "Nella gioia e nel dolore",
+    "overview": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
+    "release_date": "2026-12-17",
+    "vote_average": 7,
+    "poster_url": "https://image.tmdb.org/t/p/w500/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
+    "genres": "Dramma",
+    "director": "Ferzan Özpetek",
+    "ai_reason": "Ferzan Özpetek continues his exploration of intimacy and memory, confirming his status as a titan of contemporary Italian auteur cinema.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "AVENGERS - DOOMSDAY",
+    "cast": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth, Vanessa Kirby",
+    "details": "Dietro l'ambizione spettacolare si nasconde un film che fatica a ritrovare la grandezza del passato. Azione, Fantascienza - USA 2026. Durata 150 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "14:40",
+          "15:00",
+          "15:20",
+          "16:20",
+          "16:50",
+          "17:20",
+          "19:00",
+          "20:00",
+          "21:00",
+          "21:35",
+          "22:00",
+          "22:25",
+          "22:40",
+          "23:35",
+          "23:45",
+          "18:20"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "09:40",
+          "10:40",
+          "12:20",
+          "13:30",
+          "14:00",
+          "14:30",
+          "16:10",
+          "17:20",
+          "18:20",
+          "20:00",
+          "20:40",
+          "21:20",
+          "21:50",
+          "22:20",
+          "23:50",
+          "10:00"
+        ]
+      }
+    ],
+    "tmdb_id": 1003596,
+    "tmdb_title": "Avengers: Doomsday",
+    "original_title": "Avengers: Doomsday",
+    "overview": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
+    "release_date": "2026-12-16",
+    "vote_average": 6.9,
+    "poster_url": "https://image.tmdb.org/t/p/w500/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
+    "genres": "Fantascienza, Azione, Avventura",
+    "director": "Joe Russo, Anthony Russo",
+    "mathyas-pick": false
+  },
+  {
+    "title": "IL RUMORE DELLE COSE NUOVE",
+    "cast": "Emanuela Fanelli, Edoardo Pesce, Claudia Pandolfi, Lino Musella",
+    "details": "Un congegno narrativo che sacrifica realismo e spontaneità al tentativo di stupire. Commedia, Italia 2026. Durata 113 Minuti.",
+    "cinemas": [
+      {
+        "name": "Abc",
+        "times": [
+          "18:20"
+        ]
+      }
+    ],
+    "tmdb_id": 1544126,
+    "tmdb_title": "Il rumore delle cose nuove",
+    "original_title": "Il rumore delle cose nuove",
+    "overview": "Andrea è un fotografo, Andreina un’infermiera, e se oggi Andrea è ancora vivo è perché Andreina gli ha donato un pezzo di sé. Umberto al lavoro allevia il dolore e a casa lo infligge ad Alba, che aveva sogni semplici e ora ha smesso di sognare. Ralph di mestiere riproduce suoni, Viola è un’attrice che ha scelto di recitare anche nella vita. E poi c’è Mirko, che ha dieci anni ma fa tanto rumore. Tre famiglie, che per anni si sono sfiorate nelle strade di Milano senza conoscersi, trascorrono le loro esistenze fra rancori, bugie e momenti di felicità finché un incontro imprevisto non stravolge tutto. Allora il caos prende il sopravvento sul fragile equilibrio che le regge e rischia di spazzarle via.",
+    "release_date": "2026-11-12",
+    "vote_average": 6.639,
+    "poster_url": "https://image.tmdb.org/t/p/w500/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
+    "genres": "Dramma",
+    "director": "Paolo Genovese",
+    "mathyas-pick": false
+  },
+  {
+    "title": "HEXE - IL REGNO DELLE STREGHE",
+    "cast": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari, Hailee Steinfeld",
+    "details": "Una storia di magia e di disobbedienza necessaria, sotto l'influenza di Wicked. Animazione, USA 2026. Durata 103 Minuti.",
+    "cinemas": [
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "11:30",
+          "15:00",
+          "17:50"
+        ]
+      }
+    ],
+    "tmdb_id": 1538497,
+    "tmdb_title": "Hexe - Il regno delle streghe",
+    "original_title": "Hexed",
+    "overview": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
+    "release_date": "2026-11-25",
+    "vote_average": 6.463,
+    "poster_url": "https://image.tmdb.org/t/p/w500/5VAYHj5c4XB3D5o9EP4QUuJbaAi.jpg",
+    "genres": "Animazione, Avventura, Fantasy, Famiglia, Commedia",
+    "director": "Jason Hand, ฝน วีระสุนทร",
+    "mathyas-pick": false
+  },
+  {
+    "title": "SUCCEDERÀ QUESTA NOTTE",
+    "cast": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro",
+    "details": "Nanni Moretti torna a parlare d'amore, desiderio e solitudine con uno sguardo ampio e partecipe, invitandoci a comprendere i suoi personaggi senza giudicarli. Drammatico, Italia 2026. Durata 103 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "14:30",
+          "19:45"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "16:20",
+          "19:10"
+        ]
+      }
+    ],
+    "tmdb_id": 1499546,
+    "tmdb_title": "Succederà questa notte",
+    "original_title": "Succederà questa notte",
+    "overview": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
+    "release_date": "2026-12-03",
+    "vote_average": 6.398,
+    "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
+    "genres": "Dramma, Romance, Commedia",
+    "director": "Nanni Moretti",
+    "ai_reason": "A major work from Nanni Moretti, adapting Eshkol Nevo to explore the intersections of fate and desire with his signature Italian sensitivity.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "cast": "Valentino Picone, Salvo Ficarra, Anna Foglietta, Vittoria Puccini",
+    "details": "Tutto ciò che ci aspettiamo da Ficarra&Picone. Qualche battuta gustosa, battibecchi divertenti, un po' di tenerezza e una spruzzata di pathos. Commedia, Italia 2026. Durata 92 Minuti.",
+    "cinemas": [
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "09:30",
+          "13:40"
+        ]
+      }
+    ],
+    "tmdb_id": 1708090,
+    "tmdb_title": "La notte delle fragole",
+    "original_title": "La notte delle fragole",
+    "overview": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
+    "release_date": "2026-11-26",
+    "vote_average": 5.906,
+    "poster_url": "https://image.tmdb.org/t/p/w500/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
+    "genres": "Commedia",
+    "director": "Alessandro Genovesi",
+    "mathyas-pick": false
+  }
+]
