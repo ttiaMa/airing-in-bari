@@ -10,7 +10,7 @@
           "14:10",
           "17:20",
           "20:30",
-          "00:05",
+          "21:00",
           "21:05"
         ]
       },
@@ -33,7 +33,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "genres": "Dramma",
     "director": "Ferzan Özpetek",
-    "ai_reason": "Ferzan Özpetek explores the fragility of identity and fame in this prestige drama, a staple of modern Italian auteurism.",
+    "ai_reason": "A profound emotional tapestry from Ferzan Özpetek, cementing his status as a major voice in contemporary Italian prestige cinema.",
     "mathyas-pick": true
   },
   {
@@ -54,7 +54,7 @@
     "original_title": "I Swear",
     "overview": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
     "release_date": "2025-09-22",
-    "vote_average": 8.3,
+    "vote_average": 8.266,
     "poster_url": "https://image.tmdb.org/t/p/w500/aEIT9GFMGYytuUFCiVSv21OhkWk.jpg",
     "genres": "Dramma, Storia",
     "director": "Kirk Jones",
@@ -81,7 +81,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "The return of Martin McDonagh, featuring his signature caustic wit and an elite ensemble cast for a sophisticated crime-thriller.",
+    "ai_reason": "Visionary director Martin McDonagh returns with his signature blend of dark wit and sharp character study, a must-watch for indie auteur enthusiasts.",
     "mathyas-pick": true
   },
   {
@@ -104,7 +104,7 @@
     "vote_average": 7.5,
     "poster_url": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
     "genres": "Storia, Dramma",
-    "director": "Lauriane Escaffre, Yvo Muller",
+    "director": "Yvo Muller, Lauriane Escaffre",
     "mathyas-pick": false
   },
   {
@@ -141,11 +141,11 @@
     "original_title": "Dune: Part Three",
     "overview": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
     "release_date": "2026-12-15",
-    "vote_average": 7.222,
+    "vote_average": 7.249,
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Avventura",
     "director": "Denis Villeneuve",
-    "ai_reason": "A major cinematic event from visionary director Denis Villeneuve, concluding his high-art science fiction trilogy.",
+    "ai_reason": "The final chapter of Denis Villeneuve’s monumental sci-fi odyssey; a quintessential cinematic event of immense technical and narrative ambition.",
     "mathyas-pick": true
   },
   {
@@ -170,7 +170,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
     "genres": "Thriller, Dramma, Crime",
     "director": "Anton Corbijn",
-    "ai_reason": "Anton Corbijn’s minimalist aesthetic meets the literary intrigue of Patricia Highsmith in this elevated psychological thriller.",
+    "ai_reason": "A sophisticated psychological exploration by Anton Corbijn, diving into the literary mythos of Patricia Highsmith with high-brow precision.",
     "mathyas-pick": true
   },
   {
@@ -194,7 +194,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
     "genres": "Dramma",
     "director": "Edoardo De Angelis",
-    "ai_reason": "A fierce and stylistically bold family drama from Edoardo De Angelis, one of the most compelling voices in contemporary Italian cinema.",
+    "ai_reason": "Edoardo De Angelis presents a visceral, stylistically elevated family drama, avoiding standard tropes in favor of raw authorial expression.",
     "mathyas-pick": true
   },
   {
@@ -312,7 +312,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "Essential Italian auteur cinema; Nanni Moretti brings his distinct, introspective lens to a complex literary adaptation.",
+    "ai_reason": "A significant return for Palme d'Or winner Nanni Moretti, adapting Eshkol Nevo with his unmistakable authorial sensitivity.",
     "mathyas-pick": true
   },
   {
