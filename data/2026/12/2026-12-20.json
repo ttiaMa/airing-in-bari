@@ -31,7 +31,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "genres": "Dramma",
     "director": "Ferzan Özpetek",
-    "ai_reason": "Özpetek continues his exploration of the human heart with a lush, melancholic reflection on memory, fame, and domestic truth.",
+    "ai_reason": "Ferzan Özpetek provides a lush, existential portrait of a screen icon, maintaining his status as a key Italian auteur.",
     "mathyas-pick": true
   },
   {
@@ -102,7 +102,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "McDonagh's razor-sharp dialogue and existential cynicism elevate this crime-thriller to a piece of pure prestige filmmaking.",
+    "ai_reason": "A highly anticipated project from Martin McDonagh, an acclaimed auteur master of dark wit and sharp narrative structure.",
     "mathyas-pick": true
   },
   {
@@ -126,7 +126,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
     "genres": "Fantasy, Commedia",
     "director": "Ti West",
-    "ai_reason": "Ti West, a leading auteur of the indie horror renaissance, brings an uncanny and elevated perspective to this classic narrative structure.",
+    "ai_reason": "Arthouse darling and emerging auteur Ti West offers a potentially subversive take on a classic Victorian tale.",
     "mathyas-pick": true
   },
   {
@@ -185,12 +185,35 @@
     "original_title": "Dune: Part Three",
     "overview": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
     "release_date": "2026-12-15",
-    "vote_average": 7.4,
+    "vote_average": 7.402,
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Avventura",
     "director": "Denis Villeneuve",
-    "ai_reason": "A definitive cinematic event; Villeneuve's mastery of scale and atmosphere represents the pinnacle of contemporary high-budget auteurism.",
+    "ai_reason": "Denis Villeneuve continues his monumental sci-fi odyssey, a definitive cinematic event of peerless scale and critical weight.",
     "mathyas-pick": true
+  },
+  {
+    "title": "OCEANIA",
+    "cast": "Catherine Laga'aia, Dwayne Johnson, John Tui, Frankie Adams",
+    "details": "Stessi temi, stessa musica. Un godibilissimo remake in live-action, con una protagonista perfetta. Azione, Avventura, Commedia - USA 2026. Durata 115 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "10:10"
+        ]
+      }
+    ],
+    "tmdb_id": 1108427,
+    "tmdb_title": "Oceania",
+    "original_title": "Moana",
+    "overview": "Vaiana (Catherine Lagaʻaia) risponde al richiamo dell'oceano e, per la prima volta, viaggia oltre la barriera corallina dell’isola di Motunui con il famigerato semidio Maui (Dwayne Johnson) in un viaggio indimenticabile per riportare la prosperità al suo popolo.",
+    "release_date": "2026-07-08",
+    "vote_average": 7.4,
+    "poster_url": "https://image.tmdb.org/t/p/w500/qGBsnlY3I4oCralPHjWfiZXXvWX.jpg",
+    "genres": "Famiglia, Fantasy, Commedia, Avventura",
+    "director": "Thomas Kail",
+    "mathyas-pick": false
   },
   {
     "title": "UN TALENTO PER IL CRIMINE",
@@ -214,7 +237,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
     "genres": "Thriller, Dramma, Crime",
     "director": "Anton Corbijn",
-    "ai_reason": "Visceral visualist Anton Corbijn captures the literary shadows of Patricia Highsmith in a sophisticated, meta-textual character study.",
+    "ai_reason": "High-brow auteur Anton Corbijn directs this sophisticated exploration of Patricia Highsmith's literary world.",
     "mathyas-pick": true
   },
   {
@@ -244,7 +267,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
     "genres": "Dramma",
     "director": "Edoardo De Angelis",
-    "ai_reason": "Edoardo De Angelis provides a raw, unflinching look at the Italian family dynamic through the lens of heightened dramatic realism.",
+    "ai_reason": "A visceral family drama from Edoardo De Angelis, a major voice in the contemporary high-brow Italian scene.",
     "mathyas-pick": true
   },
   {
@@ -370,7 +393,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "Nanni Moretti, a titan of Italian cinema, deconstructs domesticity and chance in this sophisticated adaptation of Eshkol Nevo.",
+    "ai_reason": "A work by Nanni Moretti, an essential figure of Italian cinema and a frequent winner of major European festival awards.",
     "mathyas-pick": true
   },
   {
