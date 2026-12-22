@@ -40,11 +40,11 @@
     "original_title": "Wild Horse Nine",
     "overview": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
     "release_date": "2026-10-30",
-    "vote_average": 7.9,
+    "vote_average": 7.907,
     "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
     "genres": "Commedia, Crime, Thriller",
     "director": "Martin McDonagh",
-    "ai_reason": "Martin McDonagh's acerbic wit and auteurist precision applied to a tense, historical thriller set in 1970s Chile.",
+    "ai_reason": "Martin McDonagh continues his streak of high-pedigree black comedies, featuring an impeccable ensemble in a landscape of political absurdity.",
     "mathyas-pick": true
   },
   {
@@ -68,8 +68,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
     "genres": "Storia, Dramma",
     "director": "Yvo Muller, Lauriane Escaffre",
-    "ai_reason": "A high-brow historical drama featuring arthouse icons Charlotte Gainsbourg and Cécile De France in a poignant legal narrative.",
-    "mathyas-pick": true
+    "mathyas-pick": false
   },
   {
     "title": "DUNE - PARTE TRE",
@@ -106,7 +105,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Dramma, Azione",
     "director": "Denis Villeneuve",
-    "ai_reason": "Denis Villeneuve concludes his visionary sci-fi odyssey, a definitive cinematic event of unparalleled technical mastery.",
+    "ai_reason": "Denis Villeneuve concludes his monumental sci-fi triptych, cementing his status as the premier architect of the modern cinematic event.",
     "mathyas-pick": true
   },
   {
@@ -127,11 +126,11 @@
     "original_title": "A Talent for Murder",
     "overview": "Un ambizioso giovane agente letterario di New York viene inviato in Svizzera per convincere la famosa scrittrice Patricia Highsmith a scrivere un ultimo capitolo dell'antologia di Ripley",
     "release_date": "2026-10-23",
-    "vote_average": 7.1,
+    "vote_average": 7.099,
     "poster_url": "https://image.tmdb.org/t/p/w500/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
     "genres": "Thriller, Dramma, Crime",
     "director": "Anton Corbijn",
-    "ai_reason": "Anton Corbijn’s stylized lens captures a sophisticated psychological drama centered on the literary enigma of Patricia Highsmith.",
+    "ai_reason": "Anton Corbijn’s clinical visual style meets the dark legacy of Patricia Highsmith in this sophisticated meta-thriller.",
     "mathyas-pick": true
   },
   {
@@ -155,7 +154,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
     "genres": "Dramma",
     "director": "Edoardo De Angelis",
-    "ai_reason": "Edoardo De Angelis presents a visceral, auteur-driven exploration of familial trauma and the shadows of the Italian past.",
+    "ai_reason": "A visceral and emotionally violent domestic portrait by Edoardo De Angelis, representing the boldest edge of modern Italian filmmaking.",
     "mathyas-pick": true
   },
   {
@@ -170,13 +169,13 @@
           "17:00",
           "17:20",
           "17:50",
+          "18:20",
           "19:10",
           "20:00",
           "21:00",
           "21:20",
           "21:30",
-          "22:00",
-          "18:20"
+          "22:00"
         ]
       },
       {
@@ -185,7 +184,6 @@
           "14:30",
           "16:10",
           "17:20",
-          "18:20",
           "20:00",
           "21:20",
           "21:50",
@@ -266,7 +264,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A new work from Nanni Moretti, a titan of Italian cinema and Palme d'Or winner, exploring the recursive nature of love.",
+    "ai_reason": "The legendary Nanni Moretti delivers a masterclass in Italian auteur cinema, translating Eshkol Nevo’s prose into a rich tapestry of human frailty.",
     "mathyas-pick": true
   },
   {
@@ -301,7 +299,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "genres": "Dramma",
     "director": "Ferzan Özpetek",
-    "ai_reason": "Ferzan Özpetek crafts an intimate, existential portrait of a screen diva, exploring the disintegration of identity and celebrity.",
+    "ai_reason": "Ferzan Özpetek offers a melancholic and stylish meditation on the artifice of celebrity and the erosion of the self.",
     "mathyas-pick": true
   },
   {
