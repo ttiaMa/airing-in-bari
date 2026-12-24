@@ -23,36 +23,6 @@
     "mathyas-pick": false
   },
   {
-    "title": "WILD HORSE NINE",
-    "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Bastián Bodenhöfer",
-    "details": "Esilarante e raggelante. Il film più politico di un cineasta che non smette di superarsi. Commedia, Drammatico - Regno Unito, USA 2026. Durata 118 Minuti.",
-    "cinemas": [
-      {
-        "name": "Abc",
-        "times": [
-          "18:20"
-        ]
-      },
-      {
-        "name": "Uci Cinemas Showville",
-        "times": [
-          "20:30"
-        ]
-      }
-    ],
-    "tmdb_id": 891621,
-    "tmdb_title": "Wild Horse Nine",
-    "original_title": "Wild Horse Nine",
-    "overview": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
-    "release_date": "2026-10-30",
-    "vote_average": 7.907,
-    "poster_url": "https://image.tmdb.org/t/p/w500/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
-    "genres": "Commedia, Crime, Thriller",
-    "director": "Martin McDonagh",
-    "ai_reason": "The return of auteur Martin McDonagh, whose distinctive blend of dark wit and elevated genre storytelling is a cinephile staple.",
-    "mathyas-pick": true
-  },
-  {
     "title": "DUNE - PARTE TRE",
     "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh",
     "details": "Un kolossal dove tutto è formalismo e grandiosità. Uno spettacolo ammaliante. Azione, Drammatico, Fantascienza - USA 2026. Durata 150 Minuti.",
@@ -86,7 +56,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Dramma, Azione",
     "director": "Denis Villeneuve",
-    "ai_reason": "A definitive cinematic event from visionary director Denis Villeneuve, essential for its formal mastery and scale.",
+    "ai_reason": "Denis Villeneuve concludes his visionary sci-fi trilogy, a monumental cinematic event that marries large-scale spectacle with profound auteurist ambition.",
     "mathyas-pick": true
   },
   {
@@ -122,31 +92,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "genres": "Dramma",
     "director": "Ferzan Özpetek",
-    "ai_reason": "A sophisticated, high-drama exploration of intimacy and memory from acclaimed Italian director Ferzan Özpetek.",
-    "mathyas-pick": true
-  },
-  {
-    "title": "IL FUOCO CHE TI PORTI DENTRO",
-    "cast": "Vanessa Scalera, Lino Musella, Elena Radonicich, Ivana Lotito",
-    "details": "La famiglia è un luogo di barbarie. De Angelis la racconta senza sconti, servendosi di un cast di grandi attori. Drammatico, Italia 2026. Durata 94 Minuti.",
-    "cinemas": [
-      {
-        "name": "Abc",
-        "times": [
-          "20:30"
-        ]
-      }
-    ],
-    "tmdb_id": 1632188,
-    "tmdb_title": "Il fuoco che ti porti dentro",
-    "original_title": "Il fuoco che ti porti dentro",
-    "overview": "Antonio, fuggito molti anni fa da Napoli, ha costruito a Milano una famiglia e una carriera di successo, lontano da sua madre Angela, una donna esagerata nel bene e nel male, irresistibile, antica e ostile come poche, che lo ha raggiunto per Natale e sembra decisa a restare. La cena della Vigilia diventa così un campo di battaglia emotivo, comico e feroce al tempo stesso che fa riemergere un passato di sopraffazioni e incomprensioni. Con un tenace cappone che non vuole saperne di finire in pentola, una figlia che non si sa se mai arriverà e un illustre ospite inatteso, la serata si trasforma in una resa dei conti tra madre e figlio destinata a cambiare per sempre il senso del loro legame: un amore che brucia come un fuoco dentro e che mai si consuma, neppure andando via.",
-    "release_date": "2026-11-19",
-    "vote_average": 6.8,
-    "poster_url": "https://image.tmdb.org/t/p/w500/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
-    "genres": "Dramma",
-    "director": "Edoardo De Angelis",
-    "ai_reason": "An intense, auteur-driven character study by Edoardo De Angelis, highlighting the visceral weight of family legacies.",
+    "ai_reason": "Ferzan Özpetek, a pillar of contemporary Italian cinema, returns with a sophisticated, emotionally layered drama about memory, legacy, and the masks of stardom.",
     "mathyas-pick": true
   },
   {
@@ -192,7 +138,7 @@
     "original_title": "Avengers: Doomsday",
     "overview": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
     "release_date": "2026-12-16",
-    "vote_average": 6.609,
+    "vote_average": 6.6,
     "poster_url": "https://image.tmdb.org/t/p/w500/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
     "genres": "Fantascienza, Azione, Avventura",
     "director": "Joe Russo, Anthony Russo",
@@ -215,6 +161,12 @@
         "times": [
           "15:00",
           "17:50"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "20:30"
         ]
       }
     ],
@@ -258,7 +210,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A new work from Nanni Moretti, a titan of Italian cinema and Palme d'Or winner, adapting contemporary literature.",
+    "ai_reason": "A major work from legendary Italian auteur Nanni Moretti, adapting Eshkol Nevo to explore the intricate, bittersweet intersections of timing and love.",
     "mathyas-pick": true
   },
   {
