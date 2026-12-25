@@ -28,6 +28,12 @@
     "details": "Una commovente storia di rivalsa, con tocchi di umorismo british. Splendida interpretazione di Robert Aramayo. Drammatico, Gran Bretagna 2025. Durata 120 Minuti.",
     "cinemas": [
       {
+        "name": "Abc",
+        "times": [
+          "20:30"
+        ]
+      },
+      {
         "name": "Splendor",
         "times": [
           "18:45",
@@ -83,6 +89,29 @@
     "mathyas-pick": false
   },
   {
+    "title": "IL CASO MARIE-CLAIRE",
+    "cast": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois, Saul Benchetrit",
+    "details": "Un courtroom drama dalla scrittura un po' troppo rigida. Ma utile per ricordarsi di un episodio fondamentale per la storia dei diritti femminili. Drammatico, Francia 2026. Durata 102 Minuti.",
+    "cinemas": [
+      {
+        "name": "Abc",
+        "times": [
+          "18:30"
+        ]
+      }
+    ],
+    "tmdb_id": 1003494,
+    "tmdb_title": "Il caso Marie-Claire",
+    "original_title": "L’Affaire Marie-Claire",
+    "overview": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
+    "release_date": "2026-11-04",
+    "vote_average": 7.5,
+    "poster_url": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
+    "genres": "Storia, Dramma",
+    "director": "Lauriane Escaffre, Yvo Muller",
+    "mathyas-pick": false
+  },
+  {
     "title": "DUNE - PARTE TRE",
     "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh",
     "details": "Un kolossal dove tutto è formalismo e grandiosità. Uno spettacolo ammaliante. Azione, Drammatico, Fantascienza - USA 2026. Durata 150 Minuti.",
@@ -114,7 +143,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Dramma, Azione",
     "director": "Denis Villeneuve",
-    "ai_reason": "The final chapter of Denis Villeneuve's visionary trilogy. A massive cinematic event that blends high-budget scale with profound philosophical inquiry.",
+    "ai_reason": "Denis Villeneuve concludes his monumental sci-fi odyssey, cementing his status as the premier auteur of the modern cinematic event. High critical acclaim and visionary scale make this mandatory viewing.",
     "mathyas-pick": true
   },
   {
@@ -139,7 +168,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
     "genres": "Thriller, Dramma, Crime",
     "director": "Anton Corbijn",
-    "ai_reason": "Auteur director Anton Corbijn crafts a sophisticated psychological study of literary icon Patricia Highsmith, fitting the profile of an elevated, high-brow thriller.",
+    "ai_reason": "Anton Corbijn, known for his starkly aesthetic and brooding direction, explores the psyche of Patricia Highsmith. A stylish, meta-literary thriller that fits the elevated crime genre perfectly.",
     "mathyas-pick": true
   },
   {
@@ -172,7 +201,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "genres": "Dramma",
     "director": "Ferzan Özpetek",
-    "ai_reason": "A new drama from Ferzan Özpetek, a major figure in modern Italian cinema, exploring complex emotional landscapes and the fragility of celebrity.",
+    "ai_reason": "Ferzan Özpetek is a pillar of Italian auteur cinema. This intimate drama promises a sophisticated exploration of memory and emotional fragility, characteristic of his celebrated filmography.",
     "mathyas-pick": true
   },
   {
@@ -265,7 +294,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A significant work from Palme d'Or winner Nanni Moretti. This adaptation of Eshkol Nevo's stories represents the pinnacle of contemporary Italian auteur filmmaking.",
+    "ai_reason": "A major event in Italian cinema, Nanni Moretti adapts Eshkol Nevo. This intellectual exploration of intersecting lives and temporal shifts is quintessential high-brow auteur filmmaking.",
     "mathyas-pick": true
   },
   {
