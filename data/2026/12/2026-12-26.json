@@ -84,7 +84,7 @@
     "original_title": "Jumanji: Open World",
     "overview": "",
     "release_date": "2026-12-23",
-    "vote_average": 7.592,
+    "vote_average": 7.638,
     "poster_url": "https://image.tmdb.org/t/p/w500/bYf5PYiiN9qjuhHpj9aCU6YAv9F.jpg",
     "genres": "Avventura, Commedia, Fantasy, Azione",
     "director": "Jake Kasdan",
@@ -111,7 +111,8 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
     "genres": "Storia, Dramma",
     "director": "Lauriane Escaffre, Yvo Muller",
-    "mathyas-pick": false
+    "ai_reason": "A prestige historical drama starring the iconic Charlotte Gainsbourg, exploring significant social shifts through an arthouse lens.",
+    "mathyas-pick": true
   },
   {
     "title": "DUNE - PARTE TRE",
@@ -142,11 +143,11 @@
     "original_title": "Dune: Part Three",
     "overview": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
     "release_date": "2026-12-15",
-    "vote_average": 7.445,
+    "vote_average": 7.442,
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Dramma, Azione",
     "director": "Denis Villeneuve",
-    "ai_reason": "Denis Villeneuve cements his status as a visionary auteur with this grand cinematic event, elevating the blockbuster format to profound artistic heights.",
+    "ai_reason": "A major cinematic event from visionary director Denis Villeneuve, concluding a landmark sci-fi epic with high critical prestige.",
     "mathyas-pick": true
   },
   {
@@ -171,7 +172,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
     "genres": "Thriller, Dramma, Crime",
     "director": "Anton Corbijn",
-    "ai_reason": "Visual stylist Anton Corbijn brings his meticulous aesthetic to this elevated psychological thriller focused on the legacy of Patricia Highsmith.",
+    "ai_reason": "Anton Corbijn's sophisticated directorial style meets the literary legacy of Patricia Highsmith in this high-brow thriller.",
     "mathyas-pick": true
   },
   {
@@ -184,8 +185,7 @@
         "times": [
           "11:25",
           "17:40",
-          "20:50",
-          "00:00"
+          "20:50"
         ]
       },
       {
@@ -206,7 +206,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "genres": "Dramma",
     "director": "Ferzan Özpetek",
-    "ai_reason": "Ferzan Özpetek, a key voice in contemporary Italian auteurism, delivers an introspective and stylistic exploration of memory and performance.",
+    "ai_reason": "A deep, emotional exploration of fame and identity from Ferzan Özpetek, a pillar of contemporary Italian auteur filmmaking.",
     "mathyas-pick": true
   },
   {
@@ -251,7 +251,7 @@
     "original_title": "Avengers: Doomsday",
     "overview": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
     "release_date": "2026-12-16",
-    "vote_average": 6.589,
+    "vote_average": 6.588,
     "poster_url": "https://image.tmdb.org/t/p/w500/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
     "genres": "Fantascienza, Azione, Avventura",
     "director": "Joe Russo, Anthony Russo",
@@ -305,7 +305,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A sophisticated literary adaptation by Nanni Moretti, a pillar of high-brow Italian auteur cinema and former Palme d'Or winner.",
+    "ai_reason": "A new feature from the Palme d'Or winner Nanni Moretti, an essential figure in Italian auteur cinema.",
     "mathyas-pick": true
   },
   {
@@ -325,8 +325,7 @@
           "19:45",
           "20:20",
           "21:40",
-          "22:50",
-          "00:20"
+          "22:50"
         ]
       },
       {
@@ -365,8 +364,7 @@
           "10:00",
           "14:30",
           "20:00",
-          "22:30",
-          "00:30"
+          "22:30"
         ]
       },
       {
