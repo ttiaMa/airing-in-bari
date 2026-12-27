@@ -73,7 +73,7 @@
     "vote_average": 7.51,
     "poster_url": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
     "genres": "Storia, Dramma",
-    "director": "Lauriane Escaffre, Yvo Muller",
+    "director": "Yvo Muller, Lauriane Escaffre",
     "mathyas-pick": false
   },
   {
@@ -105,11 +105,11 @@
     "original_title": "Dune: Part Three",
     "overview": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
     "release_date": "2026-12-15",
-    "vote_average": 7.436,
+    "vote_average": 7.4,
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Dramma, Azione",
     "director": "Denis Villeneuve",
-    "ai_reason": "Denis Villeneuve’s monumental sci-fi odyssey reaches its zenith; a masterclass in scale and visionary world-building.",
+    "ai_reason": "A monumental cinematic event from visionary auteur Denis Villeneuve, representing the pinnacle of modern high-concept science fiction.",
     "mathyas-pick": true
   },
   {
@@ -194,7 +194,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
     "genres": "Thriller, Dramma, Crime",
     "director": "Anton Corbijn",
-    "ai_reason": "Visual auteur Anton Corbijn delivers an elegant psychological character study centered on the literary legacy of Patricia Highsmith.",
+    "ai_reason": "Anton Corbijn delivers a refined psychological study of literary icon Patricia Highsmith, blending crime tropes with sophisticated indie aesthetics.",
     "mathyas-pick": true
   },
   {
@@ -207,8 +207,7 @@
         "times": [
           "11:05",
           "17:40",
-          "20:50",
-          "00:00"
+          "20:50"
         ]
       },
       {
@@ -230,7 +229,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "genres": "Dramma",
     "director": "Ferzan Özpetek",
-    "ai_reason": "Ferzan Özpetek continues his exploration of high-bourgeois intimacy and memory with his signature cinematic elegance.",
+    "ai_reason": "The latest work from celebrated auteur Ferzan Özpetek, offering a deeply personal and stylish exploration of emotional intimacy.",
     "mathyas-pick": true
   },
   {
@@ -327,7 +326,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "Directed by Nanni Moretti, this adaptation of Eshkol Nevo is a sophisticated tapestry of emotional geometry and Italian auteurism.",
+    "ai_reason": "An essential entry from Nanni Moretti, a titan of Italian auteur cinema, featuring a sophisticated European ensemble cast.",
     "mathyas-pick": true
   },
   {
@@ -347,8 +346,7 @@
           "19:35",
           "20:20",
           "21:40",
-          "22:45",
-          "00:20"
+          "22:45"
         ]
       },
       {
@@ -387,8 +385,7 @@
           "10:00",
           "14:30",
           "20:00",
-          "22:30",
-          "00:30"
+          "22:30"
         ]
       },
       {
