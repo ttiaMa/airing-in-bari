@@ -72,7 +72,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
     "genres": "Storia, Dramma",
     "director": "Lauriane Escaffre, Yvo Muller",
-    "ai_reason": "A prestigious historical drama led by the iconic Charlotte Gainsbourg, exploring significant social history through an arthouse lens.",
+    "ai_reason": "A prestige historical drama led by cinephile icon Charlotte Gainsbourg, exploring significant social shifts through a rigorous lens.",
     "mathyas-pick": true
   },
   {
@@ -107,7 +107,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Dramma, Azione",
     "director": "Denis Villeneuve",
-    "ai_reason": "A monumental conclusion to Denis Villeneuve's sci-fi odyssey, representing the pinnacle of the modern 'Event Movie' with profound artistic merit.",
+    "ai_reason": "A major cinematic event from Denis Villeneuve, a master of modern elevated science fiction and grand-scale storytelling.",
     "mathyas-pick": true
   },
   {
@@ -133,7 +133,8 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/oEFYS5PhhD3m8htoNcxbycnUFX6.jpg",
     "genres": "Dramma, Commedia",
     "director": "Pierre Salvadori",
-    "mathyas-pick": false
+    "ai_reason": "A stylish French exploration of creativity and the surreal by Pierre Salvadori, a respected voice in contemporary European auteur cinema.",
+    "mathyas-pick": true
   },
   {
     "title": "THE DEBUT - LA GRANDE OCCASIONE",
@@ -158,7 +159,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/cLCM5GuwOigbMdLrapDriCht2Ye.jpg",
     "genres": "Musica, Commedia, Dramma",
     "director": "Jesse Eisenberg",
-    "ai_reason": "A sophisticated modern indie production from emerging auteur Jesse Eisenberg, anchored by prestige performances from Julianne Moore and Paul Giamatti.",
+    "ai_reason": "A sophisticated indie character study from emerging director Jesse Eisenberg, featuring a powerhouse performance by Julianne Moore.",
     "mathyas-pick": true
   },
   {
@@ -193,7 +194,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "genres": "Dramma",
     "director": "Ferzan Özpetek",
-    "ai_reason": "An elegant and introspective character study by Ferzan Özpetek, a pillar of contemporary Italian high-brow cinema.",
+    "ai_reason": "Ferzan Özpetek remains a central figure in Italian prestige drama, here exploring themes of memory, identity, and the fragility of relationships.",
     "mathyas-pick": true
   },
   {
@@ -271,7 +272,7 @@
     "original_title": "Avengers: Doomsday",
     "overview": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
     "release_date": "2026-12-16",
-    "vote_average": 6.529,
+    "vote_average": 6.5,
     "poster_url": "https://image.tmdb.org/t/p/w500/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
     "genres": "Fantascienza, Azione, Avventura",
     "director": "Joe Russo, Anthony Russo",
@@ -295,6 +296,12 @@
           "11:30",
           "13:30",
           "16:00"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "12:45"
         ]
       }
     ],
@@ -331,7 +338,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A complex tapestry of human connection from Nanni Moretti, one of Italy's most celebrated cinematic auteurs.",
+    "ai_reason": "A new work by the Palme d'Or winner Nanni Moretti, a quintessential figure of high-brow Italian auteur cinema.",
     "mathyas-pick": true
   },
   {
