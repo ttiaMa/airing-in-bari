@@ -97,11 +97,37 @@
     "original_title": "Dune: Part Three",
     "overview": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
     "release_date": "2026-12-15",
-    "vote_average": 7.416,
+    "vote_average": 7.405,
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Dramma, Azione",
     "director": "Denis Villeneuve",
-    "ai_reason": "A major cinematic event from visionary director Denis Villeneuve, concluding his authoritative sci-fi trilogy with immense technical and narrative prestige.",
+    "ai_reason": "A monumental cinematic event from Denis Villeneuve, defining the modern era of high-brow, visionary science fiction.",
+    "mathyas-pick": true
+  },
+  {
+    "title": "THE DEBUT - LA GRANDE OCCASIONE",
+    "cast": "Julianne Moore, Paul Giamatti, Halle Bailey, Bernadette Peters",
+    "details": "Eisenberg alza il tiro rispetto alla sua ultima regia in un film più ambizioso e audace. Drammatico, USA 2026. Durata 105 Minuti.",
+    "cinemas": [
+      {
+        "name": "Il Piccolo",
+        "times": [
+          "17:00",
+          "19:00",
+          "21:00"
+        ]
+      }
+    ],
+    "tmdb_id": 1391239,
+    "tmdb_title": "The Debut - La grande occasione",
+    "original_title": "The Debut",
+    "overview": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica.",
+    "release_date": "2026-12-10",
+    "vote_average": 7.3,
+    "poster_url": "https://image.tmdb.org/t/p/w500/cLCM5GuwOigbMdLrapDriCht2Ye.jpg",
+    "genres": "Musica, Commedia, Dramma",
+    "director": "Jesse Eisenberg",
+    "ai_reason": "An elevated indie production featuring prestige performers in a meta-theatrical exploration of the artistic temperament and creative awakening.",
     "mathyas-pick": true
   },
   {
@@ -127,33 +153,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/oEFYS5PhhD3m8htoNcxbycnUFX6.jpg",
     "genres": "Dramma, Commedia",
     "director": "Pierre Salvadori",
-    "ai_reason": "A sophisticated European work by recognized director Pierre Salvadori, blending creative exploration with the high-brow appeal of 1920s Parisian artistic circles.",
-    "mathyas-pick": true
-  },
-  {
-    "title": "THE DEBUT - LA GRANDE OCCASIONE",
-    "cast": "Julianne Moore, Paul Giamatti, Halle Bailey, Bernadette Peters",
-    "details": "Eisenberg alza il tiro rispetto alla sua ultima regia in un film più ambizioso e audace. Drammatico, USA 2026. Durata 105 Minuti.",
-    "cinemas": [
-      {
-        "name": "Il Piccolo",
-        "times": [
-          "17:00",
-          "19:00",
-          "21:00"
-        ]
-      }
-    ],
-    "tmdb_id": 1391239,
-    "tmdb_title": "The Debut - La grande occasione",
-    "original_title": "The Debut",
-    "overview": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica.",
-    "release_date": "2026-12-10",
-    "vote_average": 7.2,
-    "poster_url": "https://image.tmdb.org/t/p/w500/cLCM5GuwOigbMdLrapDriCht2Ye.jpg",
-    "genres": "Musica, Commedia, Dramma",
-    "director": "Jesse Eisenberg",
-    "ai_reason": "An elevated indie production from emerging auteur Jesse Eisenberg, featuring a prestigious cast and the kind of introspective character study typical of modern arthouse hits.",
+    "ai_reason": "A refined French period piece that explores the intersection of grief and creativity with a sophisticated, arthouse sensibility.",
     "mathyas-pick": true
   },
   {
@@ -224,7 +224,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "genres": "Dramma",
     "director": "Ferzan Özpetek",
-    "ai_reason": "A refined and melancholic drama from acclaimed auteur Ferzan Özpetek, offering an elevated look at the artifice of stardom and the weight of emotional truths.",
+    "ai_reason": "Ferzan Özpetek delivers a lush, prestige drama that examines the fragility of identity through a sophisticated and auteur-driven lens.",
     "mathyas-pick": true
   },
   {
@@ -325,7 +325,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "genres": "Dramma, Romance, Commedia",
     "director": "Nanni Moretti",
-    "ai_reason": "A quintessential selection from legendary Italian auteur Nanni Moretti; a sophisticated exploration of fate and human connection that is mandatory viewing for any serious cinephile.",
+    "ai_reason": "An essential work by major Italian auteur and Palme d'Or winner Nanni Moretti, offering a cerebral and poignant exploration of human connections.",
     "mathyas-pick": true
   },
   {
@@ -367,7 +367,7 @@
     "original_title": "Bentornati al Sud",
     "overview": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
     "release_date": "2026-12-25",
-    "vote_average": 5.538,
+    "vote_average": 5.393,
     "poster_url": "https://image.tmdb.org/t/p/w500/ke6Hc1yMzZ45P8mZ73DmatJGJpY.jpg",
     "genres": "Commedia",
     "director": "Luca Miniero",
