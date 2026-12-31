@@ -1,28 +1,5 @@
 [
   {
-    "title": "I SWEAR - È PIÙ FORTE DI ME",
-    "cast": "Robert Aramayo, Maxine Peake, Shirley Henderson, Peter Mullan",
-    "details": "Una commovente storia di rivalsa, con tocchi di umorismo british. Splendida interpretazione di Robert Aramayo. Drammatico, Gran Bretagna 2025. Durata 120 Minuti.",
-    "cinemas": [
-      {
-        "name": "Abc",
-        "times": [
-          "20:30"
-        ]
-      }
-    ],
-    "tmdb_id": 1317149,
-    "tmdb_title": "I Swear - È più forte di me",
-    "original_title": "I Swear",
-    "overview": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
-    "release_date": "2025-09-22",
-    "vote_average": 8.249,
-    "poster_url": "https://image.tmdb.org/t/p/w500/aEIT9GFMGYytuUFCiVSv21OhkWk.jpg",
-    "genres": "Dramma, Storia",
-    "director": "Kirk Jones",
-    "mathyas-pick": false
-  },
-  {
     "title": "ROCKY SONO IO",
     "cast": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell, P.J. Byrne",
     "details": "Peter Farrelly firma un film ironico, emozionante e mai retorico. Che celebra l'ostinazione di un uomo e la magia del cinema. Biografico, Drammatico - USA 2026. Durata 128 Minuti.",
@@ -56,30 +33,8 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/vNWV3Oanv7m44d6WDwGxC0JvY7v.jpg",
     "genres": "Dramma, Storia",
     "director": "Peter Farrelly",
-    "mathyas-pick": false
-  },
-  {
-    "title": "IL CASO MARIE-CLAIRE",
-    "cast": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois, Saul Benchetrit",
-    "details": "Un courtroom drama dalla scrittura un po' troppo rigida. Ma utile per ricordarsi di un episodio fondamentale per la storia dei diritti femminili. Drammatico, Francia 2026. Durata 102 Minuti.",
-    "cinemas": [
-      {
-        "name": "Abc",
-        "times": [
-          "18:30"
-        ]
-      }
-    ],
-    "tmdb_id": 1003494,
-    "tmdb_title": "Il caso Marie-Claire",
-    "original_title": "L’Affaire Marie-Claire",
-    "overview": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
-    "release_date": "2026-11-04",
-    "vote_average": 7.51,
-    "poster_url": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
-    "genres": "Storia, Dramma",
-    "director": "Lauriane Escaffre, Yvo Muller",
-    "mathyas-pick": false
+    "ai_reason": "A prestige exploration of cinema history focusing on the creation of a cult classic, helmed by an Academy Award-winning director.",
+    "mathyas-pick": true
   },
   {
     "title": "DUNE - PARTE TRE",
@@ -107,11 +62,11 @@
     "original_title": "Dune: Part Three",
     "overview": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
     "release_date": "2026-12-15",
-    "vote_average": 7.408,
+    "vote_average": 7.411,
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Dramma, Azione",
     "director": "Denis Villeneuve",
-    "ai_reason": "A massive cinematic event from auteur Denis Villeneuve; the conclusion of a science-fiction masterpiece that balances blockbuster scale with profound artistic depth.",
+    "ai_reason": "Denis Villeneuve concludes his magisterial sci-fi odyssey; a definitive 'Event Movie' with unparalleled artistic scale.",
     "mathyas-pick": true
   },
   {
@@ -151,6 +106,39 @@
     "mathyas-pick": false
   },
   {
+    "title": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+    "cast": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino, Jason Sudeikis",
+    "details": "Scrittura vivace e piccole invenzioni umoristiche. Il terzo capitolo fa un cambio di marcia e funziona. Animazione, USA, Finlandia, Hong Kong, Regno Unito, Giappone, Russia 2026. Durata 98 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "12:00",
+          "16:30"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "11:15",
+          "14:00",
+          "16:50",
+          "19:30"
+        ]
+      }
+    ],
+    "tmdb_id": 1300926,
+    "tmdb_title": "Angry Birds 3 - Terremoto in famiglia",
+    "original_title": "The Angry Birds Movie 3",
+    "overview": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
+    "release_date": "2026-12-23",
+    "vote_average": 6.9,
+    "poster_url": "https://image.tmdb.org/t/p/w500/qGJ3SUy7XYrgidCrfTCttbMlPn6.jpg",
+    "genres": "Avventura, Animazione, Commedia, Famiglia, Fantascienza",
+    "director": "John Rice",
+    "mathyas-pick": false
+  },
+  {
     "title": "NELLA GIOIA E NEL DOLORE",
     "cast": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel Ángel Silvestre",
     "details": "Ozpetek entra a gamba tesa nel melodramma, con opulenza formale e toni sopra le righe. Ma si perde nella seconda parte del film. Drammatico, Italia 2026. Durata 136 Minuti.",
@@ -180,7 +168,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "genres": "Dramma",
     "director": "Ferzan Özpetek",
-    "ai_reason": "A sophisticated psychological drama from a major Italian auteur, exploring the fragility of identity and fame with his signature elegance.",
+    "ai_reason": "A sophisticated, introspective work by Ferzan Özpetek, a major auteur of contemporary Italian cinema.",
     "mathyas-pick": true
   },
   {
