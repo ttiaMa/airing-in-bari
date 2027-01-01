@@ -27,10 +27,33 @@
     "original_title": "I Play Rocky",
     "overview": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione.",
     "release_date": "2026-11-06",
-    "vote_average": 8.2,
+    "vote_average": 8.217,
     "poster_url": "https://image.tmdb.org/t/p/w500/vNWV3Oanv7m44d6WDwGxC0JvY7v.jpg",
     "genres": "Dramma, Storia",
     "director": "Peter Farrelly",
+    "mathyas-pick": false
+  },
+  {
+    "title": "I SWEAR - È PIÙ FORTE DI ME",
+    "cast": "Robert Aramayo, Maxine Peake, Shirley Henderson, Peter Mullan",
+    "details": "Una commovente storia di rivalsa, con tocchi di umorismo british. Splendida interpretazione di Robert Aramayo. Drammatico, Gran Bretagna 2025. Durata 120 Minuti.",
+    "cinemas": [
+      {
+        "name": "Abc",
+        "times": [
+          "20:30"
+        ]
+      }
+    ],
+    "tmdb_id": 1317149,
+    "tmdb_title": "I Swear - È più forte di me",
+    "original_title": "I Swear",
+    "overview": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
+    "release_date": "2025-09-22",
+    "vote_average": 8.2,
+    "poster_url": "https://image.tmdb.org/t/p/w500/aEIT9GFMGYytuUFCiVSv21OhkWk.jpg",
+    "genres": "Dramma, Storia",
+    "director": "Kirk Jones",
     "mathyas-pick": false
   },
   {
@@ -65,7 +88,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
     "genres": "Horror",
     "director": "Robert Eggers",
-    "ai_reason": "Robert Eggers is the definitive voice of elevated folk horror. His meticulous historical reconstruction and surrealist leanings make this a primary interest for the high-brow viewer.",
+    "ai_reason": "A master of elevated horror, Robert Eggers returns to the folk-horror genre with what promises to be a meticulously researched and atmospheric nightmare.",
     "mathyas-pick": true
   },
   {
@@ -95,7 +118,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Dramma, Azione",
     "director": "Denis Villeneuve",
-    "ai_reason": "Denis Villeneuve represents the pinnacle of modern 'Event Cinema,' blending massive scale with a rigorous, auteurist vision. This is a mandatory selection for any serious cinephile.",
+    "ai_reason": "A monumental cinematic event from visionary auteur Denis Villeneuve, concluding his intellectual sci-fi epic with unparalleled formal rigor.",
     "mathyas-pick": true
   },
   {
@@ -129,8 +152,39 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/oEFYS5PhhD3m8htoNcxbycnUFX6.jpg",
     "genres": "Dramma, Commedia",
     "director": "Pierre Salvadori",
-    "ai_reason": "A refined example of French auteur-driven storytelling that uses a period setting to explore the complexities of creative obsession and the human psyche.",
+    "ai_reason": "A sophisticated example of contemporary French auteur cinema that elegantly navigates the intersection of creativity, art history, and human desire.",
     "mathyas-pick": true
+  },
+  {
+    "title": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+    "cast": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino, Jason Sudeikis",
+    "details": "Scrittura vivace e piccole invenzioni umoristiche. Il terzo capitolo fa un cambio di marcia e funziona. Animazione, USA, Finlandia, Hong Kong, Regno Unito, Giappone, Russia 2026. Durata 98 Minuti.",
+    "cinemas": [
+      {
+        "name": "The Space Casamassima",
+        "times": [
+          "15:00",
+          "17:30"
+        ]
+      },
+      {
+        "name": "Uci Cinemas Showville",
+        "times": [
+          "14:10",
+          "16:50"
+        ]
+      }
+    ],
+    "tmdb_id": 1300926,
+    "tmdb_title": "Angry Birds 3 - Terremoto in famiglia",
+    "original_title": "The Angry Birds Movie 3",
+    "overview": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
+    "release_date": "2026-12-23",
+    "vote_average": 7.196,
+    "poster_url": "https://image.tmdb.org/t/p/w500/qGJ3SUy7XYrgidCrfTCttbMlPn6.jpg",
+    "genres": "Animazione, Avventura, Commedia, Famiglia, Fantascienza",
+    "director": "John Rice",
+    "mathyas-pick": false
   },
   {
     "title": "JUMANJI - OPEN WORLD",
@@ -196,39 +250,32 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "genres": "Dramma",
     "director": "Ferzan Özpetek",
-    "ai_reason": "Ferzan Özpetek is a fundamental pillar of contemporary Italian cinema, offering a sophisticated, intimate look at human relationships that avoids the tropes of generic local comedy.",
+    "ai_reason": "A profound exploration of identity and memory from one of Italian cinema's most celebrated and visually distinctive auteurs.",
     "mathyas-pick": true
   },
   {
-    "title": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
-    "cast": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino, Jason Sudeikis",
-    "details": "Scrittura vivace e piccole invenzioni umoristiche. Il terzo capitolo fa un cambio di marcia e funziona. Animazione, USA, Finlandia, Hong Kong, Regno Unito, Giappone, Russia 2026. Durata 98 Minuti.",
+    "title": "CAMBIARE L'ACQUA AI FIORI",
+    "cast": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud, Anouk Grinberg",
+    "details": "Una fedele trasposizione del romanzo di Valérie Perrin. Con grandi interpreti, in una Francia da cartolina vintage. Drammatico, Francia, Italia 2026. Durata 132 Minuti.",
     "cinemas": [
       {
         "name": "The Space Casamassima",
         "times": [
-          "15:00",
-          "17:30"
-        ]
-      },
-      {
-        "name": "Uci Cinemas Showville",
-        "times": [
-          "14:10",
-          "16:50"
+          "18:30"
         ]
       }
     ],
-    "tmdb_id": 1300926,
-    "tmdb_title": "Angry Birds 3 - Terremoto in famiglia",
-    "original_title": "The Angry Birds Movie 3",
-    "overview": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
-    "release_date": "2026-12-23",
-    "vote_average": 6.775,
-    "poster_url": "https://image.tmdb.org/t/p/w500/qGJ3SUy7XYrgidCrfTCttbMlPn6.jpg",
-    "genres": "Animazione, Avventura, Commedia, Famiglia, Fantascienza",
-    "director": "John Rice",
-    "mathyas-pick": false
+    "tmdb_id": 1421967,
+    "tmdb_title": "Cambiare l'acqua ai fiori",
+    "original_title": "Changer l'Eau des Fleurs",
+    "overview": "Violette Toussaint è la guardiana di un cimitero. Passanti e clienti abituali vanno a riscaldarsi nella sua casa, dove risate e lacrime si mescolano tra una tazza di caffè e l'altra. La sua routine quotidiana è scandita dalle loro confidenze. Un giorno, un uomo bussa alla sua porta. Si chiama Julien Seul ed è un commissario di polizia che ha delle domande su una coppia che riposa nel cimitero. La sua indagine ha inizio e i legami tra i vivi e i morti vengono alla luce, e alcune anime che si pensavano oscure si rivelano luminose.",
+    "release_date": "2026-12-09",
+    "vote_average": 6.81,
+    "poster_url": "https://image.tmdb.org/t/p/w500/25eenKeAqHEMwwrvigDUfgnMqko.jpg",
+    "genres": "Dramma",
+    "director": "Jean-Pierre Jeunet",
+    "ai_reason": "The legendary Jean-Pierre Jeunet brings his unique, surrealist visual language to this poetic and melancholic meditation on life and death.",
+    "mathyas-pick": true
   },
   {
     "title": "AVENGERS - DOOMSDAY",
@@ -335,6 +382,29 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/8pyA3EYw0peYDI64l53SvRkUb4G.jpg",
     "genres": "Commedia",
     "director": "Riccardo Milani",
+    "mathyas-pick": false
+  },
+  {
+    "title": "SUCCEDE IN UNA NOTTE",
+    "cast": "Rita Rusciano, Alessandra Persi, Riccardo Leonetti, Jeremy Besozzi",
+    "details": "Drammatico, Italia 2025. Durata 95 Minuti.",
+    "cinemas": [
+      {
+        "name": "Abc",
+        "times": [
+          "18:30"
+        ]
+      }
+    ],
+    "tmdb_id": 1551032,
+    "tmdb_title": "Succede in una notte",
+    "original_title": "Succede in una notte",
+    "overview": "Cornelia, famosa influencer ambientalista, durante la notte viaggia per la città in cerca di un posto per collegarsi in diretta TV dove, a causa di un acceso litigio con il conduttore, lascia per provocazione il suo numero di telefono.",
+    "release_date": "2025-09-26",
+    "vote_average": 2,
+    "poster_url": "https://image.tmdb.org/t/p/w500/qMAFHrwLN7FMz8r0mguyOqHAbV5.jpg",
+    "genres": "Thriller",
+    "director": "Emiliano Canova",
     "mathyas-pick": false
   }
 ]
