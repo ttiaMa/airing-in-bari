@@ -34,8 +34,7 @@
           "16:00",
           "17:50",
           "21:00",
-          "22:30",
-          "00:00"
+          "22:30"
         ]
       },
       {
@@ -72,8 +71,7 @@
           "16:20",
           "19:10",
           "21:35",
-          "22:00",
-          "00:25"
+          "22:00"
         ]
       },
       {
@@ -90,11 +88,11 @@
     "original_title": "Werwulf",
     "overview": "Nella Gran Bretagna medievale, una creatura misteriosa si aggira per la campagna nebbiosa, trasformando il folklore locale in una realtà terrificante mentre gli abitanti del villaggio affrontano un'antica minaccia soprannaturale.",
     "release_date": "2026-12-24",
-    "vote_average": 7.463,
+    "vote_average": 7.5,
     "poster_url": "https://image.tmdb.org/t/p/w500/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
     "genres": "Horror",
     "director": "Robert Eggers",
-    "ai_reason": "Robert Eggers, the vanguard of elevated horror, returns to medieval folklore for what promises to be a visceral, auteur-driven genre piece.",
+    "ai_reason": "Robert Eggers returns to his folkloric roots with what promises to be a masterclass in atmospheric, elevated horror, driven by his signature historical rigor.",
     "mathyas-pick": true
   },
   {
@@ -123,11 +121,11 @@
     "original_title": "Dune: Part Three",
     "overview": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
     "release_date": "2026-12-15",
-    "vote_average": 7.395,
+    "vote_average": 7.399,
     "poster_url": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "genres": "Fantascienza, Dramma, Azione",
     "director": "Denis Villeneuve",
-    "ai_reason": "The monumental conclusion to Denis Villeneuve’s sci-fi odyssey; a rare example of a block-buster with profound artistic integrity and visual mastery.",
+    "ai_reason": "A monumental conclusion to Denis Villeneuve's desert odyssey; a rare example of a high-budget sci-fi event with genuine artistic integrity and visionary scope.",
     "mathyas-pick": true
   },
   {
@@ -229,7 +227,7 @@
     "poster_url": "https://image.tmdb.org/t/p/w500/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "genres": "Dramma",
     "director": "Ferzan Özpetek",
-    "ai_reason": "A sophisticated exploration of memory and identity from Ferzan Özpetek, a director who maintains the prestige of Italian auteur cinema.",
+    "ai_reason": "A sophisticated exploration of celebrity and the human condition by major Italian auteur Ferzan Özpetek, moving far beyond standard genre tropes.",
     "mathyas-pick": true
   },
   {
@@ -334,8 +332,7 @@
         "times": [
           "12:10",
           "15:40",
-          "20:00",
-          "00:45"
+          "20:00"
         ]
       },
       {
